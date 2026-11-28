@@ -1,0 +1,130 @@
+{
+ "alpha": 0.1,
+ "power": 0.8,
+ "treatment_share": 0.7,
+ "outcome_mean_inr": 117190,
+ "outcome_sd_inr": 286065,
+ "cuped_rho": 0.144,
+ "new_division_rate": 0.166,
+ "accounts_needed_lift_10": 17543,
+ "accounts_needed_lift_10_cuped": 17182,
+ "accounts_needed_lift_15": 7797,
+ "accounts_needed_lift_15_cuped": 7637,
+ "accounts_needed_lift_20": 4386,
+ "accounts_needed_lift_20_cuped": 4296,
+ "accounts_needed_new_division_+3pp": 4526,
+ "accounts_west_south_in_sample": 993,
+ "simulated_power_west_south_15pct": 0.19,
+ "simulated_power_all_regions_15pct": 0.3275,
+ "cost_lines": {
+  "Data analyst": {
+   "low": 326945,
+   "high": 470493,
+   "source": "Indeed India, 2026: average Rs 6,53,890; senior Rs 9,40,986 per year"
+  },
+  "Inside sales executive": {
+   "low": 138500,
+   "high": 483000,
+   "source": "Payscale India, 2026: 25th-75th percentile Rs 2.77-9.66 L per year"
+  },
+  "Cloud: app server + database": {
+   "low": 84052,
+   "high": 294382,
+   "source": "AWS Mumbai on-demand: EC2 m6i.xlarge $0.202/h (DoiT); RDS db.m6i.xlarge $369/month (Bytebase)"
+  }
+ },
+ "pilot_cost_low_inr": 549497,
+ "breakeven_low_inr": 14358303,
+ "cost_assumptions_inr": {
+  "Data analyst": 470493,
+  "Inside sales executive": 483000,
+  "Cloud: app server + database": 294382
+ },
+ "pilot_cost_inr": 1247875,
+ "ebitda_margin": 0.0383,
+ "breakeven_incremental_revenue_inr": 32606853,
+ "gate_3x_incremental_revenue_inr": 97820561,
+ "redesign": {
+  "primary_metric": "Purchase rate of engine-flagged products within 6 months, treatment vs control",
+  "flagged_products_per_6m": 1407,
+  "accounts_with_flags": 433,
+  "share_accounts_flagged": 0.196,
+  "baseline_conversion": 0.138,
+  "power_west_south_rel_lift_15": 0.1625,
+  "power_all_regions_rel_lift_15": 0.225,
+  "power_west_south_rel_lift_25": 0.2075,
+  "power_all_regions_rel_lift_25": 0.3425,
+  "flagged_accounts_needed_rel_lift_25": 2400,
+  "pooled_power_curve_rel_lift_25": {
+   "400": {
+    "one_run": 0.465,
+    "three_runs": 0.8275
+   },
+   "600": {
+    "one_run": 0.5875,
+    "three_runs": 0.965
+   },
+   "800": {
+    "one_run": 0.7075,
+    "three_runs": 0.975
+   },
+   "1000": {
+    "one_run": 0.7625,
+    "three_runs": 0.995
+   },
+   "1200": {
+    "one_run": 0.8575,
+    "three_runs": 0.9975
+   },
+   "1600": {
+    "one_run": 0.915,
+    "three_runs": 1.0
+   }
+  },
+  "flagged_accounts_needed_one_run": 1200,
+  "flagged_accounts_needed_three_runs": 400,
+  "active_accounts_needed_three_runs": 2039,
+  "baseline_conversion_90d": 0.091,
+  "pooled_power_90d_three_runs_rel_lift_25": {
+   "400": 0.6675,
+   "600": 0.83,
+   "800": 0.905,
+   "1000": 0.96,
+   "1200": 0.97
+  },
+  "flagged_accounts_needed_90d_three_runs": 600,
+  "active_accounts_needed_90d_three_runs": 3059
+ },
+ "recurring_baselines": {
+  "annuity_share_of_revenue": 0.1001,
+  "addon_attach_rate": 0.192,
+  "renewal_rate": 0.879
+ },
+ "guardrails": [
+  {
+   "name": "Effort diversion",
+   "check": "Control accounts' revenue vs their own previous year and vs other reps' accounts (difference-in-differences)",
+   "why": "Reps who chase flagged accounts may neglect the rest; that would inflate the measured lift"
+  },
+  {
+   "name": "Pull-forward",
+   "check": "Keep measuring both groups for 6 months after the pilot",
+   "why": "A purchase brought forward is not a new purchase"
+  },
+  {
+   "name": "Discounting",
+   "check": "Gross margin per deal, treatment vs control",
+   "why": "Reps may discount to close flagged deals"
+  },
+  {
+   "name": "Partner trust",
+   "check": "Partner complaints and deal-registration conflicts",
+   "why": "Selling solutions must not undercut partners on their own customers"
+  },
+  {
+   "name": "Permanent holdout",
+   "check": "10% of accounts stay engine-scored but untouched after the pilot",
+   "why": "Keeps measuring true lift and gives unbiased data for monthly retraining"
+  }
+ ]
+}

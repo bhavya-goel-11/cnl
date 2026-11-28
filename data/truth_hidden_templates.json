@@ -1,0 +1,1 @@
+{"RETAIL": ["commercial_display", "ip_camera", "nvr", "wifi_ap", "firewall", "ups", "printer"], "WARE": ["ai_camera", "wifi_ap", "fiber_cabling", "mini_pc", "ups", "managed_monitoring"], "WARD": ["desktop", "monitor", "printer", "access_control", "wifi_ap", "endpoint_security"], "CTRL": ["commercial_display", "server", "nas_storage", "vms_licence", "desktop", "ups", "amc"]}

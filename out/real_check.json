@@ -1,0 +1,56 @@
+{
+ "dataset": "UCI Online Retail II (Chen 2012), doi 10.24432/C5CG6D",
+ "raw_lines": 1067371,
+ "clean_lines": 731991,
+ "accounts": 5832,
+ "categories": 24,
+ "products_mapped_value_share": 0.92,
+ "countries": 41,
+ "period": "Dec 2009 - Dec 2011",
+ "train_runs": "Apr-Dec 2010",
+ "test_run": "Jun 2011, outcomes Jun-Nov 2011",
+ "test_pairs": 56370,
+ "test_accounts": 4787,
+ "test_buyers": 1741,
+ "base_rate": 0.0922,
+ "top_decile_lift": 2.46,
+ "results": {
+  "Random pick": {
+   "auc": 0.507,
+   "top1_hit": 0.338,
+   "top3_hit": 0.69,
+   "top10pct_lift": 1.06
+  },
+  "Most popular category": {
+   "auc": 0.567,
+   "top1_hit": 0.503,
+   "top3_hit": 0.785,
+   "top10pct_lift": 1.3
+  },
+  "Similar accounts": {
+   "auc": 0.653,
+   "top1_hit": 0.495,
+   "top3_hit": 0.786,
+   "top10pct_lift": 2.16
+  },
+  "Association rules": {
+   "auc": 0.589,
+   "top1_hit": 0.523,
+   "top3_hit": 0.784,
+   "top10pct_lift": 1.45
+  },
+  "Our engine": {
+   "auc": 0.701,
+   "top1_hit": 0.514,
+   "top3_hit": 0.8,
+   "top10pct_lift": 2.46
+  }
+ },
+ "not_available": [
+  "divisions",
+  "signals",
+  "CRM account type",
+  "industry",
+  "solution templates"
+ ]
+}

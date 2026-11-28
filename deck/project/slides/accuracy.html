@@ -1,0 +1,25 @@
+<section id="accuracy">
+<div class="head">
+<p class="eyebrow">2 · How we measure accuracy</p>
+<h2>Tested on six months it never saw, the engine beats every simple rule</h2>
+</div>
+<div class="row" style="gap:72px;align-items:flex-start">
+<div class="col" style="flex:1.5;gap:20px">
+<p style="color:var(--dark);font-size:26px"><b>Accounts that bought at least one of their top 3 recommended new products</b>, Jun–Nov 2026</p>
+<div class="bars">
+<div class="bar"><p>Random pick</p><div class="track"><div class="fill" style="width:53%"></div></div><p class="val">26%</p></div>
+<div class="bar"><p>Most popular product</p><div class="track"><div class="fill" style="width:51%"></div></div><p class="val">25%</p></div>
+<div class="bar"><p>Similar accounts</p><div class="track"><div class="fill" style="width:78%"></div></div><p class="val">38%</p></div>
+<div class="bar"><p>Association rules</p><div class="track"><div class="fill" style="width:80%"></div></div><p class="val">39%</p></div>
+<div class="bar"><p><b>Our engine</b></p><div class="track"><div class="fill hi" style="width:100%"></div></div><p class="val"><b>49%</b></p></div>
+</div>
+</div>
+<div class="col" style="gap:28px">
+<div class="call"><h3>0.75 AUC</h3><p>vs 0.69 for the best simple rule; 3.5× the average purchase rate in the top 10% of scores</p></div>
+<div class="call"><h3>Stable month to month</h3><p>Retrained seven times, Dec 2025 to Jun 2026: AUC between 0.75 and 0.76</p></div>
+<div class="call"><h3>Rank by value for field reps</h3><p>Ranking by expected value captures 41% of new-product revenue in the top 3, against 23% by probability</p></div>
+</div>
+</div>
+<div class="foot"><p>Trained on outcomes to May 2026; tested on 58,424 account × product pairs and 712 accounts that bought something new</p><p>9</p></div>
+<aside>This is a time-split test on the realistic world; thresholds and the template variant were chosen on an earlier window. Learned templates were picked on validation by a hair (45.9% against 45.6%) and add little; we say so rather than oversell them. Ranking is a trade-off: by probability, more accounts get a hit; by expected value, more revenue is covered. Field reps get the value list; portal nudges use the probability list.</aside>
+</section>

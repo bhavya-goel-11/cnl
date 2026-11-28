@@ -1,0 +1,435 @@
+{
+ "backtest": {
+  "Random pick": {
+   "auc": 0.503,
+   "hit_rate@3": 0.224,
+   "precision@3": 0.079,
+   "recall@3": 0.12,
+   "value_captured@3": 0.102,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 1.012
+  },
+  "Most popular product": {
+   "auc": 0.571,
+   "hit_rate@3": 0.271,
+   "precision@3": 0.102,
+   "recall@3": 0.158,
+   "value_captured@3": 0.096,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 1.309
+  },
+  "Similar accounts": {
+   "auc": 0.662,
+   "hit_rate@3": 0.332,
+   "precision@3": 0.126,
+   "recall@3": 0.206,
+   "value_captured@3": 0.151,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 2.423
+  },
+  "Association rules": {
+   "auc": 0.68,
+   "hit_rate@3": 0.338,
+   "precision@3": 0.125,
+   "recall@3": 0.198,
+   "value_captured@3": 0.17,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 2.081
+  },
+  "Engine, CNL templates only": {
+   "auc": 0.743,
+   "hit_rate@3": 0.409,
+   "precision@3": 0.163,
+   "recall@3": 0.259,
+   "value_captured@3": 0.226,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 3.278
+  },
+  "Engine, + learned templates": {
+   "auc": 0.747,
+   "hit_rate@3": 0.425,
+   "precision@3": 0.176,
+   "recall@3": 0.275,
+   "value_captured@3": 0.226,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 3.349
+  },
+  "Our engine": {
+   "auc": 0.747,
+   "hit_rate@3": 0.425,
+   "precision@3": 0.176,
+   "recall@3": 0.275,
+   "value_captured@3": 0.226,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 3.349
+  },
+  "Engine, ranked by expected value": {
+   "auc": 0.685,
+   "hit_rate@3": 0.284,
+   "precision@3": 0.103,
+   "recall@3": 0.157,
+   "value_captured@3": 0.431,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 2.145
+  }
+ },
+ "variants": {
+  "known": {
+   "validation": {
+    "auc": 0.733,
+    "hit_rate@3": 0.413,
+    "precision@3": 0.159,
+    "recall@3": 0.25,
+    "value_captured@3": 0.208,
+    "buying_accounts": 755.0,
+    "top_decile_lift": 2.922
+   },
+   "test": {
+    "auc": 0.743,
+    "hit_rate@3": 0.409,
+    "precision@3": 0.163,
+    "recall@3": 0.259,
+    "value_captured@3": 0.226,
+    "buying_accounts": 704.0,
+    "top_decile_lift": 3.278
+   }
+  },
+  "learned": {
+   "validation": {
+    "auc": 0.736,
+    "hit_rate@3": 0.415,
+    "precision@3": 0.159,
+    "recall@3": 0.251,
+    "value_captured@3": 0.197,
+    "buying_accounts": 755.0,
+    "top_decile_lift": 3.029
+   },
+   "test": {
+    "auc": 0.747,
+    "hit_rate@3": 0.425,
+    "precision@3": 0.176,
+    "recall@3": 0.275,
+    "value_captured@3": 0.226,
+    "buying_accounts": 704.0,
+    "top_decile_lift": 3.349
+   }
+  }
+ },
+ "chosen_variant": "learned",
+ "calibration": [
+  {
+   "bucket": 0,
+   "pred": 0.0014,
+   "obs": 0.001
+  },
+  {
+   "bucket": 1,
+   "pred": 0.0061,
+   "obs": 0.0054
+  },
+  {
+   "bucket": 2,
+   "pred": 0.0098,
+   "obs": 0.0089
+  },
+  {
+   "bucket": 3,
+   "pred": 0.0132,
+   "obs": 0.0116
+  },
+  {
+   "bucket": 4,
+   "pred": 0.0171,
+   "obs": 0.0136
+  },
+  {
+   "bucket": 5,
+   "pred": 0.0217,
+   "obs": 0.0205
+  },
+  {
+   "bucket": 6,
+   "pred": 0.0273,
+   "obs": 0.0211
+  },
+  {
+   "bucket": 7,
+   "pred": 0.0353,
+   "obs": 0.0311
+  },
+  {
+   "bucket": 8,
+   "pred": 0.0485,
+   "obs": 0.0435
+  },
+  {
+   "bucket": 9,
+   "pred": 0.0918,
+   "obs": 0.0789
+  }
+ ],
+ "walk_forward": [
+  {
+   "auc": 0.736,
+   "hit_rate@3": 0.415,
+   "precision@3": 0.159,
+   "recall@3": 0.251,
+   "value_captured@3": 0.197,
+   "buying_accounts": 755.0,
+   "top_decile_lift": 3.029,
+   "cutoff": 24
+  },
+  {
+   "auc": 0.73,
+   "hit_rate@3": 0.4,
+   "precision@3": 0.16,
+   "recall@3": 0.246,
+   "value_captured@3": 0.188,
+   "buying_accounts": 750.0,
+   "top_decile_lift": 2.987,
+   "cutoff": 25
+  },
+  {
+   "auc": 0.728,
+   "hit_rate@3": 0.385,
+   "precision@3": 0.155,
+   "recall@3": 0.24,
+   "value_captured@3": 0.185,
+   "buying_accounts": 748.0,
+   "top_decile_lift": 2.89,
+   "cutoff": 26
+  },
+  {
+   "auc": 0.727,
+   "hit_rate@3": 0.386,
+   "precision@3": 0.155,
+   "recall@3": 0.239,
+   "value_captured@3": 0.192,
+   "buying_accounts": 731.0,
+   "top_decile_lift": 2.882,
+   "cutoff": 27
+  },
+  {
+   "auc": 0.734,
+   "hit_rate@3": 0.397,
+   "precision@3": 0.16,
+   "recall@3": 0.247,
+   "value_captured@3": 0.2,
+   "buying_accounts": 730.0,
+   "top_decile_lift": 3.003,
+   "cutoff": 28
+  },
+  {
+   "auc": 0.738,
+   "hit_rate@3": 0.428,
+   "precision@3": 0.171,
+   "recall@3": 0.273,
+   "value_captured@3": 0.223,
+   "buying_accounts": 712.0,
+   "top_decile_lift": 3.269,
+   "cutoff": 29
+  },
+  {
+   "auc": 0.747,
+   "hit_rate@3": 0.425,
+   "precision@3": 0.176,
+   "recall@3": 0.275,
+   "value_captured@3": 0.226,
+   "buying_accounts": 704.0,
+   "top_decile_lift": 3.349,
+   "cutoff": 30
+  }
+ ],
+ "importance": {
+  "cat_idx": 0.191,
+  "acc_type": 0.163,
+  "assoc_max": 0.137,
+  "log_spend": 0.066,
+  "div_recency": 0.06,
+  "lift_max": 0.052,
+  "tenure": 0.039,
+  "vert_aff": 0.034,
+  "recency": 0.03,
+  "n_cats": 0.03,
+  "cov6_known": 0.026,
+  "knn": 0.022,
+  "pop": 0.019,
+  "cov6_mined": 0.018,
+  "n_divs": 0.016,
+  "has_div_rel": 0.015,
+  "cov12_known": 0.015,
+  "sig_cat_hint": 0.013,
+  "region": 0.011,
+  "inter6": 0.011,
+  "sig_n3": 0.009,
+  "vert_known": 0.007,
+  "deal3": 0.007,
+  "cov12_mined": 0.002,
+  "division_idx": 0.002,
+  "npart_known": 0.002,
+  "npart_mined": 0.001,
+  "sig_sol_hint": 0.001
+ },
+ "mined_now": [
+  [
+   "desktop",
+   "nas_storage",
+   "server",
+   "vms_licence"
+  ],
+  [
+   "amc",
+   "commercial_display",
+   "server",
+   "vms_licence"
+  ],
+  [
+   "amc",
+   "nas_storage",
+   "server",
+   "ups"
+  ],
+  [
+   "ai_camera",
+   "fiber_cabling",
+   "mini_pc",
+   "wifi_ap"
+  ],
+  [
+   "amc",
+   "attendance_sw",
+   "biometric_terminal",
+   "ip_camera"
+  ],
+  [
+   "ai_camera",
+   "managed_monitoring",
+   "server",
+   "vms_licence"
+  ],
+  [
+   "commercial_display",
+   "nas_storage",
+   "server"
+  ],
+  [
+   "ai_camera",
+   "managed_monitoring",
+   "wifi_ap"
+  ],
+  [
+   "access_control",
+   "attendance_sw",
+   "biometric_terminal"
+  ],
+  [
+   "core_switch",
+   "managed_monitoring",
+   "poe_switch"
+  ],
+  [
+   "commercial_display",
+   "mini_pc",
+   "vc_camera"
+  ],
+  [
+   "fiber_cabling",
+   "managed_monitoring",
+   "mini_pc"
+  ],
+  [
+   "classroom_sw",
+   "interactive_panel",
+   "mini_pc"
+  ]
+ ],
+ "mined_test": [
+  [
+   "desktop",
+   "nas_storage",
+   "server",
+   "vms_licence"
+  ],
+  [
+   "amc",
+   "commercial_display",
+   "server",
+   "vms_licence"
+  ],
+  [
+   "amc",
+   "nas_storage",
+   "server",
+   "ups"
+  ],
+  [
+   "ai_camera",
+   "fiber_cabling",
+   "mini_pc",
+   "wifi_ap"
+  ],
+  [
+   "firewall",
+   "poe_switch",
+   "printer",
+   "wifi_ap"
+  ],
+  [
+   "commercial_display",
+   "desktop",
+   "laptop",
+   "server"
+  ],
+  [
+   "commercial_display",
+   "nas_storage",
+   "server"
+  ],
+  [
+   "ai_camera",
+   "managed_monitoring",
+   "wifi_ap"
+  ],
+  [
+   "commercial_display",
+   "mini_pc",
+   "vc_camera"
+  ],
+  [
+   "fiber_cabling",
+   "managed_monitoring",
+   "mini_pc"
+  ],
+  [
+   "amc",
+   "attendance_sw",
+   "biometric_terminal"
+  ],
+  [
+   "access_control",
+   "biometric_terminal",
+   "managed_monitoring"
+  ],
+  [
+   "classroom_sw",
+   "interactive_panel",
+   "mini_pc"
+  ]
+ ],
+ "template_recovery": {
+  "SURV": 0.2,
+  "AIVA": 0.5,
+  "BRANCH": 0.57,
+  "CLASS": 0.6,
+  "MEET": 0.6,
+  "ACCESS": 0.6,
+  "EDGE": 0.57,
+  "CAMPUS": 0.43,
+  "RETAIL": 0.38,
+  "WARE": 0.67,
+  "WARD": 0.25,
+  "CTRL": 0.57
+ },
+ "test_rows": 59581,
+ "test_pos_rate": 0.023547775297494168
+}

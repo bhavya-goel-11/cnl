@@ -1,0 +1,65 @@
+:root{--dark:#12161A;--light:#F6F6F3;--steel:#DDE2E6;--blue:#1F5FAD;--orange:#C2410C;--body:#3E4852;--mute:#5F6B76;--line:#C9D0D6;--soft:#ECEEEB;--onDark:#C9D3DC}
+body{font-family:Inter,Arial,sans-serif;color:var(--dark)}
+section{padding:128px 128px 160px;background:var(--light);color:var(--dark);display:flex;flex-direction:column;gap:44px;counter-increment:page;position:relative}
+section.steel{background:var(--steel)}
+section.dark{background:var(--dark);color:var(--light)}
+h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:120px;font-weight:700;line-height:1.0;letter-spacing:-2px;margin:0}
+h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:56px;font-weight:700;line-height:1.08;letter-spacing:-1px;margin:0}
+h3{font-family:'Space Grotesk',Arial,sans-serif;font-size:36px;font-weight:600;line-height:1.15;margin:0}
+p{font-size:28px;line-height:1.4;color:var(--body);margin:0}
+.dark p{color:var(--onDark)}
+.dark h2,.dark h3{color:var(--light)}
+.eyebrow{font-size:24px;font-weight:600;color:var(--blue)}
+.dark .eyebrow{color:#8FB8E8}
+.lead{font-size:36px;line-height:1.35;color:var(--body)}
+.dark .lead{color:var(--onDark)}
+.head{display:flex;flex-direction:column;gap:16px}
+.foot{position:absolute;left:128px;top:952px;width:1664px;display:flex;justify-content:space-between}
+.foot p{font-size:24px;color:var(--mute)}
+.dark .foot p{color:#8E9AA5}
+.num{font-family:'Space Grotesk',Arial,sans-serif;font-size:120px;font-weight:700;line-height:1;letter-spacing:-2px;color:var(--dark)}
+.num.blue{color:var(--blue)}
+.dark .num{color:var(--light)}
+.mid{font-family:'Space Grotesk',Arial,sans-serif;font-size:64px;font-weight:700;line-height:1;color:var(--dark)}
+.dark .mid{color:var(--light)}
+.row{display:flex;gap:32px}
+.col{display:flex;flex-direction:column;gap:20px;flex:1}
+.card{background:#FFFFFF;border:2px solid var(--line);border-radius:12px;padding:36px;display:flex;flex-direction:column;gap:16px;flex:1}
+.steel .card{border-color:#BCC5CD}
+.card.dk{background:#1E242A;border-color:#2E363E}
+.card p.small,.small{font-size:24px;line-height:1.4}
+.tag{font-size:24px;font-weight:600;color:var(--blue)}
+.k{font-family:'Space Grotesk',Arial,sans-serif;font-size:44px;font-weight:700;line-height:1;color:var(--blue)}
+.stats{display:flex;gap:56px}
+.stat{display:flex;flex-direction:column;gap:10px;flex:1}
+.stat p{font-size:24px}
+.stat .mid{font-size:64px}
+.stat .k{font-size:44px}
+table.t th{text-align:left}
+table.t{font-size:24px;color:var(--dark);width:100%}
+.note{font-size:24px;color:var(--mute)}
+.bars{display:flex;flex-direction:column;gap:18px}
+.bar{display:flex;align-items:center;gap:24px}
+.bar p{font-size:26px;width:380px;color:var(--dark)}
+.bar .track{flex:1;height:44px;background:var(--soft);border-radius:6px;overflow:hidden;display:flex}
+.bar .fill{height:44px;background:#AEB8C1}
+.bar .fill.hi{background:var(--blue)}
+.bar .val{font-size:26px;width:250px;text-align:right;color:var(--dark);white-space:nowrap}
+.shot{border:2px solid var(--line);border-radius:12px;object-fit:contain;background:#FFFFFF}
+.call{display:flex;flex-direction:column;gap:8px;border-top:3px solid var(--blue);padding-top:16px}
+.call h3{font-size:30px}
+.call p{font-size:24px}
+.step{background:#FFFFFF;border:2px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.step .k{font-size:40px}
+.step h3{font-size:30px}
+.step p{font-size:24px;line-height:1.35}
+.pill{font-size:24px;font-weight:600;background:var(--dark);color:var(--light);border-radius:999px;padding:10px 22px}
+.pill.blue{background:var(--blue)}
+.pill.ghost{background:#FFFFFF;color:var(--dark);border:2px solid var(--line)}
+.pill.warn{background:var(--orange)}
+.ladder{display:flex;gap:0}
+.rung{flex:1;padding:24px 28px;display:flex;flex-direction:column;gap:8px;border-left:2px solid var(--line)}
+.rung .k{font-size:56px}
+.rung p{font-size:24px}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.in{animation:rise 500ms ease-out both;animation-delay:calc(var(--i) * 110ms)}

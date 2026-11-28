@@ -1,0 +1,78 @@
+# CNL Opportunity Engine
+
+Creative Newtech × E-Cell IIT Bombay, Problem statement 1: grow wallet share and move from product to solution selling.
+
+Everything runs end to end on synthetic data. The test world is built to **disagree** with the engine: half the
+projects don't follow CNL's solution templates (a quarter follow 4 hidden templates, a quarter are ad-hoc), signals are
+rare and noisy, customers have branches in several states, and the CRM is missing fields for about a third of companies.
+
+v3 adds: upsell, wallet-share and retention opportunities; recurring add-ons and renewal risk; SHAP reason codes;
+draft proposals with sized quantities; ranking by expected gross margin; solution-architect and direct-vs-partner
+routing; a regulatory section (GST e-invoicing, DPDP); and pilot guardrails.
+
+The three caveats of a synthetic study are tested head-on:
+- **Real data**: the same model runs on real B2B invoices (UCI Online Retail II, a UK wholesaler) – `real_check.py`.
+- **No circular sizing**: proposal quantities are learned from invoices; the engine is never given the test world's ratios.
+- **Assumptions**: margins and costs come from published figures, and every assumed rate is stress-tested – `sensitivity.py`.
+
+## Run it
+
+```bash
+pip install pandas numpy scikit-learn lightgbm rapidfuzz scipy
+cd src
+python generate.py realistic ../data      # or: aligned | harsh
+python unify.py ../data                   # 1. records -> accounts (PAN, e-invoice GSTIN, fuzzy name + contacts); CRM imputation
+python engine.py ../data ../out           # 2. features, LightGBM, validation/test split, walk-forward, learned templates (~5 min)
+python upsell.py ../data ../out           # 2. wallet gap, retention drift, renewal risk, refresh, add-ons, upgrades
+python opportunities.py ../data ../out    # 2b/3. thresholds + calibration on validation, test report, SHAP reasons,
+                                          #       proposals, margin ranking, routing, digests, CRM export
+python pilot.py ../data ../out            # 5. pilot power analysis, guardrails, break-even (costs from published prices)
+python sensitivity.py ../out              # does the field list survive wrong margins / rates?
+python real_check.py retail.csv ../out    # real-data check; retail.csv = both sheets of the UCI workbook (link below)
+python export.py                          # prototype data in ../site and headline stats
+./run_scenario.sh aligned; ./run_scenario.sh harsh   # robustness worlds (optional)
+python verify_deck.py                     # (from repo root) flags any slide number no output explains
+```
+
+Serve `site/` with `python -m http.server` to use the prototype offline.
+
+## Honest split of the data
+
+| Window | Months | Used for |
+|---|---|---|
+| Training | cutoffs Jul 2024 – Dec 2025 | fitting models |
+| Validation | Dec 2025 run, outcomes to May 2026 | choosing the template variant, tuning thresholds, calibrating |
+| Test | Jun 2026 run, outcomes Jun–Nov 2026 | every reported number, never used for tuning |
+| Live | today (28 Nov 2026) | the prototype's opportunities |
+
+Files starting `truth_` hold ground truth; the pipeline never reads them (only the evaluation does).
+
+## Key results (realistic world, test window)
+
+- Unification: 7,422 records → 2,207 accounts; pair precision 99.3%, recall 93.8%; 99.9% of invoice value on the right account; 78% of multi-site customers kept whole
+- Cross-sell: AUC 0.75 (best simple rule 0.69); 49% top-3 hit vs 39% for association rules; AUC 0.75–0.76 across 7 monthly retrains
+- Solutions: 32% bought within 6 months vs 15% for a random solution
+- Wallet gap: flagged pairs truly under-served 45% of the time vs 22%
+- Retention: top 10% of drift scores catch 25% of truly drifting accounts (chance 10%)
+- Renewal risk: riskiest fifth lapse 20% of the time vs 12% overall
+- Robustness: easy / realistic / harsh worlds give AUC 0.82 / 0.75 / 0.75 and stay 7–10 points ahead of the best rule on top-3 hits
+- Proposal sizing: quantities learned from first purchases are within 25% median error (rules of thumb given to the engine: 36%; typical order: 50%; the test world's hidden true ratios: 22%)
+- Real data (UCI Online Retail II, 5,832 business customers, 24 product categories, test Jun–Nov 2011): AUC 0.70 vs 0.65 for the best simple rule; top 10% of scores buy at 2.5× the base rate (best rule 2.2×); top-3 hit 80% vs 79%; top-1 hit 51% vs 52% for association rules
+- Assumptions: redrawing every margin and rate across wide ranges keeps a median 93% of the field list (5th percentile 87%); assumed margins blend to 8.3%, inside CNL's reported 6.9–9.6% gross margin
+- Pilot: primary metric = flagged products bought within 90 days (9.1% baseline); ~3,100 active accounts (about 600 receiving opportunities) for 80% power on a 25% relative lift; revenue as the primary metric would need ~7,600
+- Pilot cost from published salaries and AWS prices: ₹5.5–12.5 L for 6 months; break-even ₹1.4–3.3 Cr of incremental revenue at CNL's FY26 EBITDA margin of 3.83%
+
+## What is still assumed
+
+The CNL world is synthetic (the real-data check covers the core model only: the retail log has no divisions,
+signals or CRM). The GST registry lookup is simulated; industries can't be inferred from purchases (left unknown);
+partners' end customers are invisible except via deal registrations/RFQs; demo activity after creation is simulated.
+Relative margins between divisions, gap-recovery, save and refresh rates remain estimates until the pilot measures
+them – the sensitivity check shows the field list barely moves if they are wrong. Refresh can't be tested on 36 months.
+
+## Data and sources
+
+- Real-data check: Chen, D. (2012). Online Retail II. UCI Machine Learning Repository, https://doi.org/10.24432/C5CG6D (CC BY 4.0). Not included; download and export both sheets to `retail.csv`.
+- CNL FY26 results: total income ₹2,717.51 Cr, EBITDA ₹104.00 Cr (3.83%) – CNL media release, May 2026.
+- Salaries: Indeed India (data analyst), Payscale India (inside sales). Cloud: AWS Mumbai prices via DoiT and Bytebase. USD/INR 95 (Wise).
+- GST e-invoicing: CBIC notifications; DPDP Act 2023 and DPDP Rules 2025.

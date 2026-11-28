@@ -1,0 +1,25 @@
+<section id="testworld">
+<div class="head">
+<p class="eyebrow">How we tested it</p>
+<h2>We generated a test world designed to disagree with our own engine</h2>
+</div>
+<div class="row" style="gap:56px;align-items:flex-start">
+<div class="col" style="gap:22px">
+<div class="call"><h3>2,000 companies, 2,393 sites</h3><p>36 months, 61,643 invoice lines; 7,422 messy division records, 29% with no GSTIN; 35% with no CRM type or industries</p></div>
+<div class="call"><h3>Customers split their spend</h3><p>Each account buys only part of each product’s need from CNL; the rest goes to competitors</p></div>
+<div class="call"><h3>12% start drifting away</h3><p>Their reorders decay month by month after a random start date</p></div>
+</div>
+<div class="col" style="flex:1.3;gap:22px">
+<h3>Where the 3,873 projects came from</h3>
+<div class="bars">
+<div class="bar"><p>CNL’s 8 templates, parts dropped or added</p><div class="track"><div class="fill hi" style="width:100%"></div></div><p class="val">1,956</p></div>
+<div class="bar"><p>4 templates the engine never sees</p><div class="track"><div class="fill" style="width:50%"></div></div><p class="val">969</p></div>
+<div class="bar"><p>Ad-hoc bundles</p><div class="track"><div class="fill" style="width:48%"></div></div><p class="val">948</p></div>
+</div>
+<p class="small">Signals come before only 30% of projects, among random noise. Partners register deals for 30% of theirs.</p>
+</div>
+</div>
+<p class="note">Assumed, not found: what share of each project CNL wins, how fast drifting accounts fade and how often renewals lapse. These are inputs, never findings.</p>
+<div class="foot"><p>Generator: src/generate.py · ground truth kept in files the pipeline never reads</p><p>4</p></div>
+<aside>A model tested on data built from its own assumptions looks better than it is. So the realistic world breaks them on purpose: half the projects ignore CNL’s templates, signals are rare and noisy, customers have branches in several states, and part of every account’s spend goes to competitors. The ground truth lets us check things real data never reveals, such as each account’s true share of wallet and which accounts are really drifting.</aside>
+</section>

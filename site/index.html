@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNL Opportunity Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a sales operations desk used daily by reps and their head
+   IDEA a dispatch board: the engine writes job tickets, the desk routes and chases them
+   PICTURE the live queue and the open ticket, with its evidence, team and SLA clock
+   COLOUR steel panel, white tickets, black ink, alarm red only for SLA breaches, six muted division hues
+   TYPE Inter Tight for headings and figures, Inter for text
+   LAYOUT laptop: queue column + ticket sheet; 720px: same, narrower; phone: queue then ticket */
+:root{color-scheme:light dark;--bg:light-dark(#d5dbe0,#16191c);--panel:light-dark(#ffffff,#1f2327);--ink:light-dark(#0d0f11,#eceff1);--mute:light-dark(#4f5a63,#a3adb5);--line:light-dark(#c3cbd2,#353b41);--soft:light-dark(#eef1f4,#262b30);--alarm:#e8251a;--alarmbg:light-dark(#fde8e6,#3a1d1b);--amber:light-dark(#9a5b00,#f0b45a);--amberbg:light-dark(#fff3dc,#33280f);--ok:light-dark(#0f7a4a,#5fd39c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.fig-n{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+button,select,input{font:inherit;color:inherit}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px max(16px,3vw);background:var(--ink);color:var(--bg)}
+.top h1{font-size:20px;color:light-dark(#fff,#0d0f11)}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{color:light-dark(#d5dbe0,#2b3136);text-decoration:none;padding:8px 12px;border-radius:6px;font-weight:500}
+.top nav a.on{background:light-dark(#fff,#0d0f11);color:var(--ink)}
+.clock{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:light-dark(#d5dbe0,#2b3136)}
+.clock b{color:light-dark(#fff,#0d0f11);white-space:nowrap}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:9px 14px;min-height:40px;cursor:pointer;font-weight:500}
+.btn:hover{border-color:var(--ink)}
+.btn:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,.q:focus-visible{outline:2px solid #2f6db5;outline-offset:2px}
+.btn.pri{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.btn.bad{color:var(--alarm)}
+.top .btn{background:transparent;color:light-dark(#fff,#0d0f11);border-color:light-dark(#5c6670,#9aa3ab)}
+.note{font-size:13px;color:var(--mute);padding:6px max(16px,3vw) 0}
+.wrap{padding:12px max(16px,3vw) 40px}
+.view{display:none}.view.on{display:block}
+.desk{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:14px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.side{padding:14px;position:sticky;top:10px;max-height:calc(100vh - 20px);display:flex;flex-direction:column;gap:10px}
+.side select{width:100%;min-height:44px;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px;min-height:34px}
+.chip.on{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.qlist{overflow:auto;display:flex;flex-direction:column;gap:6px;padding-right:2px}
+.q{display:block;text-align:left;width:100%;border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:10px 12px;cursor:pointer}
+.q.sel{border-color:var(--ink);box-shadow:inset 3px 0 0 var(--ink)}
+.q .t{font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.q .a{color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.q .m{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:4px;font-size:12px}
+.dots{display:inline-flex;gap:3px}.dots i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.pill{border-radius:4px;padding:1px 7px;font-size:12px;background:var(--soft);white-space:nowrap}
+.pill.l1{background:var(--amberbg);color:var(--amber)}.pill.l2,.pill.l3{background:var(--alarm);color:#fff}
+.pill.won{background:light-dark(#dff5ea,#173527);color:var(--ok)}
+.sub{font-size:13px;color:var(--mute)}
+.sheet{padding:clamp(14px,2vw,24px);display:grid;gap:18px}
+.sheet h2{font-size:clamp(24px,3vw,34px)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px}
+.fig-b{background:var(--soft);border-radius:6px;padding:10px 12px}
+.fig-n{font-size:clamp(20px,2.4vw,26px);white-space:nowrap}
+.fig-l{font-size:13px;color:var(--mute)}
+.banner{border-radius:6px;padding:10px 12px;font-weight:500}
+.banner.l1{background:var(--amberbg);color:var(--amber)}.banner.l2,.banner.l3{background:var(--alarmbg);color:var(--alarm)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.acts input,.acts select{min-height:40px;border:1px solid var(--line);border-radius:6px;padding:6px 8px;background:var(--panel);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+h3{font-size:17px;margin-bottom:8px}
+ul.ev{margin:0;padding-left:18px}ul.ev li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--mute);font-size:12.5px;border-bottom:1px solid var(--line);padding:6px 8px}
+td{border-bottom:1px solid var(--soft);padding:7px 8px;vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:var(--ink)}
+.dchip{display:inline-flex;align-items:center;gap:5px;font-size:13px;white-space:nowrap}.dchip i{width:9px;height:9px;border-radius:2px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{padding:2px 0 8px 12px;position:relative;font-size:14px}.tl li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--ink)}
+.tl time{color:var(--mute);font-size:12.5px;margin-right:6px;white-space:nowrap}
+.qgrid{display:grid;grid-template-columns:150px repeat(8,minmax(0,1fr)) 70px;gap:3px;align-items:end;font-size:12.5px}
+.qgrid .c{height:34px;display:flex;align-items:flex-end}.qgrid .c i{display:block;width:100%;border-radius:2px 2px 0 0}
+.hd{padding:clamp(14px,2vw,22px);margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:10px}
+.kpi .fig-n{font-size:clamp(24px,3vw,34px)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;margin-bottom:14px}
+.row{display:grid;grid-template-columns:minmax(7em,14.5em) minmax(0,1fr) auto;gap:10px;align-items:center;padding:5px 0;font-size:14px}
+.row .bar{height:14px}
+.stations{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:6px 0 4px}
+.st{padding:16px 14px;border-right:1px solid var(--line);position:relative}
+.st:last-child{border-right:0}
+.st .k{font-family:"Inter Tight",Inter,sans-serif;font-size:clamp(26px,3vw,38px);font-weight:600;line-height:1}
+.st h3{margin:10px 0 6px}
+.st p{margin:0;font-size:14px;color:var(--mute)}
+.empty{padding:30px;color:var(--mute)}
+@media(max-width:860px){.desk{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:none}.qlist{max-height:46vh}.grid2,.two{grid-template-columns:minmax(0,1fr)}.stations{grid-template-columns:minmax(0,1fr)}.st{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.qgrid{grid-template-columns:90px repeat(8,minmax(0,1fr)) 54px}.clock{margin-left:0}table{font-size:13px}th,td{padding:6px 4px}.row{grid-template-columns:minmax(6em,8em) minmax(0,1fr) auto}}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:in .18s ease-out}@keyframes in{from{opacity:.4;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>CNL Opportunity Desk</h1>
+  <nav aria-label="Views">
+    <a href="#rep" id="t-rep">Salesperson</a>
+    <a href="#head" id="t-head">Sales head</a>
+    <a href="#how" id="t-how">How it works</a>
+  </nav>
+  <div class="clock">Today <b id="today">28 Nov 2026</b>
+    <button class="btn" id="sigbtn" title="Watch the engine turn an incoming signal into a routed opportunity">Simulate a signal</button>
+    <button class="btn" id="adv" title="Move the clock forward to watch SLA reminders and escalations fire">Advance a day</button>
+    <button class="btn" id="reset">Reset demo</button>
+  </div>
+</header>
+<p class="note">Synthetic data (realistic scenario): 2,000 companies across 2,393 sites, 36 months of invoices, six divisions. Activity after an opportunity is created is simulated. Prototype for the Creative Newtech × E-Cell IIT Bombay challenge.</p>
+<main class="wrap">
+  <section class="card hd" id="sigpanel" style="display:none"></section>
+  <section class="view" id="v-rep">
+    <div class="desk">
+      <aside class="card side">
+        <label class="sub" for="rep">Signed in as</label>
+        <select id="rep"></select>
+        <div class="sub" id="repsum"></div>
+        <div class="acts"><button class="btn" id="dig">Weekly digest</button><button class="btn" id="csv">Copy queue for CRM</button></div>
+        <div id="digbox" class="sub" style="display:none;white-space:pre-wrap;background:var(--soft);border-radius:6px;padding:10px;max-height:240px;overflow:auto"></div>
+        <div class="chips" id="kinds"></div>
+        <div class="qlist" id="queue"></div>
+      </aside>
+      <article class="card" id="sheet"></article>
+    </div>
+  </section>
+  <section class="view" id="v-head"></section>
+  <section class="view" id="v-how"></section>
+</main>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr = v => { v = Math.round(v || 0); if (v >= 1e7) return '₹' + (v/1e7).toFixed(2) + ' Cr'; if (v >= 1e5) return '₹' + (v/1e5).toFixed(1) + ' L'; return '₹' + v.toLocaleString('en-IN'); };
+const pct = v => Math.round(v * 100) + '%';
+const pct1 = v => (v * 100).toFixed(1) + '%';
+const DIVC = {SEC:'#2f6db5', NET:'#14917f', CMP:'#6a55c2', AVD:'#c77d12', PWR:'#6f7f1f', SWS:'#c23f78'};
+const OPEN = ['New','Accepted','Contacted','Quoted'];
+const STAGES = ['New','Accepted','Contacted','Quoted','Won','Lost'];
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtD = d => { const x = new Date(d + 'T00:00:00Z'); return x.getUTCDate() + ' ' + MON[x.getUTCMonth()] + ' ' + x.getUTCFullYear(); };
+const days = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
+const bdays = (a, b) => { let n = 0, d = new Date(a + 'T00:00:00Z'); const e = new Date(b + 'T00:00:00Z'); while (d < e) { d.setUTCDate(d.getUTCDate() + 1); if (d.getUTCDay() !== 0) n++; } return n; };
+const addB = (a, k) => { const d = new Date(a + 'T00:00:00Z'); while (k > 0) { d.setUTCDate(d.getUTCDate() + 1); if (d.getUTCDay() !== 0) k--; } return d.toISOString().slice(0, 10); };
+const addDays = (d, n) => { const x = new Date(d + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+const KEY = 'cnl-desk-v1';
+let M, ACC = {}, OPPS = [], BYID = {}, REP = {}, S = {};
+
+function store() { try { localStorage.setItem(KEY, JSON.stringify({today: S.today, rep: S.rep, sel: S.sel, o: OPPS.map(o => [o.id, o.stage, o.owner, o.history, o.last_activity, o.won_value, o.lost_reason, o.f])})); } catch (e) {} }
+function restore() { try { const r = JSON.parse(localStorage.getItem(KEY)); if (!r) return; S.today = r.today; S.rep = r.rep; S.sel = r.sel; for (const [id, st, ow, h, la, wv, lr, f] of r.o) { const o = BYID[id]; if (o) Object.assign(o, {stage: st, owner: ow, history: h, last_activity: la, won_value: wv, lost_reason: lr, f}); } } catch (e) {} }
+
+const repName = id => REP[id] ? REP[id].name : id;
+const repTag = id => { const r = REP[id]; if (!r) return id; if (r.role === 'Division rep') return M.divisions[r.division] + ', ' + r.region; return r.role + (r.region !== 'ALL' ? ', ' + r.region : r.division !== 'ALL' ? ', ' + M.divisions[r.division] : ''); };
+const headFor = o => { const r = REP[o.owner]; return r && r.role === 'Division rep' ? 'H-' + r.division : 'SH'; };
+const dealSize = o => o.kind === 'Renewal' ? o.renewal_value : Math.round(o.ev / Math.max(o.p_any, 0.05));
+const log = (o, event, by, date) => { o.history.push({date: date || S.today, event, by}); o.last_activity = date || S.today; };
+
+function sla(o) {
+  if (!OPEN.includes(o.stage)) return null;
+  if (o.owner === 'IS' && o.stage !== 'New') return {lvl: 0, txt: 'Automated follow-up running (portal bundle + email); inside sales calls if the account clicks through'};
+  if (o.stage === 'New') {
+    const a = bdays(o.created, S.today);
+    if (a >= 14) return {lvl: 3, txt: `Not accepted in ${a} working days: moved to ${repName(o.owner)} for reassignment, sales head alerted`};
+    if (a >= 7) return {lvl: 2, txt: `Not accepted in ${a} working days: escalated to ${repName(headFor(o))}`};
+    if (a >= 3) return {lvl: 1, txt: `Not accepted in ${a} working days: reminder sent`};
+    return {lvl: 0, txt: `Assigned ${a === 0 ? 'today' : a + (a === 1 ? ' working day' : ' working days') + ' ago'}`};
+  }
+  const q = bdays(o.last_activity, S.today);
+  if (q >= 45) return {lvl: 3, txt: `No activity in ${q} working days: on the sales head's review list`};
+  if (q >= 21) return {lvl: 2, txt: `No activity in ${q} working days: flagged to ${repName(headFor(o))}`};
+  if (q >= 10) return {lvl: 1, txt: `No activity in ${q} working days: nudge sent`};
+  return {lvl: 0, txt: `Last activity ${q === 0 ? 'today' : q + (q === 1 ? ' working day' : ' working days') + ' ago'}`};
+}
+// the SLA engine: logs reminders / escalations once, and moves unaccepted tickets after 14 days
+function runSLA() {
+  for (const o of OPPS) {
+    o.f = o.f || {};
+    if (o.stage !== 'New') continue;
+    const a = bdays(o.created, S.today);
+    if (a >= 3 && !o.f.r) { o.f.r = 1; o.history.push({date: addB(o.created, 3), event: 'SLA: reminder sent to ' + repName(o.owner), by: 'Engine'}); }
+    if (a >= 7 && !o.f.e) { o.f.e = 1; o.history.push({date: addB(o.created, 7), event: 'SLA: escalated to ' + repName(headFor(o)), by: 'Engine'}); }
+    if (a >= 14 && !o.f.m) { o.f.m = 1; const h = headFor(o); o.history.push({date: addB(o.created, 14), event: `SLA: moved from ${repName(o.owner)} to ${repName(h)} for reassignment; sales head alerted`, by: 'Engine'}); o.owner = h; }
+  }
+}
+
+// ------------------------------------------------------------------ salesperson view
+function repOptions() {
+  const groups = {};
+  for (const r of M.reps) { const g = r.role === 'Division rep' ? M.divisions[r.division] : r.role + 's'; (groups[g] = groups[g] || []).push(r); }
+  $('#rep').innerHTML = Object.entries(groups).map(([g, rs]) => `<optgroup label="${esc(g)}">${rs.map(r => `<option value="${esc(r.rep_id)}">${esc(r.name)}${r.region !== 'ALL' ? ' · ' + esc(r.region) : ''}</option>`).join('')}</optgroup>`).join('');
+}
+function myOpps() { return OPPS.filter(o => o.owner === S.rep); }
+function renderQueue() {
+  $('#rep').value = S.rep;
+  const mine = myOpps();
+  const open = mine.filter(o => OPEN.includes(o.stage));
+  const sup = OPPS.filter(o => (o.collaborators || []).includes(S.rep) && OPEN.includes(o.stage));
+  $('#repsum').textContent = `${open.length} open · ${inr(open.reduce((s, o) => s + o.ev, 0))} expected value · supporting ${sup.length} more`;
+  const kinds = ['All', 'Solutions', 'Grow', 'Keep', 'Supporting', 'Closed'];
+  const GROUP = {Solutions: ['Solution'], Grow: ['Cross-sell', 'Upgrade', 'Volume upsell', 'Refresh'], Keep: ['Retention', 'Renewal']};
+  $('#kinds').innerHTML = kinds.map(k => `<button class="chip${S.kind === k ? ' on' : ''}" data-k="${k}">${k}${GROUP[k] ? ' ' + open.filter(o => GROUP[k].includes(o.kind)).length : ''}</button>`).join('');
+  let list = S.kind === 'Supporting' ? sup : S.kind === 'Closed' ? mine.filter(o => !OPEN.includes(o.stage)) : open.filter(o => S.kind === 'All' || (GROUP[S.kind] || []).includes(o.kind));
+  list = list.slice().sort((a, b) => ((sla(b)?.lvl || 0) - (sla(a)?.lvl || 0)) || (b.kind === 'Retention') - (a.kind === 'Retention') || ((b.egm || 0) - (a.egm || 0)));
+  $('#queue').innerHTML = list.length ? list.map(o => {
+    const s = sla(o), a = ACC[o.account_id];
+    const divs = [...new Set(o.components.map(c => c.division))];
+    return `<button class="q${o.id === S.sel ? ' sel' : ''}" data-id="${esc(o.id)}">
+      <span class="t"><span>${esc(o.title)}</span><span style="white-space:nowrap">${inr(o.ev)}</span></span>
+      <span class="a" style="display:block">${esc(a ? a.name : o.account_id)}</span>
+      <span class="m"><span class="dots">${divs.map(d => `<i style="background:${DIVC[d]}" title="${esc(M.divisions[d])}"></i>`).join('')}</span>
+      <span class="pill">${esc(o.kind)}</span><span class="pill${o.stage === 'Won' ? ' won' : ''}">${esc(o.stage)}</span>
+      ${s && s.lvl ? `<span class="pill l${s.lvl}">${s.lvl >= 2 ? 'Overdue' : 'Reminder'}</span>` : ''}</span></button>`;
+  }).join('') : `<p class="empty">Nothing here. Pick another filter or rep.</p>`;
+  if (!list.find(o => o.id === S.sel)) S.sel = list[0]?.id;
+  renderSheet();
+}
+
+function renderSheet() {
+  const o = BYID[S.sel];
+  if (!o) { $('#sheet').innerHTML = `<p class="empty">Select an opportunity from the queue.</p>`; return; }
+  document.querySelectorAll('.q').forEach(b => b.classList.toggle('sel', b.dataset.id === o.id));
+  const a = ACC[o.account_id] || {}, s = sla(o);
+  const acts = actions(o);
+  const credit = o.credit ? Object.entries(o.credit).sort((x, y) => y[1] - x[1]) : null;
+  $('#sheet').innerHTML = `<div class="sheet">
+    <div><div class="sub">${esc(o.id)} · ${esc(o.kind)} opportunity · created ${fmtD(o.created)}</div>
+      <h2>${esc(o.title)}</h2>
+      <div style="margin-top:4px"><b>${esc(a.name)}</b> <span class="sub">· ${esc(a.city)}${a.n_sites > 1 ? ' + ' + (a.n_sites - 1) + ' more site' + (a.n_sites > 2 ? 's' : '') : ''} · ${esc(a.type)}${a.crm_source === 'imputed' ? ' (inferred from purchases)' : ''} · ${a.verticals && a.verticals.length ? 'serves ' + esc(a.verticals.join(', ')) : 'industries not in CRM'}</span></div></div>
+    <div class="figs">
+      <div class="fig-b"><div class="fig-n">${inr(o.ev)}</div><div class="fig-l">Expected value</div></div>
+      <div class="fig-b"><div class="fig-n">${pct(o.p_any)}</div><div class="fig-l">Chance of purchase, 6 months</div></div>
+      <div class="fig-b"><div class="fig-n">${inr(o.egm || 0)}</div><div class="fig-l">Expected gross margin (assumed margins)</div></div>
+      <div class="fig-b"><div class="fig-n">${o.kind === 'Retention' ? inr(o.revenue_at_risk) : inr(o.won_value || dealSize(o))}</div><div class="fig-l">${o.kind === 'Retention' ? 'Revenue at risk, last 12 months' : o.won_value ? 'Won (simulated)' : 'Deal size if won'}</div></div>
+      
+    </div>
+    ${s && s.lvl ? `<div class="banner l${s.lvl}">${esc(s.txt)}</div>` : s ? `<div class="sub">${esc(s.txt)}</div>` : ''}
+    ${acts}
+    <div class="two">
+      <div><h3>Why this, why now</h3>${o.reasons && o.reasons.length ? `<p class="sub" style="margin:0 0 6px">The model’s own top reasons, with each one’s share of the score:</p>
+        ${o.reasons.map(r => `<div class="row" style="grid-template-columns:minmax(0,1fr) 90px 40px"><span>${esc(r.text)}</span><div class="bar"><i style="width:${Math.round(r.share * 100)}%"></i></div><span class="sub">${pct(r.share)}</span></div>`).join('')}
+        ${o.evidence.length > o.reasons.length ? `<ul class="ev">${o.evidence.slice(0, o.evidence.length - o.reasons.length).map(e => `<li>${esc(e)}</li>`).join('')}</ul>` : ''}`
+        : `<ul class="ev">${o.evidence.map(e => `<li>${esc(e)}</li>`).join('')}</ul>`}
+        ${o.signals && o.signals.length ? `<p class="sub" style="margin:8px 0 0">Signals: ${o.signals.slice(-3).map(esc).join(' · ')}</p>` : ''}
+        ${o.kind === 'Solution' && o.have.length ? `<p class="sub" style="margin:10px 0 0">Already bought: ${o.have.map(c => `<span class="dchip"><i style="background:${DIVC[M.categories[c].division]}"></i>${esc(M.categories[c].label)}</span>`).join(' · ')}</p>` : ''}</div>
+      <div><h3>Team and credit</h3>
+        <table><tr><td>Owner</td><td><b>${esc(repName(o.owner))}</b><br><span class="sub">${esc(repTag(o.owner))}</span></td></tr>
+        ${(o.collaborators || []).length ? `<tr><td>Supporting</td><td>${o.collaborators.map(c => `${esc(repName(c))} <span class="sub">(${esc(repTag(c))})</span>`).join('<br>')}</td></tr>` : ''}
+        ${credit ? `<tr><td>Credit split</td><td>${credit.map(([r, v]) => `${esc(repName(r))} ${pct(v)}`).join(' · ')}</td></tr>` : ''}
+        <tr><td>Motion</td><td class="sub">${esc(o.motion || '')}</td></tr>
+        <tr><td>Routing rule</td><td class="sub">${esc(o.routing_rule)}</td></tr></table></div>
+    </div>
+    <div><h3>${o.kind === 'Solution' ? 'Missing components to propose' : 'What to propose'}</h3><div class="scroll"><table>
+      <tr><th>Component</th><th>Division</th><th>Chance</th><th class="n">Expected value</th></tr>
+      ${o.components.map(c => `<tr><td>${esc(c.label)}</td><td><span class="dchip"><i style="background:${DIVC[c.division]}"></i>${esc(M.divisions[c.division])}</span></td>
+      <td><div style="display:flex;gap:8px;align-items:center"><div class="bar" style="flex:1"><i style="width:${Math.round(c.p * 100)}%"></i></div><span style="white-space:nowrap">${pct(c.p)}</span></div></td><td class="n">${inr(c.ev)}</td></tr>`).join('')}
+    </table></div></div>
+    ${proposal(o)}
+    <div class="two">
+      <div><h3>One customer, ${a.records ? a.records.length : 0} division records</h3><div class="scroll"><table>
+        <tr><th>Division</th><th>Their ID</th><th>Name as recorded</th><th>City</th><th>GSTIN</th></tr>
+        ${(a.records || []).map(r => `<tr><td><span class="dchip"><i style="background:${DIVC[r.division]}"></i>${esc(r.division)}</span></td><td style="white-space:nowrap">${esc(r.id)}</td><td>${esc(r.name)}</td><td>${esc(r.city)}</td><td>${r.gstin ? esc(r.gstin.slice(0, 2)) + '…' : '<span class="sub">missing</span>'}</td></tr>`).join('')}
+      </table></div><p class="sub">Unified as ${esc(o.account_id)}. Records joined by shared PAN, GSTIN, phone or email domain. Legal name ${a.name_source === 'GST registry' ? 'from the GST registry lookup (simulated in this prototype)' : 'taken from the most typical record; no GSTIN anywhere, so flagged for a data check'}.</p></div>
+      <div><h3>Spend by division, last 8 quarters</h3>${spendGrid(a)}
+        <h3 style="margin-top:12px">Signals</h3>${a.signals && a.signals.length ? `<ul class="ev">${a.signals.slice(-4).reverse().map(x => `<li>${esc(x.when)}: ${esc(x.signal)}${x.detail ? ' (' + esc(x.detail) + ')' : ''}</li>`).join('')}</ul>` : '<p class="sub">None in the last 24 months.</p>'}</div>
+    </div>
+    <div><h3>History</h3><ul class="tl">${o.history.slice().reverse().map(h => `<li><time>${fmtD(h.date)}</time>${esc(h.event)} <span class="sub">· ${esc(h.by === 'Engine' ? 'Engine' : repName(h.by))}${h.sim ? ' · simulated for the demo' : ''}</span></li>`).join('')}</ul></div>
+  </div>`;
+}
+function proposal(o) {
+  const p = o.proposal; if (!p) return '';
+  return `<div><h3>Draft proposal</h3><div class="scroll"><table>
+    <tr><th>Item</th><th class="n">Qty</th><th>Sized by</th><th class="n">Value</th></tr>
+    ${p.lines.map(l => `<tr><td>${esc(l.label)}${l.recurring ? ' <span class="sub">(annual)</span>' : ''}</td><td class="n">${l.qty}</td><td class="sub">${esc(l.basis)}</td><td class="n">${inr(l.value)}</td></tr>`).join('')}
+    ${p.addons.map(x => `<tr><td>+ ${esc(x.label)} <span class="sub">(recurring add-on${x.attach_rate != null ? ', taken with ' + pct(x.attach_rate) + ' of such orders' : ''})</span></td><td class="n">${x.qty}</td><td class="sub">add-on</td><td class="n">${inr(x.annual)}/yr</td></tr>`).join('')}
+    <tr><td><b>Total</b></td><td></td><td></td><td class="n"><b>${inr(p.one_off)}</b> + ${inr(p.recurring_annual + p.addon_annual)}/yr</td></tr>
+  </table></div><div class="acts" style="margin-top:8px"><button class="btn" data-a="copyprop">Copy proposal</button><span class="sub" id="propmsg"></span></div>
+  <p class="sub">List prices. Quantities from CNL’s product-relationship rules where the account owns an anchor product.</p></div>`;
+}
+function spendGrid(a) {
+  if (!a.quarters) return '';
+  const mx = Math.max(1, ...Object.values(a.quarters).flat());
+  const rows = Object.entries(a.quarters).filter(([, v]) => v.some(x => x > 0));
+  return `<div class="qgrid">${rows.map(([d, v]) => `<span class="dchip"><i style="background:${DIVC[d]}"></i>${esc(M.divisions[d].split(' ')[0])}</span>${v.map(x => `<span class="c" title="${inr(x)}"><i style="height:${Math.max(x ? 3 : 0, Math.round(x / mx * 34))}px;background:${DIVC[d]}"></i></span>`).join('')}<span class="n" style="text-align:right;white-space:nowrap">${inr(v.reduce((p, q) => p + q, 0))}</span>`).join('')}
+    <span></span>${['Q1','','','','','','','Q8'].map(q => `<span class="sub" style="font-size:11.5px">${q}</span>`).join('')}<span></span></div>
+    <p class="sub" style="margin:6px 0 0">Q1 = Dec 2024–Feb 2025, Q8 = Sep–Nov 2026. Missing rows are divisions that have never sold to this account.</p>`;
+}
+function actions(o) {
+  if (S.form === 'won') return `<div class="acts"><label for="wv">Invoice value ₹</label><input id="wv" type="number" min="0" step="1000" value="${dealSize(o)}" style="width:10em"><button class="btn pri" data-a="won-ok">Confirm won</button><button class="btn" data-a="cancel">Cancel</button></div>`;
+  if (S.form === 'lost') return `<div class="acts"><label for="lr">Reason</label><select id="lr">${['Bought from competitor','Price','Budget deferred','No current need','Wrong contact'].map(r => `<option>${r}</option>`).join('')}</select><button class="btn bad" data-a="lost-ok">Confirm lost</button><button class="btn" data-a="cancel">Cancel</button></div>`;
+  if (S.form === 'move') { const opts = M.reps.filter(r => r.rep_id !== o.owner && !['Sales head'].includes(r.role)); return `<div class="acts"><label for="mv">Reassign to</label><select id="mv">${opts.map(r => `<option value="${esc(r.rep_id)}">${esc(r.name)} · ${esc(repTag(r.rep_id))}</option>`).join('')}</select><button class="btn pri" data-a="move-ok">Reassign</button><button class="btn" data-a="cancel">Cancel</button></div>`; }
+  const b = [];
+  if (o.stage === 'New') b.push(['accept', 'Accept', 'pri']);
+  if (o.stage === 'Accepted') b.push(['contacted', 'Mark contacted', 'pri']);
+  if (o.stage === 'Contacted') b.push(['quoted', 'Quote sent', 'pri']);
+  if (o.stage === 'Quoted') b.push(['won', 'Won', 'pri']);
+  if (['Accepted', 'Contacted', 'Quoted'].includes(o.stage)) b.push(['call', 'Log call or visit', '']);
+  if (OPEN.includes(o.stage)) b.push(['move', o.stage === 'New' ? 'Not mine: reassign' : 'Reassign', ''], ['lost', 'Lost', 'bad']);
+  return b.length ? `<div class="acts">${b.map(([k, t, c]) => `<button class="btn ${c}" data-a="${k}">${t}</button>`).join('')}</div>` : '';
+}
+function act(k) {
+  const o = BYID[S.sel]; if (!o) return;
+  const me = S.rep;
+  if (k === 'copyprop') { const p = o.proposal, t = [`${o.title} for ${ACC[o.account_id]?.name}`, ...p.lines.map(l => `${l.qty} × ${l.label}: ₹${l.value.toLocaleString('en-IN')}`), ...p.addons.map(x => `${x.qty} × ${x.label}: ₹${x.annual.toLocaleString('en-IN')}/yr`), `Total: ₹${p.one_off.toLocaleString('en-IN')} + ₹${(p.recurring_annual + p.addon_annual).toLocaleString('en-IN')}/yr`].join('\n');
+    navigator.clipboard.writeText(t).then(() => { $('#propmsg').textContent = 'Copied'; }, () => { $('#propmsg').textContent = 'Copy not allowed here'; }); return; }
+  if (k === 'cancel') S.form = null;
+  else if (k === 'accept') { o.stage = 'Accepted'; log(o, 'Accepted', me); }
+  else if (k === 'contacted') { o.stage = 'Contacted'; log(o, 'Stage -> Contacted', me); }
+  else if (k === 'quoted') { o.stage = 'Quoted'; log(o, 'Stage -> Quoted', me); }
+  else if (k === 'call') log(o, 'Logged a call / visit', me);
+  else if (k === 'won' || k === 'lost' || k === 'move') { S.form = k; renderSheet(); return; }
+  else if (k === 'won-ok') { o.stage = 'Won'; o.won_value = Math.max(0, +$('#wv').value || 0); log(o, `Won, ₹${o.won_value.toLocaleString('en-IN')} (to be matched to invoice)`, me); S.form = null; }
+  else if (k === 'lost-ok') { o.stage = 'Lost'; o.lost_reason = $('#lr').value; log(o, 'Lost: ' + o.lost_reason + ' (fed back to the model as a label)', me); S.form = null; }
+  else if (k === 'move-ok') { const to = $('#mv').value; log(o, `Reassigned from ${repName(o.owner)} to ${repName(to)}`, me); o.owner = to; o.created = S.today; o.f = {}; S.form = null; }
+  store(); renderQueue();
+}
+
+// ------------------------------------------------------------------ sales head view
+function renderHead() {
+  const open = OPPS.filter(o => OPEN.includes(o.stage));
+  const won = OPPS.filter(o => o.stage === 'Won'), lost = OPPS.filter(o => o.stage === 'Lost');
+  const breach = open.filter(o => (sla(o)?.lvl || 0) >= 2);
+  const field = OPPS.filter(o => o.owner !== 'IS');
+  const acted = field.filter(o => o.stage !== 'New').length;
+  const solEV = open.filter(o => o.kind === 'Solution').reduce((s, o) => s + o.ev, 0), openEV = open.reduce((s, o) => s + o.ev, 0);
+  const renEV = open.filter(o => o.kind === 'Renewal' || o.kind === 'Retention').reduce((s, o) => s + o.ev, 0), newEV = openEV - renEV;
+  const atRisk = open.filter(o => o.kind === 'Retention').reduce((s, o) => s + (o.revenue_at_risk || 0), 0);
+  const byStage = STAGES.map(st => { const xs = OPPS.filter(o => o.stage === st); return [st, xs.length, xs.reduce((s, o) => s + (st === 'Won' ? (o.won_value || 0) : o.ev), 0)]; });
+  const mxS = Math.max(...byStage.map(x => x[1]));
+  const divEV = {}; for (const o of open) for (const c of o.components) divEV[c.division] = (divEV[c.division] || 0) + c.ev;
+  const mxD = Math.max(...Object.values(divEV));
+  const reps = M.reps.filter(r => ['Division rep', 'Key account manager', 'Inside sales', 'Division head'].includes(r.role)).map(r => {
+    const mine = OPPS.filter(o => o.owner === r.rep_id), op = mine.filter(o => OPEN.includes(o.stage));
+    return {r, open: op.length, ev: op.reduce((s, o) => s + o.ev, 0), late: op.filter(o => (sla(o)?.lvl || 0) >= 1).length, acc: mine.length ? mine.filter(o => o.stage !== 'New').length / mine.length : 0, won: mine.filter(o => o.stage === 'Won').reduce((s, o) => s + (o.won_value || 0), 0)};
+  }).filter(x => x.open || x.won).sort((a, b) => b.late - a.late || b.ev - a.ev);
+  const bt = M.backtest, meth = ['Random pick', 'Most popular product', 'Similar accounts', 'Association rules', 'Our engine'];
+  const mxH = Math.max(...meth.map(m => bt[m]['hit_rate@3']));
+  const wf = M.walk_forward, rp = M.replay, tr = M.test_report[M.chosen_variant === 'learned' ? '+ learned templates' : 'CNL templates only'];
+  $('#v-head').innerHTML = `
+  <div class="card hd"><h2 style="font-size:clamp(26px,3.4vw,40px)">${pct(solEV / newEV)} of new-business pipeline is cross-division solution selling</h2>
+    <p class="sub" style="margin:6px 0 14px">${open.length.toLocaleString('en-IN')} open opportunities from three weekly engine runs: ${inr(newEV)} of new business and ${inr(renEV)} from renewals and retention, in expected value; ${inr(atRisk)} of yearly revenue sits with accounts showing drift. ${breach.length} need you today. Stages, wins and losses after creation are simulated for this demo; the opportunities, evidence and routing are real engine output.</p>
+    <div class="kpis">
+      <div class="fig-b kpi"><div class="fig-n">${inr(newEV)}</div><div class="fig-l">New-business expected value; field time goes to expected gross margin first</div></div>
+      <div class="fig-b kpi"><div class="fig-n">${pct(rp.flagged_product_rate_90d)}</div><div class="fig-l">of products flagged in the ${esc(rp.run)} run were bought within 90 days, vs ${pct(rp.unflagged_product_rate_90d)} of the rest</div></div>
+      <div class="fig-b kpi"><div class="fig-n">${pct(acted / field.length)}</div><div class="fig-l">Field opportunities acted on (simulated)</div></div>
+      <div class="fig-b kpi" style="${breach.length ? 'background:var(--alarmbg)' : ''}"><div class="fig-n" style="${breach.length ? 'color:var(--alarm)' : ''}">${breach.length}</div><div class="fig-l">SLA breaches (escalated or stalled)</div></div>
+    </div></div>
+  <div class="grid2">
+    <div class="card hd" style="margin:0"><h3>Pipeline by stage <span class="sub">(simulated activity)</span></h3>${byStage.map(([st, n, v]) => `<div class="row"><span>${st}</span><div class="bar"><i style="width:${Math.round(n / mxS * 100)}%;background:${st === 'Won' ? 'var(--ok)' : st === 'Lost' ? 'var(--mute)' : 'var(--ink)'}"></i></div><span style="white-space:nowrap">${n} · ${inr(v)}</span></div>`).join('')}
+      <p class="sub">Inside-sales items are worked by automated portal bundles and email, so they sit in Accepted.</p></div>
+    <div class="card hd" style="margin:0"><h3>Open expected value by division</h3>${Object.entries(divEV).sort((a, b) => b[1] - a[1]).map(([d, v]) => `<div class="row"><span class="dchip"><i style="background:${DIVC[d]}"></i>${esc(M.divisions[d])}</span><div class="bar"><i style="width:${Math.round(v / mxD * 100)}%;background:${DIVC[d]}"></i></div><span style="white-space:nowrap">${inr(v)}</span></div>`).join('')}
+      <p class="sub">Credit follows component value, so every division is paid for its share of a solution it did not originate.</p></div>
+  </div>
+  <div class="card hd"><h3>Needs attention (${breach.length})</h3>${breach.length ? `<div class="scroll"><table>
+    <tr><th>Opportunity</th><th>Account</th><th>Owner</th><th>Status</th><th class="n">Expected value</th><th>Reassign</th></tr>
+    ${breach.sort((a, b) => b.ev - a.ev).slice(0, S.allB ? 999 : 10).map(o => `<tr><td><a href="#rep" data-open="${esc(o.id)}">${esc(o.title)}</a></td><td>${esc(ACC[o.account_id]?.name)}</td><td>${esc(repName(o.owner))}</td><td style="color:var(--alarm)">${esc(sla(o).txt)}</td><td class="n">${inr(o.ev)}</td>
+    <td><div class="acts" style="flex-wrap:nowrap"><select id="ra-${esc(o.id)}" aria-label="Reassign ${esc(o.id)}">${M.reps.filter(r => ['Division rep', 'Key account manager', 'Inside sales'].includes(r.role) && r.rep_id !== o.owner).map(r => `<option value="${esc(r.rep_id)}">${esc(r.name)}</option>`).join('')}</select><button class="btn" data-ra="${esc(o.id)}">Go</button></div></td></tr>`).join('')}
+  </table></div>${breach.length > 10 ? `<button class="btn" data-allb="1" style="margin-top:10px">${S.allB ? 'Show top 10' : 'Show all ' + breach.length}</button>` : ''}` : '<p class="sub">Nothing overdue. Use "Advance a day" to watch the SLA clock.</p>'}</div>
+  <div class="card hd"><h3>Beyond new products: upsell, retention and renewals, each tested on later months</h3><div class="scroll"><table>
+    <tr><th>Model</th><th>What it finds</th><th>Result on held-out months</th></tr>
+    <tr><td>Share of wallet</td><td>Products bought below what similar accounts spend</td><td>Flagged accounts truly under-served ${pct(M.upsell.wallet.precision_low_share)} of the time vs ${pct(M.upsell.wallet.base_rate_low_share)} on average</td></tr>
+    <tr><td>Drift warning</td><td>Regular reorders dropping beyond chance</td><td>Catches ${pct(M.upsell.drift.true_drifters_in_top10_rule)} of truly drifting accounts in its top 10% (chance: 10%)</td></tr>
+    <tr><td>Renewal risk</td><td>Licences and AMCs likely to lapse</td><td>Riskiest fifth lapse ${pct(M.upsell.renewal.lapse_rate_lowest20)} vs ${pct(M.upsell.renewal.lapse_rate_overall)} overall (AUC ${M.upsell.renewal.auc.toFixed(2)})</td></tr>
+    <tr><td>Proposal sizing</td><td>Quantities from product-relationship rules</td><td>Median error ${pct(M.sizing.median_abs_pct_error_rules)} vs ${pct(M.sizing.median_abs_pct_error_typical_order)} for a typical order</td></tr>
+  </table></div></div>
+  <div class="grid2">
+    <div class="card hd" style="margin:0"><h3>Team workload</h3><div class="scroll"><table>
+      <tr><th>Person</th><th>Patch</th><th class="n">Open</th><th class="n">Overdue</th><th class="n">Acted on</th></tr>
+      ${reps.slice(0, 16).map(x => `<tr><td>${esc(x.r.name)}</td><td class="sub">${esc(repTag(x.r.rep_id))}</td><td class="n">${x.open}</td><td class="n" style="${x.late ? 'color:var(--alarm);font-weight:600' : ''}">${x.late}</td><td class="n">${pct(x.acc)}</td></tr>`).join('')}
+    </table></div><p class="sub">At most 6 new opportunities per person per weekly run, highest expected value first. Overflow and small items go to inside sales and the B2B portal.</p></div>
+    <div class="card hd" style="margin:0"><h3>Is the model right? Test on Jun–Nov 2026</h3>
+      <p class="sub" style="margin:0 0 8px">Accounts that bought at least one of their top 3 recommended new products. Trained only on outcomes up to May 2026; thresholds and calibration tuned on an earlier, separate window.</p>
+      ${meth.map(m => `<div class="row"><span style="${m.startsWith('Engine') ? 'font-weight:600' : ''}">${esc(m)}</span><div class="bar"><i style="width:${Math.round(bt[m]['hit_rate@3'] / mxH * 100)}%;background:${m.startsWith('Engine') ? 'var(--ink)' : 'var(--line)'}"></i></div><span style="white-space:nowrap">${pct(bt[m]['hit_rate@3'])} · AUC ${bt[m].auc.toFixed(2)}</span></div>`).join('')}
+      <p class="sub">Retrained monthly from Dec 2025 to Jun 2026, AUC stayed between ${Math.min(...wf.map(w => w.auc)).toFixed(2)} and ${Math.max(...wf.map(w => w.auc)).toFixed(2)}. Solutions predicted at ${pct(tr.predicted_mean_calibrated)} were bought ${pct(tr.solution_hit_rate)} of the time, against ${pct(tr.random_solution_hit_rate)} for a random solution.</p></div>
+  </div>`;
+}
+
+// ------------------------------------------------------------------ how it works
+function renderHow() {
+  const e = M.er, st = M.stats, bt = M.backtest['Our engine'], tr = M.test_report[M.chosen_variant === 'learned' ? '+ learned templates' : 'CNL templates only'], pl = M.pilot, rd = pl.redesign, U = M.upsell;
+  const kinds = {}; for (const o of OPPS) kinds[o.kind] = (kinds[o.kind] || 0) + 1;
+  const toIS = OPPS.filter(o => o.owner === 'IS').length;
+  const rob = M.robustness, scen = [['aligned', 'Easy: the world matches our templates'], ['realistic', 'Realistic: half the projects off-template'], ['harsh', 'Harsh: mostly off-template, weak signals']];
+  $('#v-how').innerHTML = `<div class="card hd"><h2 style="font-size:clamp(26px,3.4vw,40px)">From a signal in the data to an owned, tracked opportunity</h2>
+    <p class="sub" style="margin:6px 0 0">Runs weekly. Each stage below is live code on the synthetic data; the numbers are its actual output on the realistic scenario.</p>
+    <div class="stations">
+      <div class="st"><div class="k">${e.ledger_records.toLocaleString('en-IN')} → ${e.unified_accounts.toLocaleString('en-IN')}</div><h3>1. Unify</h3><p>Division records joined by PAN (so branches in other states stay one customer), then fuzzy name plus phone or email. Precision ${pct1(e.pair_precision)}, recall ${pct1(e.pair_recall)}; account type inferred where the CRM lacks it (${pct(e.crm.type_accuracy_on_imputed)} correct).</p></div>
+      <div class="st"><div class="k">${M.n_scored_now.toLocaleString('en-IN')}</div><h3>2. Score</h3><p>Account × product pairs never bought, scored for the next 6 months by a gradient-boosted model, retrained monthly.</p></div>
+      <div class="st"><div class="k">${kinds.Solution || 0}</div><h3>3. Roll up</h3><p>Missing parts of CNL’s 8 solution templates and of bundles the engine learned from purchase data become one opportunity. Probabilities calibrated on held-out outcomes.</p></div>
+      <div class="st"><div class="k">${OPPS.length.toLocaleString('en-IN')}</div><h3>4. Route</h3><p>One owner, supporting reps, a credit split, 6 new per person per weekly run. ${toIS.toLocaleString('en-IN')} small or overflow items go to inside sales and portal nudges.</p></div>
+      <div class="st"><div class="k">3 · 7 · 14</div><h3>5. Track</h3><p>Working days until reminder, escalation and reassignment. Wins matched to invoices within 90 days.</p></div>
+    </div></div>
+  <div class="card hd"><h3>Does it survive a world that doesn’t match its assumptions?</h3><div class="scroll"><table>
+    <tr><th>Scenario</th><th class="n">AUC</th><th class="n">Top-3 hit, engine</th><th class="n">Best simple rule</th><th class="n">Solutions bought</th><th class="n">Random solution</th><th class="n">Unify precision</th></tr>
+    ${scen.filter(([k]) => rob[k]).map(([k, lab]) => `<tr><td>${lab}</td><td class="n">${rob[k].auc.toFixed(2)}</td><td class="n">${pct(rob[k].hit3)}</td><td class="n">${pct(rob[k].assoc_hit3)}</td><td class="n">${pct(rob[k].sol_hit)}</td><td class="n">${pct(rob[k].sol_random)}</td><td class="n">${pct1(rob[k].er_precision)}</td></tr>`).join('')}
+  </table></div><p class="sub">Same code, three generated worlds. In the realistic one, ${st.project_mix['hidden'].toLocaleString('en-IN')} projects follow templates the engine is never told about and ${st.project_mix['ad-hoc'].toLocaleString('en-IN')} are ad-hoc.</p></div>
+  <div class="grid2">
+    <div class="card hd" style="margin:0"><h3>Pilot that can actually detect a lift</h3><table>
+      <tr><td>Primary metric</td><td>Share of engine-flagged products bought within 90 days, treatment vs control</td></tr>
+      <tr><td>Design</td><td>Randomise accounts 50/50; flags from the first three monthly runs; read out at month 6</td></tr>
+      <tr><td>Size</td><td>About ${(Math.round(rd.active_accounts_needed_90d_three_runs / 100) * 100).toLocaleString('en-IN')} active accounts for ${pct(pl.power)} power to detect a 25% relative lift (baseline ${pct1(rd.baseline_conversion_90d)})</td></tr>
+      <tr><td>Why not revenue</td><td>Revenue per account is too noisy: a 15% lift would need about ${(Math.round(pl.accounts_needed_lift_15_cuped / 100) * 100).toLocaleString('en-IN')} accounts. It stays a secondary metric.</td></tr>
+      <tr><td>Break-even</td><td>${inr(pl.pilot_cost_inr)} running cost (our assumption) ÷ ${(pl.ebitda_margin * 100).toFixed(1)}% EBITDA margin = ${inr(pl.breakeven_incremental_revenue_inr)} incremental revenue</td></tr>
+    </table></div>
+    <div class="card hd" style="margin:0"><h3>Guardrails during the pilot</h3><ul class="ev">${pl.guardrails.map(g => `<li><b>${esc(g.name)}:</b> ${esc(g.check)}</li>`).join('')}</ul></div>
+  </div>
+  <div class="grid2">
+    <div class="card hd" style="margin:0"><h3>Regulatory design</h3><ul class="ev">
+      <li><b>GST e-invoicing as the data backbone.</b> CNL’s B2B invoices carry the buyer’s GSTIN, so invoices map to accounts through the PAN: ${pct1(e.invoice_value_correct_with_einvoice)} of invoice value lands on the right account.</li>
+      <li><b>DPDP Act and Rules 2025.</b> Partner staff names, phones and emails are personal data: stored only for account management, with notice, an outreach opt-out, retention limits and access logs. Core obligations apply from 13 May 2027.</li>
+      <li><b>Purpose limitation.</b> Scores use company-level purchase and signal data; no personal profiling.</li>
+    </ul></div>
+    <div class="card hd" style="margin:0"><h3>What is still assumed</h3><ul class="ev">
+      <li>All data is synthetic; real accuracy is unknown until it runs on CNL’s data.</li>
+      <li>Recovery of wallet gaps (${pct(M.assumptions.recovery)}), save rate for drifting accounts (${pct(M.assumptions.save_rate)}) and refresh win rate (${pct(M.assumptions.refresh_win)}) are assumptions the pilot measures.</li>
+      <li>Gross margins by division are assumptions for ranking (computing ${pct(M.margins.division.CMP)}, software ${pct(M.margins.division.SWS)}, services up to ${pct(M.margins.services.amc)}).</li>
+      <li>Industries can’t be inferred from purchases, so they must be captured in the CRM. The GST registry lookup is simulated.</li>
+      <li>Wins, losses and stages in this demo are simulated.</li>
+    </ul></div>
+  </div>`;
+}
+
+// ------------------------------------------------------------------ live signal demo
+function sigPanel(step) {
+  const d = M.demo[S.demoI || 0], a = ACC[d.account_id] || {}, o = d.opp, cats = d.signal.hint_categories.split('|');
+  const steps = ['Signal arrives', 'Account re-scored', 'Opportunity created', 'Routed and tracked'];
+  $('#sigpanel').innerHTML = `<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><h2 style="font-size:clamp(22px,2.6vw,30px)">From a signal to an owned opportunity</h2>
+    <div class="acts"><select id="sigsel" aria-label="Demo signal">${M.demo.map((x, i) => `<option value="${i}" ${i === (S.demoI || 0) ? 'selected' : ''}>${esc(ACC[x.account_id]?.name)} · ${esc(ACC[x.account_id]?.type)}</option>`).join('')}</select><button class="btn" id="sigclose">Close</button></div></div>
+    <div class="chips" style="margin:10px 0">${steps.map((t, i) => `<span class="chip${i <= step ? ' on' : ''}">${i + 1}. ${t}</span>`).join('')}</div>
+    <div class="two">
+      <div>${step >= 0 ? `<h3>1. Deal registration from ${esc(a.name)}</h3><p class="sub" style="margin:0">Names ${cats.map(c => esc(M.categories[c].label)).join(', ')}. Arrives through the partner portal today.</p>` : ''}
+        ${step >= 1 ? `<h3 style="margin-top:14px">2. Re-scored by the live model</h3>${cats.map(c => `<div class="row" style="grid-template-columns:minmax(8em,13em) minmax(0,1fr) auto"><span>${esc(M.categories[c].label)}</span><div class="bar"><i style="width:${Math.round(d.after[c] * 100)}%;background:${DIVC[M.categories[c].division]}"></i></div><span style="white-space:nowrap">${pct(d.before[c])} → <b>${pct(d.after[c])}</b></span></div>`).join('')}` : ''}</div>
+      <div>${step >= 2 ? `<h3>3. ${esc(o.title)} opportunity</h3><p class="sub" style="margin:0">Expected value ${inr(o.ev)} · chance ${pct(o.p_any)} · draft proposal ${inr(o.proposal.one_off)} + ${inr(o.proposal.recurring_annual)}/yr</p>` : ''}
+        ${step >= 3 ? `<h3 style="margin-top:14px">4. Routed to ${esc(repName(o.owner))}</h3><p class="sub" style="margin:0">${esc(repTag(o.owner))}${o.collaborators.length ? '; supported by ' + o.collaborators.map(c => esc(repName(c))).join(', ') : ''}. ${esc(o.motion)}. SLA clock starts: accept within 3 working days.</p>` : ''}</div>
+    </div>
+    <div class="acts" style="margin-top:12px">${step < 3 ? `<button class="btn pri" id="signext">Next step</button>` : `<button class="btn pri" id="sigopen">Open it in ${esc(repName(o.owner).split(' ')[0])}’s queue</button>`}</div>`;
+}
+document.addEventListener('click', e => {
+  if (e.target.id === 'sigbtn') { S.demoStep = 0; S.demoI = S.demoI || 0; $('#sigpanel').style.display = 'block'; sigPanel(0); $('#sigpanel').scrollIntoView({behavior: 'smooth'}); }
+  if (e.target.id === 'signext') { S.demoStep++; sigPanel(S.demoStep); }
+  if (e.target.id === 'sigclose') { $('#sigpanel').style.display = 'none'; }
+  if (e.target.id === 'sigopen') {
+    const d = M.demo[S.demoI || 0];
+    let o = BYID[d.opp.id];
+    if (!o) { o = {...d.opp, kind: 'Solution', stage: 'New', created: S.today, last_activity: S.today, f: {},
+      history: [{date: S.today, event: 'Deal registration received; account re-scored by the live model', by: 'Engine'}, {date: S.today, event: `Created and routed to ${repName(d.opp.owner)}`, by: 'Engine'}]};
+      OPPS.unshift(o); BYID[o.id] = o; }
+    S.rep = o.owner; S.sel = o.id; S.kind = 'All'; $('#sigpanel').style.display = 'none'; location.hash = 'rep'; store(); show();
+  }
+});
+document.addEventListener('change', e => { if (e.target.id === 'sigsel') { S.demoI = +e.target.value; S.demoStep = 0; sigPanel(0); } });
+
+// ------------------------------------------------------------------ boot
+function show() {
+  const v = ['rep', 'head', 'how'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'rep';
+  for (const k of ['rep', 'head', 'how']) { $('#v-' + k).classList.toggle('on', k === v); $('#t-' + k).classList.toggle('on', k === v); }
+  $('#today').textContent = fmtD(S.today);
+  if (v === 'rep') renderQueue(); else if (v === 'head') renderHead(); else renderHow();
+}
+function boot(base) {
+  OPPS = base.map(o => ({...o, history: o.history.map(h => ({...h})), collaborators: [...(o.collaborators || [])]}));
+  BYID = Object.fromEntries(OPPS.map(o => [o.id, o]));
+  const top = OPPS.filter(o => o.kind === 'Solution' && o.owner !== 'IS').sort((a, b) => b.ev - a.ev)[0];
+  S = {today: M.today, rep: top.owner, kind: 'All', sel: top.id, form: null};
+  restore(); runSLA(); show();
+}
+let BASE;
+Promise.all(['meta.json', 'accounts.json', 'opps.json'].map(f => fetch(f).then(r => r.json()))).then(([m, accs, opps]) => {
+  M = m; for (const a of accs) ACC[a.id] = a; for (const r of M.reps) REP[r.rep_id] = r; BASE = opps;
+  repOptions(); boot(BASE);
+}).catch(() => { $('#sheet').innerHTML = '<p class="empty">Could not load the data files.</p>'; });
+
+addEventListener('hashchange', show);
+$('#dig').addEventListener('click', () => { const b = $('#digbox'); const t = M.digests[S.rep]; b.textContent = t || 'No new opportunities for this person in the latest weekly run.'; b.style.display = b.style.display === 'none' ? 'block' : 'none'; });
+$('#csv').addEventListener('click', async () => {
+  const cols = ['id', 'account', 'title', 'kind', 'stage', 'probability', 'expected_value', 'owner', 'created'];
+  const rows = myOpps().map(o => [o.id, ACC[o.account_id]?.name, o.title, o.kind, o.stage, Math.round(o.p_any * 100), o.ev, repName(o.owner), o.created]);
+  const csv = [cols, ...rows].map(r => r.map(v => '"' + String(v ?? '').replace(/"/g, '""') + '"').join(',')).join('\n');
+  try { await navigator.clipboard.writeText(csv); $('#csv').textContent = 'Copied ' + rows.length + ' rows'; } catch (e) { $('#digbox').textContent = csv; $('#digbox').style.display = 'block'; }
+  setTimeout(() => { $('#csv').textContent = 'Copy queue for CRM'; }, 2500);
+});
+$('#rep').addEventListener('change', e => { S.rep = e.target.value; S.sel = null; S.form = null; store(); renderQueue(); });
+$('#kinds').addEventListener('click', e => { const k = e.target.closest('[data-k]'); if (k) { S.kind = k.dataset.k; S.sel = null; renderQueue(); } });
+$('#queue').addEventListener('click', e => { const q = e.target.closest('.q'); if (q) { S.sel = q.dataset.id; S.form = null; store(); renderSheet(); if (innerWidth < 860) $('#sheet').scrollIntoView({behavior: 'smooth'}); } });
+$('#sheet').addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) act(b.dataset.a); });
+$('#v-head').addEventListener('click', e => {
+  if (e.target.closest('[data-allb]')) { S.allB = !S.allB; renderHead(); return; }
+  const r = e.target.closest('[data-ra]');
+  if (r) { const o = BYID[r.dataset.ra], to = $('#ra-' + CSS.escape(o.id)).value; log(o, `Reassigned by sales head from ${repName(o.owner)} to ${repName(to)}`, 'SH'); o.owner = to; o.created = S.today; o.f = {}; store(); renderHead(); return; }
+  const a = e.target.closest('[data-open]');
+  if (a) { const o = BYID[a.dataset.open]; S.rep = o.owner; S.sel = o.id; S.kind = 'All'; store(); }
+});
+$('#adv').addEventListener('click', () => { S.today = addDays(S.today, 1); runSLA(); store(); show(); });
+$('#reset').addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch (e) {} boot(BASE); });
+}
+</script>
+</body>
+</html>

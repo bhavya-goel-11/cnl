@@ -1,0 +1,20 @@
+<section id="datamodel">
+<div class="head">
+<p class="eyebrow">1 · Model the data</p>
+<h2>One account record carries everything the customer buys, does and signals</h2>
+</div>
+<table class="t">
+<tr><th style="width:21%">Entity</th><th style="width:52%">What it carries</th><th style="width:27%">Where it comes from</th></tr>
+<tr><td>Account (company)</td><td>ID, legal name, PAN, a GSTIN per state, sites, type, industries</td><td>CRM, GST registry</td></tr>
+<tr><td>Division record</td><td>Division’s customer ID, name as typed, city, GSTIN, email, phone</td><td>Each division’s ERP ledger</td></tr>
+<tr><td>Invoice line</td><td>Buyer GSTIN, SKU, quantity, value, date</td><td>GST e-invoices (IRN)</td></tr>
+<tr><td>Product</td><td>Category, division; quantity rules, upgrade path, refresh cycle, add-ons</td><td>Product master + solutions team</td></tr>
+<tr><td>Solution template</td><td>Parts across divisions: 8 written by CNL, more learned from data</td><td>Solutions team + engine</td></tr>
+<tr><td>Interaction</td><td>Call, visit, email or ticket; division; date</td><td>CRM, helpdesk</td></tr>
+<tr><td>Signal</td><td>Tender win, new site, portal RFQ, deal registration, news</td><td>B2B portal, partner programme</td></tr>
+<tr><td>Opportunity</td><td>Kind, parts, reasons, proposal, value, margin, owner, stage</td><td>Written by the engine</td></tr>
+</table>
+<p class="note">Where the CRM lacks a field, account type is inferred from purchases (78% correct). Industries can’t be inferred, so they stay unknown instead of guessed.</p>
+<div class="foot"><p>Data model</p><p>5</p></div>
+<aside>Product relationships are the piece most CRMs miss: 16 cameras need one 16-channel recorder, four disks and two PoE switches; IP cameras upgrade to AI cameras; laptops refresh after about three years; a server sale should carry backup and an AMC. These rules turn a list of products into a sized proposal and turn one-off hardware into recurring revenue. GST e-invoices carry the buyer’s GSTIN, so invoices map to accounts directly.</aside>
+</section>

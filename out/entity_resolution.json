@@ -1,0 +1,10 @@
+{
+ "ledger_records": 1208,
+ "true_accounts": 420,
+ "unified_accounts": 432,
+ "pair_precision": 0.9802,
+ "pair_recall": 0.9718,
+ "f1": 0.976,
+ "records_missing_gstin": 372,
+ "name_variants": 313
+}

@@ -1,0 +1,17 @@
+<section id="detect">
+<div class="head">
+<p class="eyebrow">2 · Detect the opportunity</p>
+<h2>Score every product an account has not bought yet, then group them into solutions</h2>
+</div>
+<div class="row">
+<div class="card in" style="--i:1"><p class="tag">Look-alikes</p><h3>Who buys like this account</h3><p class="small">What accounts with the same purchase mix bought next, and what the 20 most similar accounts already own.</p></div>
+<div class="card in" style="--i:2"><p class="tag">Unfinished solutions</p><h3>Half-built projects</h3><p class="small">Share of each template bought in the last 6 and 12 months: CNL’s 8, plus bundles the engine learns from purchase data.</p></div>
+<div class="card in" style="--i:3"><p class="tag">Signals and ties</p><h3>Why now</h3><p class="small">Deal registrations and portal RFQs that name products, tender wins, new sites; and whether that division already sells there.</p></div>
+</div>
+<div class="row" style="gap:48px">
+<div class="col"><h3>One calibrated model</h3><p class="small">LightGBM on 28 features, retrained monthly. Probabilities rescaled on a separate window; on test, solutions predicted at 25–40% were bought 27–43% of the time.</p></div>
+<div class="col"><h3>Why gradient boosting</h3><p class="small">It mixes counts, shares and categories without hand-tuning, ranks well on imbalanced data, and exposes each feature’s contribution, so every score can explain itself.</p></div>
+</div>
+<div class="foot"><p>Thresholds and the template variant chosen on the Dec 2025 validation run only</p><p>7</p></div>
+<aside>The brief asks us to justify the technique. Simpler options are on the next slides as baselines: most popular product, association rules, similar accounts. A deep model would need far more data than CNL’s partner base provides and would be harder to explain. Gradient boosting beats the baselines and its per-prediction contributions (SHAP values) give the reason codes reps see.</aside>
+</section>

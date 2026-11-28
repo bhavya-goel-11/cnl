@@ -1,0 +1,19 @@
+<section id="robust" class="steel">
+<div class="head">
+<p class="eyebrow">2 · Robustness</p>
+<h2>When the world stops matching our assumptions, the engine bends but doesn’t break</h2>
+</div>
+<table class="t">
+<tr><th style="width:34%">Test world</th><th style="width:9%">AUC</th><th style="width:12%">Top-3 hit</th><th style="width:12%">Best rule</th><th style="width:12%">Solutions bought</th><th style="width:11%">Random solution</th><th style="width:10%">Unify precision</th></tr>
+<tr><td>Easy: projects follow CNL’s templates</td><td>0.82</td><td>61%</td><td>54%</td><td>52%</td><td>22%</td><td>99.7%</td></tr>
+<tr><td>Realistic: half off-template, weaker signals</td><td>0.75</td><td>49%</td><td>39%</td><td>32%</td><td>15%</td><td>99.3%</td></tr>
+<tr><td>Harsh: 70% off-template, rare signals</td><td>0.75</td><td>43%</td><td>34%</td><td>27%</td><td>15%</td><td>99.6%</td></tr>
+</table>
+<div class="row" style="gap:48px">
+<div class="call" style="flex:1"><h3>The lead holds everywhere</h3><p>7–10 points ahead of the best simple rule on top-3 hits, and about twice the random rate on solutions, in all three worlds.</p></div>
+<div class="call" style="flex:1"><h3>It finds templates it wasn’t told</h3><p>Learned bundles matched parts of all four hidden templates (overlap 0.22–0.67) without knowing they exist.</p></div>
+<div class="call" style="flex:1"><h3>Where it is weakest</h3><p>Grouping only catches projects already under way: 8% of template-project value and 3% of ad-hoc value land inside flagged solutions.</p></div>
+</div>
+<div class="foot"><p>Same code, three generated worlds; each tested on Jun–Nov 2026 after tuning on an earlier window</p><p>10</p></div>
+<aside>This slide answers “isn’t the engine just finding what you planted?”. In the easy world the data follows our templates and signals are strong, so scores are highest. In the realistic and harsh worlds most projects follow templates the engine does not know, or none at all, and signals are rare and noisy. Accuracy falls, as it should, but the engine’s lead over simple rules holds. The honest weak spot is coverage: solution grouping needs at least one part already bought, so it catches projects once they have started. In the test window only 8% of template-project value and 3% of ad-hoc project value fell inside flagged solutions; the rest reaches reps as single-product cross-sells or not at all. Earlier signals, such as deal registrations, are how to catch projects sooner.</aside>
+</section>

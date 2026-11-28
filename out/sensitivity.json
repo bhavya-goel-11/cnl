@@ -1,0 +1,31 @@
+{
+ "field_slots": 587,
+ "eligible": 1084,
+ "field_list_kept": {
+  "margins": {
+   "median_kept": 0.94,
+   "p5_kept": 0.886
+  },
+  "rates": {
+   "median_kept": 0.96,
+   "p5_kept": 0.922
+  },
+  "all": {
+   "median_kept": 0.93,
+   "p5_kept": 0.869
+  },
+  "no_margins_rank_by_revenue": {
+   "kept": 0.821
+  }
+ },
+ "blended_gross_margin": 0.0829,
+ "cnl_reported_gross_margin_range": [
+  0.0694,
+  0.0955
+ ],
+ "pilot_cost_low": 549497,
+ "pilot_cost_high": 1247875,
+ "ebitda_margin": 0.0383,
+ "breakeven_low": 14358303,
+ "breakeven_high": 32606853
+}

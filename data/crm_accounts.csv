@@ -1,0 +1,1301 @@
+type,verticals,gstin
+Reseller,Logistics|Hospitality,23OORCO1075T1Z5
+Reseller,Government|Retail|BFSI,27TIPRL7839L1ZH
+Reseller,Manufacturing|Healthcare|Logistics,10HKJWY1122P1ZL
+Reseller,Healthcare|Education,21ZMMCC3281A1Z7
+Reseller,Logistics|IT/ITeS|Retail,09HGPGK1934S1Z0
+Reseller,Hospitality|Manufacturing|Government,10UNGNW9982O1Z0
+Reseller,BFSI|Logistics|Healthcare,23ZUZCG0721N1ZQ
+Reseller,IT/ITeS|Healthcare|Hospitality,09CWBWL3592E1Z7
+Reseller,Retail|Government|Logistics|Education,27VAQWL0635J1ZP
+Reseller,Education|IT/ITeS|Hospitality,33EICHR2708E1ZC
+Reseller,Retail|Manufacturing,23JLBAN2240Q1ZF
+Reseller,Education|Government|IT/ITeS|Hospitality,09ICMHB5993G1ZF
+Reseller,Education|Government|Logistics,06AMLHD3380Y1ZZ
+Reseller,Manufacturing|Government|Hospitality,27XOEKH2764H1Z4
+Reseller,BFSI|Hospitality|Healthcare|Logistics,10FCICG2587N1Z0
+Reseller,Hospitality|Education|BFSI,08JQLIV9147Z1Z5
+Reseller,Education|Hospitality|Manufacturing,24OBUGX6312U1ZH
+Reseller,Logistics|Hospitality|Manufacturing|IT/ITeS,21NOAKQ0186C1ZO
+Reseller,BFSI|Education,04VLBMJ9138A1Z0
+Reseller,Hospitality|Government|Logistics|IT/ITeS,04VUPII3701Y1ZP
+Reseller,Government|Logistics|BFSI,21ZZEDL8257Y1ZS
+Reseller,Healthcare|Logistics,24KZNGV6914H1ZX
+Reseller,Government|BFSI,10CESKH3935L1Z0
+Reseller,Government|Manufacturing,07JJUNR0193X1ZF
+Reseller,Education|Healthcare|Manufacturing|Logistics,04YXEUY0371T1Z3
+Reseller,Education|Retail|BFSI|Government,04VGQZP6300E1Z1
+Reseller,Hospitality|Logistics|Retail|IT/ITeS,08KHDJV1087O1ZE
+Reseller,Retail|Logistics,18TGXBN4207A1Z9
+Reseller,BFSI|Healthcare|Logistics,21SAVTM7421H1ZC
+Reseller,Retail|Government|Healthcare,09CNEXV2191M1ZP
+Reseller,Government|Education,23GFAYX7076P1ZI
+Reseller,Education|BFSI,18MHTUA5040S1ZF
+Reseller,BFSI|Government,33YNPEV9219Y1Z5
+Reseller,Retail|IT/ITeS,04GXNJW2457Y1ZC
+Reseller,Retail|Government|Healthcare,29MXGEH7811H1ZU
+Reseller,Hospitality|Education|BFSI,08RQWQP2114I1ZG
+Reseller,Manufacturing|Retail,27KMZAO1795D1Z3
+Reseller,Retail|Government|IT/ITeS,23SPQGJ0096V1ZQ
+Reseller,Healthcare|Education|Manufacturing,04IMQCX1330S1ZI
+Reseller,Healthcare|IT/ITeS|BFSI|Manufacturing,33UFKNP6909R1ZT
+Reseller,BFSI|Retail|IT/ITeS|Hospitality,10BMDMM5808O1Z5
+Reseller,BFSI|Hospitality|Retail|Manufacturing,23NMXAS6383P1Z9
+Reseller,Retail|BFSI|Government|Hospitality,36QQSPR2647D1ZL
+Reseller,Manufacturing|Retail,27ILQYB5018S1ZZ
+Reseller,Healthcare|Government,27LARZW2142S1Z2
+Reseller,Education|Government|BFSI,19YUOHB9783T1ZA
+Reseller,Logistics|Hospitality|Retail|BFSI,29GKPVX0888S1ZR
+Reseller,Government|Manufacturing,33KNDBZ3167E1ZB
+Reseller,Hospitality|Logistics|Government|Education,19TVZGA2100R1Z3
+Reseller,BFSI|Education|Manufacturing,19TCIGD4121V1Z3
+Reseller,Manufacturing|Logistics,27QLIVM6120W1Z9
+Reseller,Hospitality|Logistics,19UIDAV5149G1ZL
+Reseller,Healthcare|Logistics|IT/ITeS,07PSVPF0747B1ZW
+Reseller,BFSI|Education,23KDPWD5718U1Z0
+Reseller,Hospitality|Manufacturing,36AJWGO4292Y1ZK
+Reseller,Healthcare|Manufacturing|Logistics|Government,09ZXYAG8253T1Z7
+Reseller,Manufacturing|Hospitality,33NQYEE4478S1Z7
+Reseller,Education|Healthcare|Logistics,06NVFXK0515U1ZC
+Reseller,Logistics|Government|Hospitality|Retail,21TOWXN1161Q1ZG
+Reseller,Healthcare|BFSI|Logistics|Hospitality,23KXOKM3420Z1ZP
+Reseller,Retail|Education,36QPHMF8699T1ZX
+Reseller,IT/ITeS|Hospitality|Government,07IKCEW3615L1ZT
+Reseller,Manufacturing|IT/ITeS|Healthcare,10IQEVO7246L1ZH
+Reseller,Manufacturing|Education,27YVOEE7229F1ZW
+Reseller,Education|Hospitality,23ELOHO0494X1ZV
+Reseller,Logistics|Manufacturing|Education,18LHRNK3468X1ZY
+Reseller,Government|Education,29PHOYM6238A1ZO
+Reseller,Logistics|Government|BFSI|Hospitality,18STCZS1831G1Z4
+Reseller,Manufacturing|IT/ITeS,32XCZFC7338Z1ZA
+Reseller,Logistics|Healthcare|Government,23AXGJS0947P1ZE
+Reseller,Manufacturing|Education|Hospitality,06VSIMY3342H1ZC
+Reseller,IT/ITeS|Hospitality,23WUQQJ2789V1ZT
+Reseller,BFSI|Manufacturing|Government|IT/ITeS,27ZPCVW3115A1ZU
+Reseller,Logistics|Manufacturing,29FQVMA6657R1ZX
+Reseller,BFSI|Hospitality,21WWGTV2348F1Z2
+Reseller,Logistics|Retail,23DXDHN3743N1ZZ
+Reseller,Government|Retail|Healthcare,27ZIWDM1416E1Z8
+Reseller,IT/ITeS|Logistics|Healthcare|BFSI,27GBBNK5306U1Z8
+Reseller,Education|Retail,21TWNPZ2673W1ZZ
+Reseller,Logistics|Manufacturing|Healthcare,18POZBT3213V1ZJ
+Reseller,Manufacturing|Retail,07SJJRN3622O1ZH
+Reseller,BFSI|Manufacturing|Hospitality|Retail,04ZLPGG8169W1ZX
+Reseller,Manufacturing|BFSI|Healthcare|Hospitality,23MWFLV1385X1ZI
+Reseller,Education|Hospitality|Healthcare|BFSI,36GWONK0388R1ZT
+Reseller,Education|Manufacturing,27SABYV0242G1Z3
+Reseller,Healthcare|Government,27XOUMR6228E1ZN
+Reseller,Retail|IT/ITeS|BFSI,07BVHGP3519K1ZN
+Reseller,Government|Retail|IT/ITeS,08DMNDM1553G1ZZ
+Reseller,Education|BFSI|Healthcare,24TDGAK5280S1ZO
+Reseller,BFSI|Education,18UXTQF6870W1ZK
+Reseller,Healthcare|IT/ITeS|Hospitality|Logistics,36VUWHY5919Z1ZO
+Reseller,Healthcare|BFSI|IT/ITeS|Retail,36YFRUR9433T1ZH
+Reseller,Manufacturing|Education|BFSI,24ZEXKN2263F1ZR
+Reseller,BFSI|Government|IT/ITeS,06KAWCG5676R1Z6
+Reseller,Retail|Education|Manufacturing,27XMJZB8654Y1ZJ
+Reseller,Manufacturing|Government|Retail,27ETEIB2399F1ZT
+Reseller,IT/ITeS|Education|Retail|Logistics,09YQNKE8025V1Z0
+Reseller,BFSI|Hospitality,18BVIAQ1204R1ZC
+Reseller,Retail|Manufacturing|Government|Healthcare,10SFEVG3920D1ZY
+Reseller,BFSI|IT/ITeS|Healthcare|Manufacturing,27CSNAV9072S1ZE
+Reseller,Logistics|BFSI|Healthcare,07YLOXR9757P1ZZ
+Reseller,Retail|BFSI|Hospitality,21TCZSE8151Z1ZA
+Reseller,Hospitality|Education|IT/ITeS,04IHMOI1006Y1ZN
+Reseller,Education|Government|Hospitality,32UBQHG1780M1ZK
+Reseller,Education|Government|Hospitality,18RZCFH9027F1Z2
+Reseller,Manufacturing|IT/ITeS|Healthcare,07RPSHB0031D1Z5
+Reseller,Government|Manufacturing|Education,19IVAVF8862A1ZE
+Reseller,Healthcare|BFSI,08BHGYY3513X1ZX
+Reseller,Healthcare|BFSI|Hospitality,33GXGAC3324P1ZH
+Reseller,BFSI|Retail|Healthcare|IT/ITeS,19QCHUB7425U1Z6
+Reseller,IT/ITeS|Manufacturing|BFSI|Government,33RQSAL7482E1ZT
+Reseller,Healthcare|Manufacturing|Education|Government,08OHKXZ1371N1ZF
+Reseller,Manufacturing|Retail|IT/ITeS|Healthcare,36ERGGJ5607T1Z4
+Reseller,Manufacturing|Logistics,24YFKZX2736Y1ZI
+Reseller,Government|Manufacturing|Retail,10JSLEM0613U1Z9
+Reseller,Education|BFSI|Logistics,33NUSIB7091R1ZE
+Reseller,Manufacturing|Logistics,04XRNSI8642M1ZV
+Reseller,IT/ITeS|Healthcare,04TKFUT9485Z1ZB
+Reseller,Healthcare|Government,27WOATP8938I1ZT
+Reseller,Retail|Government|BFSI|Manufacturing,19UWFIG1307H1ZE
+Reseller,Education|Logistics|Healthcare|Manufacturing,36ZOUEX5783B1Z6
+Reseller,Government|Hospitality|IT/ITeS|Healthcare,07PGHKN4003W1ZP
+Reseller,Government|BFSI|IT/ITeS|Hospitality,32ISVQM8507P1Z6
+Reseller,Hospitality|Manufacturing,36POWAU0860K1Z5
+Reseller,Manufacturing|BFSI|Logistics|IT/ITeS,19LAQRN1075P1ZY
+Reseller,Healthcare|Hospitality|BFSI|Retail,32IMPZE8192V1ZA
+Reseller,Healthcare|BFSI|Logistics|Hospitality,27DTOXP4907D1ZR
+Reseller,Hospitality|Retail,36WGNLA0782T1ZF
+Reseller,Government|IT/ITeS,08MUGXF9697U1Z8
+Reseller,IT/ITeS|Healthcare,09EROKE1442L1Z9
+Reseller,BFSI|Hospitality|Education|IT/ITeS,32AOFND8669G1ZA
+Reseller,Education|Manufacturing|Healthcare|Retail,09ZXFFD5796M1ZB
+Reseller,Retail|Hospitality|Government,33GCMKI7268O1ZP
+Reseller,Hospitality|Education|Retail,19GEHIX7410D1ZK
+Reseller,BFSI|Education|Retail,18RGCYO4058E1ZE
+Reseller,Healthcare|Hospitality,27FYGEV4814F1ZI
+Reseller,Retail|Hospitality|Healthcare|Logistics,27WCHPW7594U1Z8
+Reseller,Retail|Manufacturing,33CJRVZ4723A1Z9
+Reseller,Logistics|IT/ITeS,09DUNCH5999M1ZL
+Reseller,Manufacturing|BFSI|Hospitality|IT/ITeS,04CSWGM7815Q1ZF
+Reseller,Retail|Logistics|Hospitality|Government,29PJAUV2749B1ZY
+Reseller,Education|Manufacturing,10OHCYJ1653K1ZH
+Reseller,Government|Hospitality|Logistics|Healthcare,27PRNDU0990T1Z2
+Reseller,Manufacturing|Healthcare,19JUVYF2951J1ZC
+Reseller,Healthcare|Education,09UDOOX7160V1Z3
+Reseller,Government|Hospitality|Healthcare|BFSI,32FBFYX9516N1ZA
+Reseller,BFSI|Education|Healthcare|Government,18MMLCY3147M1Z7
+Reseller,Healthcare|Logistics|Education,32DHVDA0667S1ZE
+Reseller,Retail|Hospitality|Government,08QVOPB2945K1ZG
+Reseller,IT/ITeS|BFSI|Hospitality,06OALIO6505K1ZX
+Reseller,Education|Retail|Healthcare,09YWUDO1802W1ZX
+Reseller,Retail|Hospitality|BFSI|Education,09XLIPZ8151C1Z7
+Reseller,Retail|Manufacturing,09KALJA8309H1ZQ
+Reseller,Hospitality|Manufacturing|IT/ITeS|BFSI,27QPWMD3843F1ZF
+Reseller,Retail|Government|Logistics|Manufacturing,23AGTYG2454O1ZU
+Reseller,BFSI|IT/ITeS,27PZFIA0048W1ZX
+Reseller,Healthcare|Hospitality|Education,23KCTUP1589Y1ZC
+Reseller,Logistics|Healthcare|Manufacturing|Hospitality,06UGJFS5635Z1ZP
+Reseller,BFSI|Government,27YEVKO9031E1Z8
+Reseller,Hospitality|Healthcare,27RDUTH0274R1Z2
+Reseller,Retail|Government|Hospitality,23LOWGG1571N1ZA
+Reseller,Government|Healthcare|Hospitality,18DIVHW7566F1Z6
+Reseller,Hospitality|BFSI|Retail|Education,24JXVHB5620P1ZC
+Reseller,Government|IT/ITeS|BFSI,36TBHJH2853T1ZA
+Reseller,IT/ITeS|Hospitality,18KQLXT6936X1ZO
+Reseller,IT/ITeS|Education|Retail|Manufacturing,33DJDEG5435Y1ZC
+Reseller,Manufacturing|Education|Hospitality|BFSI,08ASGNV3461U1Z1
+Reseller,Logistics|Hospitality,23EOQJC1526Z1Z4
+Reseller,IT/ITeS|Government,32JXLSN9458B1ZI
+Reseller,Retail|Manufacturing|Logistics,19UEIVU9121X1ZV
+Reseller,Hospitality|IT/ITeS|Manufacturing,07IQBGN5122T1Z2
+Reseller,Logistics|Manufacturing,07CPKGY7123S1ZF
+Reseller,Healthcare|IT/ITeS,29EVHWZ1308U1ZL
+Reseller,Hospitality|Education|BFSI|Healthcare,09DQZUG6719C1ZG
+Reseller,Government|Logistics|Education,29HHCZB6314I1ZK
+Reseller,Manufacturing|Education|Healthcare,09IDTSJ3184Z1ZV
+Reseller,Government|Logistics,33LDBWQ6640Q1Z9
+Reseller,Government|Retail,27FSTYJ8188Y1ZZ
+Reseller,Government|Logistics|Hospitality|Education,07RLOUN9087P1Z9
+Reseller,Healthcare|Logistics|Retail|Hospitality,36IGLCX8543T1ZW
+Reseller,Hospitality|Retail,08FAHBN3655J1ZK
+Reseller,Retail|BFSI|Logistics|Government,27JZNYG0925L1Z9
+Reseller,Government|Education|Healthcare,27GSQCX0631C1Z3
+Reseller,Hospitality|Logistics|Manufacturing,10OVCZO8078K1Z0
+Reseller,Government|Retail|Education|Healthcare,23RCOMB2780V1Z4
+Reseller,IT/ITeS|Logistics|Hospitality,08GRZKY4682L1ZE
+Reseller,Hospitality|IT/ITeS|BFSI|Education,27ZYDTI3261I1ZA
+Reseller,Healthcare|Manufacturing,32TJVAQ6451V1Z3
+Reseller,IT/ITeS|Manufacturing|Logistics|Education,32WUMVC8238R1Z7
+Reseller,Government|Hospitality|Healthcare|Education,27WTOKO0031B1ZF
+Reseller,BFSI|Manufacturing|Healthcare,29QYEGN0354S1Z9
+Reseller,Hospitality|Government|Manufacturing,06AGJFA2234L1ZU
+Reseller,BFSI|Education|Government|Manufacturing,18LZAEO1685V1ZM
+Reseller,Manufacturing|Government|Healthcare,09KDKGK4518E1ZJ
+Reseller,Hospitality|BFSI|Government,08BYARO9713S1Z7
+Reseller,Logistics|Manufacturing|BFSI|Education,09EKXLM7074I1ZT
+Reseller,Manufacturing|Healthcare|BFSI,10VHMBW4942K1ZI
+Reseller,BFSI|IT/ITeS,09XFIDO5505H1ZC
+Reseller,BFSI|Government|Healthcare|Retail,09NGMET5948N1ZQ
+Reseller,Hospitality|Government|BFSI,19DAFUI2903O1ZO
+Reseller,Education|Retail,19GHJFC4715B1Z5
+Reseller,Logistics|BFSI|Manufacturing,24UPJJZ3978X1Z5
+Reseller,BFSI|Government,18VMDYR6325C1ZX
+Reseller,Manufacturing|Logistics,27KJCWR4580L1ZJ
+Reseller,Education|Logistics,24MESNZ0523Q1Z7
+Reseller,Logistics|Education|BFSI,09HZBBI0933C1ZN
+Reseller,BFSI|IT/ITeS,32BKXWS9585D1Z1
+Reseller,Logistics|Healthcare|BFSI,29GVUVM7770C1Z5
+Reseller,Government|Education|BFSI,33IZZAW0823O1Z1
+Reseller,BFSI|Government|Hospitality,09DWOWH5282U1Z9
+Reseller,Hospitality|Education,07ACSMC4935N1Z6
+Reseller,Hospitality|Logistics,09ODWZN3829D1Z1
+Reseller,Manufacturing|Hospitality|IT/ITeS|Retail,19YHLVQ2926Q1ZF
+Reseller,Healthcare|BFSI|Education|Retail,32MKRCR9753D1ZF
+Reseller,Retail|Education|Healthcare,27RXIRE9581V1ZA
+Reseller,Retail|IT/ITeS|Logistics,07FATET0130P1ZW
+Reseller,Government|Healthcare,09SIMMT0525I1ZN
+Reseller,Healthcare|Hospitality|BFSI,18RKMNF2886W1Z6
+Reseller,Logistics|Healthcare,07GYJLY5610I1ZG
+Reseller,Logistics|IT/ITeS,08RIDIT5124A1ZC
+Reseller,Manufacturing|IT/ITeS,07VNYDS8855P1ZT
+Reseller,Government|BFSI|Retail|Education,21GMFWQ6608Y1ZN
+Reseller,Government|Healthcare|Retail|BFSI,18SSBXY4000N1ZQ
+Reseller,BFSI|Healthcare|Education|IT/ITeS,36NCWSM6437N1Z6
+Reseller,Hospitality|Logistics|BFSI|Government,10SFWAZ0106C1ZT
+Reseller,Retail|Logistics|Hospitality|Manufacturing,21ZEMFU0872V1ZO
+Reseller,Government|Education,27OKXRT5719S1ZI
+Reseller,Retail|BFSI|Government,32BDYEZ5325G1ZM
+Reseller,BFSI|Education|IT/ITeS,33ZGVYR4441C1ZR
+Reseller,BFSI|Healthcare|Hospitality,04FWKYG7185N1ZJ
+Reseller,Education|IT/ITeS|Logistics|Government,09ZIVVU4481H1Z5
+Reseller,IT/ITeS|Manufacturing,09HJEUU3539C1ZU
+Reseller,Hospitality|Government|BFSI|Manufacturing,07CDSYV0146G1Z3
+Reseller,Education|Hospitality|Retail|Government,32ABGFY4993I1ZE
+Reseller,Education|BFSI|Manufacturing|Retail,21DOGGW6784O1Z1
+Reseller,Government|Retail|Manufacturing|IT/ITeS,09NFNAA9806Q1Z8
+Reseller,Healthcare|Hospitality|Education|Retail,18FQISA8573J1ZA
+Reseller,Education|Government,10TYJWF6084O1Z5
+Reseller,Logistics|Government|Hospitality|Manufacturing,27XDEXS7060X1ZU
+Reseller,Government|Retail|Manufacturing,19LMGSW2067U1ZU
+Reseller,Education|Logistics|Government,19HJQJR1057E1ZU
+Reseller,Retail|Education|IT/ITeS,21QGQVM5998Z1ZZ
+Reseller,Retail|Education|Government|Healthcare,27EQKZM8427X1Z5
+Reseller,Manufacturing|BFSI|Retail|Hospitality,29FWCWY1640V1ZB
+Reseller,Hospitality|BFSI|Healthcare|Retail,29XRJTC8933Q1Z7
+Reseller,Manufacturing|Retail|Hospitality|IT/ITeS,24YYDVR9965D1Z1
+Reseller,Retail|Healthcare|Hospitality|Government,24LCJHY4920J1ZI
+Reseller,BFSI|Retail|Healthcare,36TFCBO1849X1ZB
+Reseller,Education|BFSI|Healthcare|Government,18YRCEQ3924Q1ZD
+Reseller,Government|Retail,23DZEAK8051V1ZF
+Reseller,BFSI|Retail|Healthcare|Hospitality,32SCJSJ1414D1ZC
+Reseller,BFSI|Hospitality|Logistics|Government,36VQGIW0454A1Z3
+Reseller,IT/ITeS|Government,19UGDZX7351D1Z1
+Reseller,Healthcare|Government|Manufacturing,24ZWUJL5848G1Z7
+Reseller,Manufacturing|Education|BFSI|Healthcare,32RQZLC8593J1ZJ
+Reseller,Healthcare|Government|Logistics|BFSI,06KSHJN2475B1ZW
+Reseller,Hospitality|Education,27HOLBD1857J1ZK
+Reseller,Government|Retail|BFSI|IT/ITeS,33GQWLE5576V1Z1
+Reseller,Retail|Healthcare|Hospitality,04QZCHC2208I1Z4
+Reseller,Retail|Education|IT/ITeS,29MMERV6047E1Z3
+Reseller,Retail|Manufacturing|IT/ITeS,29WESJS6494O1ZJ
+Reseller,Retail|Healthcare|Manufacturing,27DQDGL0399H1ZD
+Reseller,Logistics|BFSI,18EMMKU2922U1ZT
+Reseller,Retail|Hospitality,10VNGXO2943F1Z3
+Reseller,Government|BFSI|Manufacturing,04NATDJ3737S1ZY
+Reseller,Manufacturing|IT/ITeS|Government|Hospitality,10BWNZW4347O1Z7
+Reseller,Logistics|Manufacturing|Healthcare|BFSI,23SRWTG6825Y1ZB
+Reseller,Healthcare|Logistics|Retail|Government,04SJPDP6261R1ZK
+Reseller,Hospitality|Logistics|Retail|Healthcare,19BPILA0841N1ZJ
+Reseller,Education|IT/ITeS,32IEQFH0668F1ZR
+Reseller,Healthcare|Retail,21OHCSO2279L1ZO
+Reseller,Education|Logistics|Retail,04XPUDW9585N1Z4
+Reseller,Hospitality|Manufacturing,27LPREI3598N1Z0
+Reseller,Hospitality|Logistics,33HROHX2317W1ZX
+Reseller,Healthcare|BFSI|Manufacturing|Retail,09YKYXW5868F1Z0
+Reseller,Manufacturing|Retail|Education,10FTCRI9183M1ZG
+Reseller,Manufacturing|Retail|IT/ITeS|BFSI,09KSJGC5122L1Z0
+Reseller,Logistics|IT/ITeS|Education,07CHBKO1746N1ZH
+Reseller,Logistics|Retail,27HAPIT4202U1Z7
+Reseller,Hospitality|Logistics|Healthcare,19SINRP3324A1ZP
+Reseller,Manufacturing|Retail|Hospitality,27XNGAO9788V1ZD
+Reseller,Retail|IT/ITeS|BFSI,08SUCIW1394Q1Z5
+Reseller,Healthcare|Hospitality|Retail|Education,24CXZVN7645E1ZP
+Reseller,Hospitality|Healthcare|Retail,21WCBZS8546R1ZR
+Reseller,Hospitality|Government|Manufacturing,09YLUTC5073M1ZR
+Reseller,Retail|Healthcare|Government|BFSI,19LZWDT5025M1ZO
+Reseller,Hospitality|Manufacturing,36QPMHE2662M1ZZ
+Reseller,BFSI|IT/ITeS|Education|Logistics,32LDTNZ9921Z1ZG
+Reseller,Manufacturing|Education|Retail,23KMIFH2183R1ZK
+Reseller,Healthcare|IT/ITeS|Education,29XAUCM4067H1ZP
+Reseller,Government|IT/ITeS|Healthcare|Logistics,10ABJQD0810C1ZF
+Reseller,BFSI|Manufacturing|Hospitality,10GNAXF1518N1Z6
+Reseller,BFSI|Education|Healthcare,19QWCGW9057K1Z1
+Reseller,BFSI|Government|Hospitality|Retail,19SFUBX8019J1ZI
+Reseller,Logistics|Education|IT/ITeS|Retail,07ZXRYH5984J1ZI
+Reseller,Government|Logistics|Education,24TKGKD8796F1Z1
+Reseller,Manufacturing|Logistics,06ULPIV6071P1ZL
+Reseller,IT/ITeS|Logistics,23TUDGS5873F1Z7
+Reseller,Hospitality|Education|Government|Retail,27TQBAS8324L1ZI
+Reseller,Government|Manufacturing|Retail|Logistics,10KJAFZ8489Q1ZJ
+Reseller,Healthcare|Logistics|Retail|Education,36FIZDP2706I1Z9
+Reseller,IT/ITeS|Hospitality|BFSI,33EXKWH9151I1ZW
+Reseller,IT/ITeS|BFSI|Manufacturing|Government,27IHNAU7308Z1Z1
+Reseller,Hospitality|BFSI,24RUVPN1201M1ZS
+Reseller,BFSI|Retail,27MPJTQ0027C1ZN
+Reseller,Healthcare|Government|Manufacturing|Hospitality,29NGDKV1585L1ZS
+Reseller,Logistics|Manufacturing|BFSI,07LYSSK3391V1Z0
+Reseller,Education|Government|IT/ITeS|Manufacturing,04YFPFT1910A1ZL
+Reseller,BFSI|Retail|Government,09SFDNK4311X1Z9
+Reseller,Education|Healthcare|BFSI,27ZRJUH4627T1ZK
+Reseller,BFSI|Hospitality,21CDNOC8899K1Z8
+Reseller,BFSI|Healthcare|Hospitality|IT/ITeS,09BMXPH4430F1ZJ
+Reseller,Manufacturing|Healthcare|Government,29FBSJH0184B1ZP
+Reseller,Retail|IT/ITeS|BFSI,36AYOWY2921I1ZW
+Reseller,Government|BFSI,04CEKSX5131I1Z6
+Reseller,Government|Hospitality|BFSI|Manufacturing,27STAYP7284V1ZZ
+Reseller,BFSI|Government|Logistics|IT/ITeS,10CLVEB2077B1ZM
+Reseller,Government|Healthcare|Hospitality|BFSI,06MOWAJ0513U1Z9
+Reseller,Hospitality|BFSI|Logistics|Manufacturing,23NFNZA4215P1Z9
+Reseller,Logistics|Government,06MHKLX8242E1Z4
+Reseller,Healthcare|Retail|Government|Education,23DDFHC8384H1ZO
+Reseller,Government|Manufacturing,27AAYFL1958I1Z3
+Reseller,Retail|Education,08IPUGJ5487N1ZW
+Reseller,Healthcare|Hospitality,33DZCQO1956I1ZJ
+Reseller,Healthcare|Education|IT/ITeS|BFSI,10UKTHB5048S1ZK
+Reseller,Logistics|Manufacturing|Government|Hospitality,09DSFEO9961H1ZW
+Reseller,Government|BFSI|Manufacturing,18KNMGX0625I1Z7
+Reseller,IT/ITeS|Retail,07WLBYH4041H1Z8
+Reseller,Government|IT/ITeS,09RJHPY0151J1ZH
+Reseller,Education|Retail|Manufacturing,09HRBZR0113P1ZU
+Reseller,BFSI|Hospitality|Education|Government,09MXOQL3021C1ZD
+Reseller,Retail|Government,18GSUZR3455R1ZB
+Reseller,Retail|Government|Education|IT/ITeS,08PMBHN4506T1Z2
+Reseller,Hospitality|Manufacturing|Government,36WDBPX2928D1ZX
+Reseller,Hospitality|Education|Retail,08NNESF7183D1ZJ
+Reseller,Hospitality|Healthcare,06NWLQM4653I1ZA
+Reseller,Retail|IT/ITeS,29NBYZG8799N1ZX
+Reseller,IT/ITeS|BFSI,10USNLY7591Y1ZU
+Reseller,BFSI|Logistics,23ZBYXG7874K1ZE
+Reseller,Healthcare|Government|BFSI|IT/ITeS,32YKNYE0014U1ZG
+Reseller,Government|Healthcare|IT/ITeS,24CFTTS3912O1ZJ
+Reseller,Education|Retail,18YLFMH3737S1ZB
+Reseller,Retail|Manufacturing,07AHGAQ3916U1ZT
+Reseller,Education|Retail,08CZULP0702T1ZX
+Reseller,Manufacturing|BFSI|Hospitality,19TIIBG8573Y1ZW
+Reseller,IT/ITeS|Healthcare,27DRZBT1000X1ZA
+Reseller,Logistics|Education|Hospitality,09SOZDA7677N1ZY
+Reseller,Hospitality|Education|Retail,23LCKVZ9807P1Z6
+Reseller,Hospitality|Retail,04YZQIC4287B1ZI
+Reseller,Manufacturing|IT/ITeS|Retail|Hospitality,04GRWRR9258U1Z6
+Reseller,IT/ITeS|Retail,09PHBMB2891F1ZW
+Reseller,Education|Manufacturing|Logistics,09CIAWH9881L1ZD
+Reseller,Government|Manufacturing,27WASOA8719S1ZN
+Reseller,BFSI|Manufacturing|Healthcare|Logistics,32INFAD7448F1Z0
+Reseller,Government|Retail|BFSI|Logistics,27ERGSV4123B1ZG
+Reseller,Education|Hospitality|IT/ITeS|Healthcare,07XZYQJ1580Y1ZZ
+Reseller,Logistics|Government|Retail,24YHJYD1433S1ZX
+Reseller,BFSI|Logistics,10UNVOS3312S1ZS
+Reseller,Education|Retail|Healthcare,27ILOFG0853W1ZY
+Reseller,IT/ITeS|Government,36SKXKO4090Q1Z8
+Reseller,Retail|IT/ITeS|Healthcare,21FKIKP2322Y1ZL
+Reseller,Logistics|Retail|Government|BFSI,09HDPET5279P1ZD
+Reseller,Retail|Hospitality|BFSI|Logistics,24SAFLX2076E1ZY
+Reseller,Hospitality|Logistics|IT/ITeS,10HAFFM8986X1ZX
+Reseller,Manufacturing|BFSI|IT/ITeS,18XVKSK5891W1ZY
+Reseller,BFSI|Logistics,23ZXEJD9352B1Z6
+Reseller,IT/ITeS|Government|Logistics|BFSI,36PFKSH5045I1Z5
+Reseller,IT/ITeS|Retail|Hospitality,33LQRWI2860J1Z5
+Reseller,IT/ITeS|Logistics|Hospitality,04IYARY8512R1ZO
+Reseller,Retail|Government,23NEIKC3335L1ZS
+Reseller,Hospitality|Government|Logistics,21ILLHE0899M1ZN
+Reseller,Manufacturing|Retail,21AHHMH7283O1ZT
+Reseller,Education|IT/ITeS|Hospitality,21GZGZO2343Z1ZO
+Reseller,Government|Retail,08AUJOB2179I1ZR
+Reseller,Government|Logistics|Hospitality,33LAUKH2357N1ZZ
+Reseller,Logistics|IT/ITeS|Hospitality,07VVMTW6589B1Z1
+Reseller,IT/ITeS|BFSI,21INBYU9654J1ZQ
+Reseller,Manufacturing|BFSI,04YHNNK9475L1ZD
+Reseller,Education|Logistics,36FWNQW2470M1Z8
+Reseller,Manufacturing|Education,06FFGCQ0583U1ZP
+Reseller,Education|Logistics|Government|Hospitality,32IQMFV6580S1ZO
+Reseller,Manufacturing|Logistics,07PZNDA0458C1ZE
+Reseller,BFSI|Hospitality,08ULZOJ3965K1ZC
+Reseller,Healthcare|Logistics,24BRAEM6843T1ZS
+Reseller,BFSI|IT/ITeS|Logistics,04CFWCW2715S1Z9
+Reseller,BFSI|Hospitality,21RAUPD8716Y1ZM
+Reseller,IT/ITeS|Healthcare,09QSOJN6477Y1ZO
+Reseller,Hospitality|Manufacturing,33OFBLQ5520Z1ZB
+Reseller,Hospitality|Logistics,27JBWQS3436S1Z0
+Reseller,Retail|Healthcare,29YESNN4341D1Z5
+Reseller,Retail|IT/ITeS|Healthcare|Government,33LSUZA5348N1Z8
+Reseller,Hospitality|Government,18WJJNK9889D1ZX
+Reseller,Logistics|Healthcare|IT/ITeS,07HYCSB2188M1Z5
+Reseller,Healthcare|Retail|IT/ITeS,07NLWIG3871O1ZV
+Reseller,Hospitality|IT/ITeS|Healthcare|Retail,29TWREQ5458P1Z1
+Reseller,Healthcare|Education|Government,36WKJHA3367V1ZO
+Reseller,IT/ITeS|BFSI,24TZNQN4333Q1Z9
+Reseller,Education|Logistics|Manufacturing,24VWMJB5453U1Z8
+Reseller,Manufacturing|Healthcare,24OBRJP1326L1Z6
+Reseller,Retail|BFSI|Hospitality|Manufacturing,09QHXSZ1631E1ZW
+Reseller,IT/ITeS|Retail,04HMHUF4609I1Z3
+Reseller,Manufacturing|Retail|Healthcare|Logistics,09XURGC1067M1ZX
+Reseller,BFSI|Healthcare|Hospitality,24XCPSS0860N1ZO
+Reseller,Healthcare|Logistics|Retail|BFSI,33LNXKW0712C1Z4
+Reseller,Hospitality|Manufacturing,18ALABR7312H1ZY
+Reseller,Healthcare|Education,27GERDL9042O1ZR
+Reseller,Retail|IT/ITeS|Government,32CQQIG2939Q1ZV
+Reseller,Logistics|Healthcare|Retail|Government,36MGSDM6641O1ZV
+Reseller,Hospitality|Logistics,32IEJNE9190Q1Z6
+Reseller,BFSI|Logistics|Education|Hospitality,10DVTFR5545R1ZU
+Reseller,Government|Manufacturing,07VBDKC7954Z1ZD
+Reseller,Hospitality|Education,08VHMSJ8450R1Z7
+Reseller,IT/ITeS|Manufacturing|Government|Healthcare,19WBCEQ3857Y1Z1
+Reseller,Government|IT/ITeS|Healthcare|BFSI,27HMOKP4448Q1Z0
+Reseller,Hospitality|BFSI|Healthcare|Manufacturing,07EAYUO2165N1ZG
+Reseller,Healthcare|Retail|Government,09TJYYE8535K1ZJ
+Reseller,Manufacturing|Retail|BFSI|Government,08DPZZG1054U1ZI
+Reseller,BFSI|Education|Retail|Healthcare,18BETLH4963L1ZG
+Reseller,Government|IT/ITeS|Healthcare,07SJKYT9149Y1ZG
+Reseller,Healthcare|BFSI|IT/ITeS|Government,18KGVUR6227C1ZJ
+Reseller,Logistics|Education|IT/ITeS|Manufacturing,07VMYYF2654P1ZN
+Reseller,Healthcare|Hospitality|Manufacturing|Government,06VOAMO1344N1ZW
+Reseller,Logistics|Education|Healthcare,10WEZNF9774H1ZQ
+Reseller,BFSI|Government|Logistics|IT/ITeS,04IWJCG8538G1ZI
+Reseller,Manufacturing|Hospitality|IT/ITeS|Education,19DUBGM6559P1ZO
+Reseller,Healthcare|IT/ITeS|Hospitality|Government,32FFVIO8081L1ZC
+Reseller,Retail|Healthcare|Manufacturing|IT/ITeS,24EECBL0990H1Z0
+Reseller,Hospitality|Manufacturing,24VROXM5919S1ZI
+Reseller,Education|Hospitality|Manufacturing|IT/ITeS,06AOYLY1194K1Z5
+Reseller,Government|Education|Logistics|Manufacturing,33OUHFL7404F1ZQ
+Reseller,Government|IT/ITeS,10DXCAH9625N1ZV
+Reseller,Logistics|IT/ITeS,09CKVML9486B1ZA
+Reseller,Logistics|Retail,21NRUCY8167Q1Z7
+Reseller,IT/ITeS|Hospitality|Retail,08JVLFV7642G1ZB
+Reseller,Manufacturing|Government,10HINEL3330M1ZQ
+Reseller,Manufacturing|IT/ITeS,04QJTVG5135G1ZE
+Reseller,Hospitality|Manufacturing,09XXHIX1674N1Z5
+Reseller,BFSI|Logistics|Government|Hospitality,09TPAVW6599S1ZD
+Reseller,Retail|Hospitality|Logistics|Education,29KPIGW2576V1ZQ
+Reseller,Hospitality|Healthcare,07BWQMI6388H1Z7
+Reseller,BFSI|Government|Healthcare,18OYZGU6063P1ZP
+Reseller,Retail|IT/ITeS|Government|Education,36DIBEX5843P1ZX
+Reseller,Manufacturing|Hospitality|BFSI|Government,18CRHNJ3298F1Z0
+Reseller,Healthcare|Hospitality,36DCMPJ4999F1ZU
+Reseller,Retail|Logistics|Healthcare,19AXAYE3990O1ZL
+Reseller,Government|Manufacturing,09VMRRU5062N1ZA
+Reseller,IT/ITeS|BFSI|Retail,24BWIOF1005P1ZV
+Reseller,Manufacturing|Government,19AAOLE1285N1Z1
+Reseller,Manufacturing|Healthcare,04PRWKW9332H1ZX
+Reseller,BFSI|Healthcare,21CBVYK8937Y1ZC
+Reseller,Logistics|Retail|Healthcare,09TZURZ3897Y1ZN
+Reseller,Logistics|IT/ITeS|Education|Healthcare,32UFYDE8909T1ZD
+Reseller,Government|Manufacturing,10TUESL8189T1ZK
+Reseller,Education|Logistics|Hospitality,06HPTVD1945X1ZA
+Reseller,Healthcare|IT/ITeS|Hospitality|Retail,08RMCIA6634P1Z6
+Reseller,IT/ITeS|Education|Manufacturing,36RADZO4741O1Z8
+Reseller,Retail|Manufacturing|Healthcare|Logistics,33KTDVX4624W1ZP
+Reseller,Retail|Education,21MXCLJ6434R1ZC
+Reseller,Logistics|Healthcare|Retail|Hospitality,04NXCTY2616Y1ZG
+Reseller,Logistics|Education|Government|Hospitality,18LLCZK3111C1Z9
+Reseller,Government|Education|Logistics,06VESUG1438I1ZI
+Reseller,IT/ITeS|Logistics|Retail|Government,04TKIDP8594A1ZV
+Reseller,Healthcare|Government|Manufacturing,07BFTPG9164X1ZS
+Reseller,BFSI|Education|Manufacturing,10XMRNY0218G1ZP
+Reseller,IT/ITeS|Government|Hospitality|Education,27HJZIC8362E1ZO
+Reseller,Hospitality|Retail|Education|IT/ITeS,23XDUQU0205D1ZQ
+Reseller,Retail|BFSI|Government,27WRTHY5538U1Z9
+Reseller,IT/ITeS|BFSI,18PZQVX8319H1ZX
+Reseller,Retail|BFSI|Healthcare|IT/ITeS,04VNHIX1606F1ZO
+Reseller,Manufacturing|Logistics|Retail|BFSI,04XYSKI1897G1ZF
+Reseller,Retail|Hospitality|Manufacturing,06SIQXB9100M1ZP
+Reseller,Hospitality|Government|Manufacturing,33KDKZA9388S1Z9
+Reseller,Hospitality|IT/ITeS|Education|Government,27ZZYQR9245K1ZL
+Reseller,Government|Manufacturing,07XQMXR4981U1ZP
+Reseller,Education|Retail,09ENAIW7452C1ZN
+Reseller,BFSI|Government|Retail|Hospitality,23QAOVE2624X1ZQ
+Reseller,Government|Logistics|Education|Manufacturing,19VDOYK6731W1ZF
+Reseller,Hospitality|Healthcare,27YVCJA9596E1ZN
+Reseller,Education|BFSI|Logistics|IT/ITeS,24RUHLP7436C1ZJ
+Reseller,Government|Education|Hospitality,32WZTTJ7692A1Z6
+Reseller,Logistics|Healthcare,06BZMWX5464F1ZA
+Reseller,Healthcare|Education,32PZRYJ0342T1ZB
+Reseller,Government|BFSI|Manufacturing,33NSYSQ7152P1ZF
+Reseller,BFSI|Government,27OCFRY4587V1Z8
+Reseller,IT/ITeS|BFSI|Retail,33SONJU9027W1ZP
+Reseller,Hospitality|BFSI|Retail,23LPNRU8105Q1ZP
+Reseller,Hospitality|BFSI|Healthcare,24APOZJ7134N1ZF
+Reseller,IT/ITeS|Manufacturing,24TQDJQ7975T1ZW
+Reseller,Education|Retail|BFSI|Logistics,21XTMKK4803W1ZH
+Reseller,BFSI|Manufacturing|Retail,21FLPPC5951J1ZG
+Reseller,Government|Manufacturing,06EOKWE5211R1Z7
+Reseller,Logistics|Retail|IT/ITeS|Manufacturing,04ZDMDD7719E1ZS
+Reseller,BFSI|Logistics,29ORLAQ5326M1Z0
+Reseller,Education|Manufacturing|BFSI|IT/ITeS,24HLTYY3203M1ZH
+Reseller,Government|IT/ITeS|BFSI|Healthcare,36EKFUM7919N1ZC
+Reseller,Hospitality|Manufacturing|Healthcare,21BFTOJ3393R1ZZ
+Reseller,IT/ITeS|Hospitality|Education,10ISRUS3106Z1ZN
+Reseller,Logistics|Government,07FXJGT3504I1ZZ
+Reseller,Hospitality|Government|Retail,27MNJZH5263N1ZV
+Reseller,IT/ITeS|Manufacturing,07IQZCQ6241U1Z6
+Reseller,BFSI|IT/ITeS,06KGKXF3397W1ZW
+Reseller,Hospitality|Government|Healthcare,04BZYRU5500B1ZE
+Reseller,Hospitality|IT/ITeS,33WAOYS4211W1ZH
+Reseller,IT/ITeS|Logistics|Retail,09LQYYD7101W1Z7
+Reseller,IT/ITeS|Hospitality|Education|Retail,24ZVGUC7597Z1ZC
+Reseller,BFSI|Government|IT/ITeS|Education,29PTBNV6389H1ZE
+Reseller,Education|Logistics,27TJCYX7662R1ZA
+Reseller,BFSI|Logistics,24WDOQH7062U1ZY
+Reseller,Retail|BFSI|Government,09YLXYS2499M1ZY
+Reseller,BFSI|Healthcare|Manufacturing|Government,21OPTMR5659S1ZB
+Reseller,IT/ITeS|Healthcare,27FGMRU2107A1ZA
+Reseller,Healthcare|Manufacturing,10RWQMD3256K1ZF
+Reseller,Hospitality|IT/ITeS|Government,07QPAAV5986K1ZJ
+Reseller,BFSI|Healthcare|Retail,19VTSLD6468S1Z3
+Reseller,BFSI|Government|IT/ITeS,19NPRVQ2778D1ZF
+Reseller,Government|Retail,29WEJEP8414F1ZW
+Reseller,Healthcare|BFSI|Retail|Logistics,06YZQMR7032T1ZP
+Reseller,Education|BFSI|Hospitality|Manufacturing,21WYPRO0955H1ZS
+Reseller,IT/ITeS|Retail|Logistics,23IJCOB9233P1ZM
+Reseller,Healthcare|IT/ITeS,32CYRDV4472V1ZK
+Reseller,Government|Education,23FMIPC0013Z1ZZ
+Reseller,Logistics|Government,32RCIHE1288T1ZU
+Reseller,BFSI|Logistics,07NLIYK1533V1ZC
+Reseller,IT/ITeS|Government|Manufacturing,09DPGKD5307V1Z8
+Reseller,BFSI|Retail|Logistics,10MUXSR4829E1ZK
+Reseller,Hospitality|Healthcare,04ZAZZX9958F1ZT
+Reseller,BFSI|Manufacturing|Healthcare|Logistics,10NCMOK0982T1ZZ
+Reseller,Education|Logistics|Manufacturing,04LSHIU5744S1ZA
+Reseller,Hospitality|Healthcare,21XJJBK2374F1Z0
+Reseller,BFSI|Government,24JIHSV9357R1Z8
+Reseller,IT/ITeS|Healthcare,07TFILM1960K1ZT
+Reseller,Retail|Hospitality|Government|BFSI,32JNISL8578F1ZA
+Reseller,Manufacturing|Government|Logistics,27RDDRC5018M1ZU
+Reseller,Retail|Education|Hospitality|IT/ITeS,32WXKJH1834S1ZC
+Reseller,Education|BFSI|Logistics,27DYCQK0131Q1ZZ
+Reseller,BFSI|Manufacturing|IT/ITeS,27HMBSG3031E1Z7
+Reseller,BFSI|IT/ITeS,04RBYQO0932W1Z4
+Reseller,Healthcare|Hospitality|IT/ITeS,04DTEJE9888C1ZA
+Reseller,Healthcare|Education|Logistics,27ZXVGN4410G1ZV
+Reseller,Logistics|BFSI,29KAMAC5835E1ZM
+Reseller,Manufacturing|IT/ITeS,19AJIKN7524S1ZD
+Reseller,IT/ITeS|BFSI,27RTNLK1174F1ZM
+Reseller,Education|Retail,29VIVSI6755G1ZE
+Reseller,Manufacturing|Logistics|Education|Hospitality,08PLHZX0416I1ZF
+Reseller,BFSI|Healthcare,23AGCMQ3178T1ZK
+Reseller,Manufacturing|BFSI|Government|Logistics,07TAFMF1616D1ZP
+Reseller,BFSI|IT/ITeS|Logistics|Government,04PFIYQ1620A1ZP
+Reseller,BFSI|Retail|Education,19XYLTR9246N1Z6
+Reseller,Healthcare|Retail,36UARNL4774J1ZF
+Reseller,Government|Retail|BFSI,07ARIRV7873G1Z4
+Reseller,Logistics|Retail,09MSEFS2284K1Z1
+Reseller,Logistics|Government,27YKCUR7404L1Z0
+Reseller,Hospitality|Logistics,29RCMUN6590E1ZY
+Reseller,BFSI|IT/ITeS|Hospitality|Healthcare,08TKDNC7803Q1ZY
+Reseller,Logistics|Hospitality,09BAVPG2446F1ZK
+Reseller,Government|Healthcare|BFSI,23EYSQT5023T1Z4
+Reseller,Logistics|Hospitality,24NOHPZ5642Q1Z4
+Reseller,Logistics|Education|Retail|IT/ITeS,27JPXOZ6253S1ZE
+Reseller,Healthcare|Retail,36HCBQT7245X1ZN
+Reseller,Healthcare|Education|Hospitality|Logistics,09NUJRH6099V1Z3
+Reseller,Logistics|Retail|Manufacturing,27PVEAV3408H1Z4
+Reseller,Government|Hospitality|Retail|Manufacturing,27UHZNW7690Q1ZV
+Reseller,Healthcare|Government|Education,09GTEQB6775Y1ZN
+Reseller,Retail|Hospitality|Government|Education,10OUWYM7829D1Z2
+Reseller,Education|IT/ITeS|Hospitality|Healthcare,04GMJHK0619H1ZH
+Reseller,Government|Logistics,04IYJSR9517F1ZE
+Reseller,IT/ITeS|Retail,24GFDEZ3884Y1ZG
+Reseller,Government|Healthcare,27NCMEL1714W1Z6
+Reseller,Logistics|Education|Hospitality,06NQADF4024Z1ZW
+Reseller,Healthcare|Hospitality|IT/ITeS,10DIPZR5773B1Z6
+Reseller,Manufacturing|Government|Retail,21BAKEF6492H1Z8
+Reseller,Government|Logistics|IT/ITeS|Hospitality,19GAEGC1626H1Z5
+Reseller,IT/ITeS|BFSI|Hospitality,36CVZLR7454Y1ZD
+Reseller,Hospitality|Retail|IT/ITeS,09KAXAW1065R1ZT
+Reseller,IT/ITeS|Retail,33WHVMG6913K1ZA
+Reseller,Hospitality|Retail|IT/ITeS|Government,23UHWTR8606T1ZA
+Reseller,Retail|Hospitality,04GWCZQ2519K1ZN
+Reseller,Manufacturing|Education|Healthcare|Logistics,09HUMHK8960X1Z2
+Reseller,Healthcare|Education|Government|IT/ITeS,10TOPMV4844Y1ZL
+Reseller,Hospitality|Manufacturing|Logistics|Education,10UWDHA5029M1ZZ
+Reseller,Government|Education|Logistics|Hospitality,19CFSDP4973D1Z8
+Reseller,IT/ITeS|Hospitality,18IJHUQ1358T1ZT
+Reseller,Education|Government|BFSI|Logistics,18FSFSM4595G1ZU
+Reseller,BFSI|IT/ITeS|Hospitality,27QIVLK9657A1ZU
+Reseller,Healthcare|Retail|IT/ITeS,33QIRHP9582E1Z3
+Reseller,Education|Hospitality|BFSI,24XVJRH7237T1ZM
+Reseller,IT/ITeS|Retail|Hospitality|Logistics,04ETCKH5292L1Z1
+Reseller,Manufacturing|BFSI|Education,23AZTQH0101T1ZU
+Reseller,Hospitality|BFSI,27BPFTZ1760Z1Z4
+Reseller,Government|Hospitality,04QBJGP8214V1ZT
+Reseller,Retail|BFSI|Manufacturing|Government,18GDVTG7609F1ZT
+Reseller,IT/ITeS|Retail,24SGUBW4851Y1ZB
+Reseller,Manufacturing|Government,10EFMPC5888B1ZI
+Reseller,Government|Healthcare|BFSI|IT/ITeS,24SJVWZ0473X1ZI
+Reseller,IT/ITeS|Education|Retail|Healthcare,32QNKIM0763X1Z6
+Reseller,Retail|Education|Healthcare,36MICKN3651H1ZY
+Reseller,Manufacturing|BFSI|Education,23PXHNM8469O1ZF
+Reseller,Manufacturing|Healthcare,21GPFUX8923N1ZE
+Reseller,BFSI|Hospitality|IT/ITeS|Healthcare,24WDOGE9728F1ZL
+Reseller,IT/ITeS|BFSI,06XSFOL3172C1ZY
+Reseller,Education|Government|IT/ITeS,32UDIWS1082Z1Z4
+Reseller,Hospitality|Healthcare,09YVNOD7221U1ZY
+Reseller,Retail|IT/ITeS|Government|Hospitality,08CIAIY4740I1Z9
+Reseller,IT/ITeS|Logistics|Government,24YMDEG3554A1ZX
+Reseller,Government|Manufacturing,24JVYXG0257Q1ZX
+Reseller,BFSI|Retail,33HJEFT6275T1ZW
+Reseller,Logistics|Education|Hospitality|Government,33JLQNO1776T1ZY
+Reseller,IT/ITeS|Retail,09VAABP2770F1ZN
+Reseller,BFSI|Hospitality|Education,04DXLIQ1451E1ZJ
+Reseller,Logistics|BFSI|Hospitality|Healthcare,09TTRGD5429U1Z0
+Reseller,IT/ITeS|Manufacturing|Retail|BFSI,10IDIJI0781X1Z2
+Reseller,Government|Healthcare|BFSI,24PARAQ2688R1ZN
+Reseller,Hospitality|Retail,24UWIVD3771S1ZQ
+Reseller,Hospitality|Retail|BFSI,21ZUDXT5221L1Z4
+Reseller,Education|Healthcare|Manufacturing,19KMNGM0781D1ZI
+Reseller,Retail|Education,32ZVGQL9977G1ZK
+Reseller,Manufacturing|Government|Retail|Logistics,09GSJBC0304B1Z9
+Reseller,Manufacturing|Education|IT/ITeS|Government,09LOQZQ2854T1Z4
+Reseller,BFSI|Retail|Government,21KAUCX0531T1Z6
+Reseller,Logistics|Education,29MCKJD0151R1Z5
+Reseller,Healthcare|Education|Logistics,18GHUKC5328G1ZR
+Reseller,BFSI|IT/ITeS|Retail,06GHSXE6200F1ZK
+Reseller,Government|Manufacturing|Logistics|Healthcare,09BXJUR9833L1ZJ
+Reseller,Manufacturing|Healthcare|Logistics|Hospitality,21CVRRJ4760K1ZQ
+Reseller,Hospitality|Logistics,18RIMBA1869S1ZV
+Reseller,Retail|Logistics|Government,36NPGZP8178K1ZK
+Reseller,Manufacturing|Healthcare|Education|Hospitality,21OSAAN5560G1ZX
+Reseller,Healthcare|Manufacturing|Government,32HQYCA1562Q1ZF
+Reseller,Retail|BFSI|Healthcare,36EZJVN0531E1ZF
+Reseller,Education|IT/ITeS|Government|BFSI,10VCWKT5092D1ZY
+Reseller,Government|Manufacturing|Healthcare|Logistics,24IVGOA1291Z1ZM
+Reseller,IT/ITeS|Education,33LNEWF8103H1ZM
+Reseller,IT/ITeS|Healthcare|Manufacturing,21FXQGZ5005H1Z9
+Reseller,Hospitality|Healthcare,10EOIZT9696U1Z1
+Reseller,Government|BFSI|IT/ITeS|Healthcare,18VHSJJ1741I1ZN
+Reseller,Logistics|Retail|IT/ITeS|BFSI,23EMTBP8403P1ZT
+Reseller,Manufacturing|Retail|IT/ITeS,07AAYPD4812P1Z0
+Reseller,Hospitality|Retail,09JUTMB4071B1ZB
+Reseller,Hospitality|Logistics|Retail,21CPHSK2633Z1ZH
+Reseller,Hospitality|Government|Logistics,21ACYYQ8877F1ZR
+Reseller,Healthcare|Hospitality|Manufacturing|Retail,33UKSLM5969B1ZI
+System Integrator,Retail|BFSI,04CSPRG0595H1ZT
+System Integrator,Healthcare,18BXTJF9954F1Z9
+System Integrator,Healthcare|Education|Hospitality,09SIOCY4829H1ZG
+System Integrator,Government|Healthcare|BFSI,36EEWAB7221T1ZH
+System Integrator,BFSI|Retail,19VOXOU9617L1ZV
+System Integrator,Logistics|Hospitality,18EGGMB5575Y1ZK
+System Integrator,IT/ITeS,09LQHCR1675C1ZF
+System Integrator,Healthcare|Education|Government,08SXSUE1958B1ZL
+System Integrator,Education,06HFQDA6336R1ZG
+System Integrator,Government|Retail|Logistics,32PPGOS1565W1ZK
+System Integrator,Retail|Hospitality|Education,04YCNQX4723M1Z2
+System Integrator,Government|Healthcare,21WUZUT8731T1ZR
+System Integrator,Healthcare|Logistics,27LPEXA9380Q1ZU
+System Integrator,Government|Hospitality|Logistics,23NIYCC1389V1ZP
+System Integrator,Hospitality|Logistics,27FUDDE4924R1ZN
+System Integrator,Retail|IT/ITeS,08SFXMX0005C1Z8
+System Integrator,BFSI,10OLQBU8548K1ZE
+System Integrator,Manufacturing,10BHJEJ4556K1Z7
+System Integrator,Retail|IT/ITeS|Hospitality,24AYKOU8799B1ZU
+System Integrator,BFSI,09LVFIJ5114H1ZA
+System Integrator,Logistics,29XOKQC5490U1Z0
+System Integrator,Healthcare|Retail,29KHSFD2500L1ZG
+System Integrator,Retail|Hospitality,27ZLQMT3383A1Z7
+System Integrator,Healthcare|Hospitality,33NRMPO9765D1ZE
+System Integrator,Retail|IT/ITeS|Logistics,36UIVFC1669L1ZF
+System Integrator,BFSI,23IJTKM1278R1ZV
+System Integrator,Logistics|BFSI|Education,07ZKCDY4492I1ZB
+System Integrator,Manufacturing|Education|IT/ITeS,27CFZCY3730T1ZH
+System Integrator,Manufacturing|Healthcare|Government,09SXUTX4218G1ZF
+System Integrator,Government,09WYXUN8206R1Z5
+System Integrator,Education|Government|Manufacturing,29JNSLX7107P1ZH
+System Integrator,Healthcare|IT/ITeS,33VWHGP5932K1ZO
+System Integrator,Healthcare,24PVBWU4208F1Z6
+System Integrator,Healthcare|Logistics|Education,33KVWOK4596L1ZR
+System Integrator,Government,29MIGEU6265A1ZW
+System Integrator,Healthcare|Education,24DRLTR6411U1ZO
+System Integrator,Retail,23LBXXW7742N1ZE
+System Integrator,Education,07JNUOC1466D1ZX
+System Integrator,Education|Government,21FLYEL4092T1ZA
+System Integrator,Healthcare|Manufacturing|Education,24WKHWI4186G1ZA
+System Integrator,BFSI,10ZFJSY4030V1Z1
+System Integrator,Education|BFSI,36YUWBT8463D1ZT
+System Integrator,Government|BFSI,27DKVRM4229B1ZG
+System Integrator,BFSI,32WHGDG0495K1ZP
+System Integrator,BFSI,18TTFIX0505L1Z7
+System Integrator,Government|Retail,36GOCJU2254G1ZZ
+System Integrator,Government,21VHYNM2159Q1Z7
+System Integrator,BFSI|Hospitality|Retail,10EFPMD1766K1ZU
+System Integrator,Retail|Government,10VXMRD8903P1ZN
+System Integrator,Retail,36VEZXU1082B1ZG
+System Integrator,BFSI|Education,29CQTJU6901P1Z2
+System Integrator,Government|Manufacturing|Retail,18BKAPX4333B1Z6
+System Integrator,Retail,06EOKMF0702J1ZU
+System Integrator,Education|Government|Manufacturing,08VLAUM3910S1Z4
+System Integrator,Logistics|Manufacturing,21JMTUK0945W1Z2
+System Integrator,Hospitality|Logistics,33PMQPH4997D1Z2
+System Integrator,Government|Healthcare|Education,27SCBEV4540E1ZF
+System Integrator,Education|Government,19OIIVQ7318M1ZT
+System Integrator,Retail|Hospitality,27GDNKM3631Q1ZT
+System Integrator,Healthcare|Logistics|Manufacturing,32INGQZ0280C1ZY
+System Integrator,Healthcare|Manufacturing|Education,27JCZYL9235N1Z6
+System Integrator,Manufacturing|Government,29LTTXV4358J1ZM
+System Integrator,Retail|BFSI,09WCELP7039U1Z7
+System Integrator,Manufacturing,27XSBTD8095R1ZS
+System Integrator,Government|Hospitality|Manufacturing,27WOAHU9500J1ZE
+System Integrator,Manufacturing|Government|Healthcare,07SHMGL6525P1ZW
+System Integrator,Hospitality|BFSI|Manufacturing,07VKDFX8217M1ZR
+System Integrator,Retail,09TKDXQ6495H1Z4
+System Integrator,Manufacturing|Education|Government,04WVDDV3070Q1Z2
+System Integrator,Education|Government|IT/ITeS,08GZFGF2713C1ZD
+System Integrator,Education|BFSI|Healthcare,09IKEGG8508K1Z0
+System Integrator,Healthcare|Retail,21ZIPDL9482I1ZQ
+System Integrator,Education|Hospitality,09KHLXP6299R1ZV
+System Integrator,Retail|Education|Government,36JRNUN9519C1ZX
+System Integrator,Manufacturing|Retail|Logistics,09VIOKB9673J1ZY
+System Integrator,Education,33CRFUI3375K1ZO
+System Integrator,BFSI,08BDZJY9389Z1ZS
+System Integrator,Healthcare|BFSI,18XLTJC8368V1ZD
+System Integrator,Government,36BBFIE6670I1ZA
+System Integrator,Healthcare,07LMJXG0467U1ZW
+System Integrator,Retail|Logistics|Education,06XMSAF1264N1ZT
+System Integrator,IT/ITeS|Retail,33BUVWS1510S1ZL
+System Integrator,Government,27KAKZJ9575W1ZL
+System Integrator,BFSI|Education|Government,09JHKRY7190B1ZE
+System Integrator,Healthcare|Manufacturing,18XBXYX8078Q1ZP
+System Integrator,Retail,09RQLGQ1717P1ZU
+System Integrator,Manufacturing,09JFGLJ0366T1ZZ
+System Integrator,Retail|Government|Healthcare,36HZWTG3683X1ZI
+System Integrator,Education|Healthcare,04JMELG2958U1ZC
+System Integrator,Hospitality|Logistics|Healthcare,09KOLGW4436T1ZC
+System Integrator,Retail|BFSI|Government,29EKLNN6378F1ZD
+System Integrator,Education,06PWOQT7905G1ZK
+System Integrator,Logistics|BFSI,36KGPMH1893A1ZM
+System Integrator,BFSI|Government|Education,23PGBIJ7210E1ZV
+System Integrator,Healthcare|Logistics,10IOFRX2662Q1ZS
+System Integrator,Manufacturing|BFSI,18GVPCG1157L1ZH
+System Integrator,BFSI|Government,08BUJHP9650H1ZF
+System Integrator,Logistics|IT/ITeS|Healthcare,29IZSMA5288A1ZA
+System Integrator,Manufacturing|IT/ITeS,32EIJKO5831M1Z2
+System Integrator,BFSI|Government,33DNFAO7291X1ZT
+System Integrator,Logistics|IT/ITeS,21DMOMN6336M1Z3
+System Integrator,IT/ITeS|BFSI|Logistics,06RWWCR6532M1ZQ
+System Integrator,Government|Hospitality|Healthcare,07VTVHC4595H1ZB
+System Integrator,Hospitality,09YFGFP4590I1ZY
+System Integrator,Logistics|Government|Education,18ECISB4601Y1ZI
+System Integrator,Healthcare,27YLGPK0468F1ZO
+System Integrator,BFSI|Retail,06EQCSW1517N1ZL
+System Integrator,IT/ITeS|Education,27WHQXW0977F1ZZ
+System Integrator,Manufacturing,36TYUVD6304C1ZV
+System Integrator,Hospitality,19XHEOU1308J1Z4
+System Integrator,Logistics|Healthcare,07GQQUU7152O1ZF
+System Integrator,IT/ITeS,23HWIXG9039H1ZA
+System Integrator,Education|IT/ITeS,32IUJMI4724J1ZO
+System Integrator,Manufacturing|Education,18YOJSN6754Y1ZX
+System Integrator,IT/ITeS,07RIITL3614N1ZU
+System Integrator,BFSI|Government|Logistics,24VCAVU4745H1ZU
+System Integrator,Government|BFSI,21PUIZJ3523Z1ZE
+System Integrator,Hospitality|Logistics,04RJNHD6259H1ZD
+System Integrator,Manufacturing|Hospitality|Healthcare,06QOIZR1402X1ZK
+System Integrator,Logistics|Hospitality|Education,27PFHDT8670X1Z3
+System Integrator,Manufacturing|Hospitality|Retail,23SWYRQ2350A1ZW
+System Integrator,Manufacturing|BFSI|Retail,32UKQTF5603U1Z6
+System Integrator,Manufacturing,29XEVEY3356R1ZQ
+System Integrator,Hospitality|Healthcare,21HJDEQ3302T1ZK
+System Integrator,Retail,27LZUNF1293Y1ZJ
+System Integrator,Government,09AUPPX4641U1ZM
+System Integrator,Logistics|IT/ITeS,27UZVYB4023A1ZO
+System Integrator,Healthcare|Education,33SFOYT0683O1ZL
+System Integrator,Healthcare|Retail,21DBGSD7467Z1ZE
+System Integrator,Retail,06DRBWB4943C1ZL
+System Integrator,Education|Manufacturing,29ABUQX5833S1Z4
+System Integrator,Government,29KMXSJ2723R1Z5
+System Integrator,Retail|Government,18NRLHT9004U1ZS
+System Integrator,Government,27YHUBS2757N1Z5
+System Integrator,Education|Retail,10ZFCKX8453Y1ZH
+System Integrator,Hospitality,33ZLIXK0848E1ZY
+System Integrator,Hospitality|Retail,24YCWDG4020F1Z0
+System Integrator,Manufacturing|IT/ITeS,07VJDMG6226E1ZB
+System Integrator,Hospitality|Education|Manufacturing,08FEURV3723D1ZW
+System Integrator,BFSI|Manufacturing,21KHFCA2846G1ZT
+System Integrator,Hospitality|Government|Healthcare,33EAKSI6280M1ZJ
+System Integrator,Government|BFSI,33ZZFRZ8014I1ZC
+System Integrator,Retail|Healthcare,19SPEEB1661D1Z4
+System Integrator,Manufacturing|IT/ITeS,33SQOWX4543J1Z7
+System Integrator,Manufacturing|Hospitality|Retail,21RWWOG7921F1ZC
+System Integrator,Hospitality,04NEPEJ5539I1Z3
+System Integrator,Education,36HXGJJ7406M1ZN
+System Integrator,Government|BFSI,27MEWJG6798W1ZV
+System Integrator,Healthcare|IT/ITeS|Manufacturing,09QKDFS2550W1Z5
+System Integrator,Retail|Healthcare|BFSI,04XPFZZ7806F1ZX
+System Integrator,Government|BFSI|IT/ITeS,27MFUNE6744I1ZF
+System Integrator,BFSI,36BXIUK8390Q1Z5
+System Integrator,Manufacturing|Education|Healthcare,04CYCZV8967R1Z9
+System Integrator,Hospitality|Retail|IT/ITeS,21XFLRM8403I1Z8
+System Integrator,Hospitality|Education|Healthcare,36YJHLL5627O1Z4
+System Integrator,Manufacturing,10HFBQW5629G1ZL
+System Integrator,Logistics,32THBFB4674A1Z5
+System Integrator,Retail,29MGHAH4440T1ZG
+System Integrator,Hospitality|BFSI|Government,21NUKSA4048D1Z1
+System Integrator,Hospitality|Retail|Manufacturing,09JZYUJ8034G1Z1
+System Integrator,Education|BFSI|Manufacturing,19OUOMF5365C1Z9
+System Integrator,BFSI|Logistics|IT/ITeS,18JMGWJ5169F1ZI
+System Integrator,Manufacturing|Healthcare,23DVIGC1676H1Z5
+System Integrator,Healthcare,06VCYFV9625P1ZZ
+System Integrator,Manufacturing|Government|Education,10WPYIF5943M1Z3
+System Integrator,Manufacturing|Education|Hospitality,06UAYDC4487B1ZE
+System Integrator,Healthcare,32FNJRK0158J1ZG
+System Integrator,Healthcare,09QPSLL8680C1ZI
+System Integrator,Healthcare|BFSI,27YWPQC1877M1Z5
+System Integrator,Hospitality|Government,32ZBQXD4698I1ZD
+System Integrator,Healthcare,09ZAAIT4980M1ZN
+System Integrator,IT/ITeS,10JQSDA5723Z1ZF
+System Integrator,Hospitality,18OYVOA3831T1ZY
+System Integrator,Retail,23VSTRI5484D1Z4
+System Integrator,Education|Retail,24SSNFB2922Q1Z6
+System Integrator,BFSI|Government,09BVGJW8124M1ZJ
+System Integrator,BFSI|Retail,06AFCON8396G1ZE
+System Integrator,IT/ITeS|Education|Government,21FCDDS6974G1Z0
+System Integrator,Retail|BFSI,36AJQES9818T1Z2
+System Integrator,Retail|Education,10DUGOI4849Y1ZE
+System Integrator,BFSI|IT/ITeS,04HAYZD0645N1ZA
+System Integrator,IT/ITeS,04SPLXA6435W1ZD
+System Integrator,Retail,29YWXQX2958N1ZD
+System Integrator,Education|IT/ITeS,18WUOZO3021O1ZC
+System Integrator,Healthcare|Hospitality,06LAFQM1924Z1ZW
+System Integrator,Government|IT/ITeS|Healthcare,23IBIIJ5352A1ZA
+System Integrator,Hospitality,27SOGUV7624R1ZX
+System Integrator,Retail|Education,32XNUIL6822G1Z2
+System Integrator,Education,23PURPS7118D1ZR
+System Integrator,BFSI|Hospitality|Education,18CDVGY7668F1ZH
+System Integrator,Education,21KGCDS8879K1Z6
+System Integrator,Logistics,18JRWIX8980K1Z6
+System Integrator,Logistics|Education|Healthcare,07PTEGW5705Q1ZP
+System Integrator,Retail|Education|Manufacturing,10MSKLK1325I1Z4
+System Integrator,Retail|Education|Hospitality,18HRDHS7338W1Z5
+System Integrator,Government|IT/ITeS|Hospitality,36SYEMX7836G1ZN
+System Integrator,IT/ITeS|Education|Healthcare,18ZBRDL7290C1ZW
+System Integrator,Retail|IT/ITeS,27NPMEY0834U1ZC
+System Integrator,Education,27TXCMF5585H1ZO
+System Integrator,IT/ITeS|Retail,07JICHD2748Y1ZD
+System Integrator,BFSI|IT/ITeS,29XKOYR8277F1Z7
+System Integrator,BFSI,24XPKXY0673N1ZQ
+System Integrator,Logistics,36DNDLF7991P1ZB
+System Integrator,Logistics|IT/ITeS|Government,04NYZTV4460G1ZE
+System Integrator,IT/ITeS|BFSI,29KMWPO9486Q1ZS
+System Integrator,Government,36BYLWE9721I1ZO
+System Integrator,Retail|Logistics,07KKJIK0793K1Z3
+System Integrator,Logistics|Education,06TKJAF5395O1Z6
+System Integrator,BFSI|Logistics|IT/ITeS,27PXZTN1975Z1ZO
+System Integrator,IT/ITeS,32GEYDT9394Q1Z1
+System Integrator,BFSI|Healthcare|Retail,21HFKNN9593K1ZM
+System Integrator,Hospitality,19ZIBIT0525T1ZM
+System Integrator,Hospitality|BFSI|Healthcare,09SJQIL0115L1Z7
+System Integrator,Hospitality,09OLZPZ2693Y1ZC
+System Integrator,Government|BFSI,04ZGOIG8510P1ZK
+System Integrator,Manufacturing|BFSI|Logistics,10QXNUI2617X1ZI
+System Integrator,Logistics|Manufacturing|IT/ITeS,07HDMVR0914M1Z6
+System Integrator,Hospitality|Education|Government,29AGFYT5122P1ZD
+System Integrator,Government|Logistics|Hospitality,08DJJVS4395A1ZT
+System Integrator,Logistics|Manufacturing,09IJXBU5328O1ZK
+System Integrator,Hospitality|IT/ITeS,09NGRDU8610Z1ZP
+System Integrator,Government|Manufacturing|Healthcare,23HKCNL4329M1Z5
+System Integrator,Retail|IT/ITeS|Healthcare,04KHQAV4985S1ZY
+System Integrator,Education|Healthcare,29GGSUY3641H1ZV
+System Integrator,Hospitality|Government,23IZLHK5801C1ZV
+System Integrator,Logistics|Manufacturing|IT/ITeS,18VNGKB1905U1ZO
+System Integrator,Retail|Government|Hospitality,08EYWHP8822E1ZD
+System Integrator,Education,24SVRCZ8979C1ZJ
+System Integrator,Government,08FGKJQ4249W1Z0
+System Integrator,Retail|Hospitality,27KAFPI4451J1Z0
+System Integrator,IT/ITeS,32OJAWB1972D1ZB
+System Integrator,Retail|IT/ITeS,19XWAXG9127J1ZC
+System Integrator,Education|IT/ITeS,32TOPWH7041X1ZN
+System Integrator,Retail,07PZEKS4720W1ZG
+System Integrator,Logistics,27ILVIW3804G1Z4
+System Integrator,Education|BFSI,24EVAIP9757S1ZI
+System Integrator,IT/ITeS|BFSI|Healthcare,07MKHLV9175U1Z4
+System Integrator,IT/ITeS,10VQMEI2939R1Z2
+System Integrator,Manufacturing|Education,10HJXGK8069K1ZT
+System Integrator,BFSI|Retail|Hospitality,09XTCMS0541F1ZB
+System Integrator,Government|Retail,24ZIHGD8566N1ZY
+System Integrator,IT/ITeS,18TKRWN5384W1Z3
+System Integrator,IT/ITeS|Government|Education,09ITPAG7933W1Z3
+System Integrator,Healthcare|BFSI,08XLASX7800X1ZU
+System Integrator,Hospitality|Education|Logistics,23UFCOF7217J1ZY
+System Integrator,Retail,27KHQMQ1009Z1ZL
+System Integrator,Government|Education|BFSI,09CZKQL4816Y1ZL
+System Integrator,BFSI|Government|Hospitality,08AYGDA7156D1ZX
+System Integrator,Retail,24WWOTG1544F1ZJ
+System Integrator,Logistics|Government|Healthcare,18PEVGJ7542F1ZC
+System Integrator,IT/ITeS|Government,18AWMDV6261N1ZI
+System Integrator,Government|Retail,29TGSDG5048P1ZM
+System Integrator,Government,36XUJQT2499H1ZP
+System Integrator,Manufacturing|Retail,27AZBNW0818B1ZE
+System Integrator,IT/ITeS,36HAWUJ4803P1Z3
+System Integrator,Education|Hospitality|Manufacturing,32NLGZQ8791I1ZX
+System Integrator,Healthcare|Manufacturing,19IAKZD2931F1ZT
+System Integrator,Manufacturing,33ADHDS5321C1ZN
+System Integrator,Retail,27JTVSA1286T1ZZ
+System Integrator,BFSI|Manufacturing,27XFOZP0972W1Z3
+System Integrator,Logistics|Healthcare|Government,21PTNPG8545J1ZK
+System Integrator,Retail|Education,23FYRPZ7503B1ZX
+System Integrator,Hospitality|Logistics,29BSAAT8060C1ZN
+System Integrator,Manufacturing|Education,08BGXFT9661U1ZT
+System Integrator,Education|Hospitality|Government,27EGTBC3319O1ZA
+System Integrator,IT/ITeS|Manufacturing|Retail,27NHNDE4919H1ZJ
+System Integrator,Government|IT/ITeS,07LXUMA7663L1ZM
+System Integrator,Healthcare,08CNWXN9165G1ZQ
+System Integrator,Healthcare|Retail|Manufacturing,33HUAWA2384O1ZT
+System Integrator,Education|Retail,32AVKKM1736F1ZH
+System Integrator,BFSI|Manufacturing|Retail,27SMKUY2357X1ZZ
+System Integrator,Healthcare,09MJRJB4784Z1Z2
+System Integrator,Manufacturing|Healthcare|Education,06KCJZP7294J1ZK
+System Integrator,Healthcare,24ZQQBJ7318U1ZZ
+System Integrator,Education|Logistics|Manufacturing,09JCONI3187X1ZG
+System Integrator,BFSI|Healthcare,18BTENW6256A1ZO
+System Integrator,Retail|Government,32UBBEK8694C1Z5
+System Integrator,Retail|Government,29YQSDY9508H1ZZ
+System Integrator,Manufacturing|Education,21TZKPZ6623F1Z5
+System Integrator,Hospitality|Manufacturing,29IWSJD4855Z1Z1
+System Integrator,Logistics|Manufacturing|Retail,27LOYLH9651A1ZW
+System Integrator,Healthcare|Manufacturing,36BJBLQ7320B1ZL
+System Integrator,Manufacturing|Education|Retail,09GHGUW0019D1ZK
+System Integrator,Retail|Hospitality|Healthcare,04ZLSHJ8691I1ZO
+System Integrator,Hospitality|Manufacturing|Retail,23DPTXT8786H1Z1
+System Integrator,Hospitality|Logistics,10ISVKC0729Z1ZH
+System Integrator,Manufacturing,19LHTWA8177Z1Z9
+System Integrator,Hospitality,09OVVEZ5553R1ZV
+System Integrator,Manufacturing|BFSI,27HWSTT2620K1ZM
+System Integrator,IT/ITeS|Logistics,19DRXYT8108Y1Z3
+System Integrator,Education,21MHIAH5852W1ZZ
+System Integrator,Manufacturing|Healthcare|Government,29CDKGQ8077Z1Z7
+System Integrator,Logistics|Education,10SSEXU8412Q1ZV
+System Integrator,Education|Healthcare|BFSI,36VRPEK3630E1ZO
+System Integrator,Education|Healthcare|Logistics,04KWRNB2665B1ZZ
+System Integrator,BFSI|Hospitality|IT/ITeS,04IFIJK5258A1Z7
+System Integrator,Government|Logistics|Retail,32HYWNB2637Q1ZC
+System Integrator,Hospitality|Logistics,27OEDVR1981J1Z8
+System Integrator,Healthcare|Hospitality|BFSI,19SMPRK1351M1ZE
+System Integrator,Retail|Logistics,10DPRVW3013U1Z4
+System Integrator,Manufacturing|IT/ITeS,24ZPOSS5770I1ZY
+System Integrator,BFSI,29DTKHS1979R1ZB
+System Integrator,Manufacturing,09NHXCP9940H1ZB
+System Integrator,Manufacturing|Government,29RMKNF5339F1ZM
+System Integrator,Education|Healthcare|IT/ITeS,18YIAAT9555T1ZE
+System Integrator,Education,19YTVMN1769V1ZD
+System Integrator,Government,27JPNZT6113R1ZF
+System Integrator,Manufacturing|Logistics|Education,09BUHEB3524K1ZN
+System Integrator,Government,07LQPAX9859Z1ZN
+System Integrator,Healthcare|IT/ITeS,09GLVSR6724S1ZG
+System Integrator,Manufacturing|Healthcare|Logistics,09YWENN7755V1ZD
+System Integrator,BFSI,23EUKHV6083H1Z0
+System Integrator,Logistics,04DKPLW3184Z1Z4
+System Integrator,Retail|Education,06UOHUQ0523C1Z3
+System Integrator,Manufacturing|Logistics|Government,06QCACP9870D1ZV
+System Integrator,Logistics,36ZZLKR9191K1ZY
+System Integrator,IT/ITeS|Hospitality,10HWWQA1748A1ZK
+System Integrator,Government|Healthcare|Hospitality,33KCNAU9393V1Z8
+System Integrator,Hospitality,21SIVOR7308E1ZU
+System Integrator,BFSI|Logistics|Manufacturing,09ZMVPM1594O1ZA
+System Integrator,Logistics|Hospitality,04PMCNN3202G1ZO
+System Integrator,Logistics|Healthcare|Hospitality,18LACAN1568D1Z9
+System Integrator,Healthcare|BFSI|Government,09EUJOJ2671D1Z4
+System Integrator,Manufacturing,29PPUMC6015U1Z2
+System Integrator,IT/ITeS|Logistics|Education,27QMTNQ0515C1ZV
+System Integrator,Healthcare|Manufacturing,09LAPHH2032C1ZC
+System Integrator,Logistics,29ISQIR0431V1Z8
+System Integrator,BFSI|Retail,09EEKMH0365Z1Z6
+System Integrator,Hospitality,09HKUWJ5624A1ZU
+System Integrator,Manufacturing,21XUCRL6025O1Z5
+System Integrator,Government|Hospitality|Logistics,19DACEB8135T1Z8
+System Integrator,BFSI,23MYERI6924H1ZT
+System Integrator,Education|Hospitality,27XWFKC2456U1ZN
+System Integrator,IT/ITeS,29BQEQY6491V1Z5
+System Integrator,Retail,09IUHNI8491H1Z8
+System Integrator,Logistics|Government|Retail,18TLMWJ4153D1ZI
+System Integrator,Hospitality,08LVKGO0807V1ZK
+System Integrator,Hospitality|Logistics|Retail,06MNOLX9954K1ZX
+System Integrator,Retail|Government|Manufacturing,21YKKTI2950U1ZA
+System Integrator,Education|Hospitality,24KSGTI1096G1Z6
+System Integrator,Retail|Healthcare,27XINEK3057O1ZR
+System Integrator,Government|BFSI|IT/ITeS,27MKPFE7638T1ZL
+System Integrator,Retail|Healthcare,36LRVHB5541H1ZA
+System Integrator,BFSI,07UUDQR5359U1Z0
+System Integrator,Government,36RFWYN7467C1Z9
+System Integrator,Manufacturing|Retail|Healthcare,09ZJKRH5431T1ZK
+System Integrator,Logistics,33CRHEJ5226P1ZN
+System Integrator,BFSI|Hospitality|Healthcare,27KTATQ4918P1ZT
+System Integrator,Manufacturing,36FUFAS4033W1ZY
+System Integrator,Retail,04ELYEK5668N1ZV
+System Integrator,Hospitality|Retail|Manufacturing,27UHFIH4922V1ZR
+Sub-distributor,IT/ITeS|Education|Hospitality,09ARFHN7032B1Z8
+Sub-distributor,Hospitality|Retail|IT/ITeS,06GHKWF5485H1ZT
+Sub-distributor,Healthcare|BFSI|Education|Retail,29QVYPW6143F1ZU
+Sub-distributor,IT/ITeS|Logistics|Education|Manufacturing,09RBOAM9041L1ZC
+Sub-distributor,Healthcare|IT/ITeS|Government,10YCQTI9961G1Z2
+Sub-distributor,Logistics|Education|Retail|Hospitality,19PKYWJ3696B1ZE
+Sub-distributor,Logistics|Education|Retail|IT/ITeS,36QMOYM9073H1ZE
+Sub-distributor,BFSI|Retail|IT/ITeS,07ZGDUH2687X1ZH
+Sub-distributor,Manufacturing|Government|Healthcare|Hospitality,27ZTWQF3900N1Z6
+Sub-distributor,IT/ITeS|Hospitality,27SUQXY8390I1ZQ
+Sub-distributor,Government|Education|Retail,29OHQDS3231T1Z7
+Sub-distributor,Retail|Logistics|BFSI,09MAZAA2656Q1ZK
+Sub-distributor,Retail|Hospitality|Manufacturing|BFSI,36DEQPA6947Z1Z0
+Sub-distributor,Retail|Manufacturing|Education|BFSI,09NQWEW1758Y1Z2
+Sub-distributor,IT/ITeS|Government|Logistics,32HNKQP3328V1ZY
+Sub-distributor,Hospitality|Logistics|Manufacturing|IT/ITeS,32TVZTD9623S1Z5
+Sub-distributor,IT/ITeS|Education|Logistics|Healthcare,24VTYZR8374K1Z1
+Sub-distributor,BFSI|IT/ITeS|Retail,04JURUI1653F1ZP
+Sub-distributor,Education|Logistics|Hospitality|IT/ITeS,09ASTWS8425E1Z1
+Sub-distributor,IT/ITeS|Education|Manufacturing,27ECQGI6174N1ZF
+Sub-distributor,BFSI|Government,06WTQDE4561E1ZG
+Sub-distributor,Healthcare|Government|Manufacturing|IT/ITeS,29GVLBH6162F1Z9
+Sub-distributor,Manufacturing|Hospitality|Education,09KRVGN5987V1ZG
+Sub-distributor,Manufacturing|Healthcare|Logistics|IT/ITeS,08MTYKA0287Z1ZP
+Sub-distributor,Logistics|BFSI,08YMWNU8107X1ZC
+Sub-distributor,Healthcare|IT/ITeS,27KNRQX4161Q1ZE
+Sub-distributor,Education|Retail|IT/ITeS,09MYTXD5433L1Z8
+Sub-distributor,Government|Manufacturing,33LDGRN2568F1ZZ
+Sub-distributor,Retail|Manufacturing,23QDUVG4406J1ZG
+Sub-distributor,Hospitality|Retail|Government|Manufacturing,19SLSQM6829E1ZW
+Sub-distributor,Education|Logistics|Healthcare|Government,09LJJUT9106S1Z9
+Sub-distributor,Government|IT/ITeS,21BYVIP4802X1ZF
+Sub-distributor,IT/ITeS|Manufacturing|Retail,21URTUS8465T1ZI
+Sub-distributor,Hospitality|Healthcare,33OYTPU0300V1ZM
+Sub-distributor,IT/ITeS|Healthcare|Manufacturing|Education,29KUTCW3078W1Z9
+Sub-distributor,Manufacturing|Logistics|Healthcare,36ZZMDI9986W1Z9
+Sub-distributor,Logistics|Education,08BDOZL0877M1Z3
+Sub-distributor,Manufacturing|Government|Healthcare,09GLFHJ2108P1Z9
+Sub-distributor,IT/ITeS|Healthcare|Manufacturing|Hospitality,09GPMSP6793V1ZM
+Sub-distributor,Healthcare|Logistics,36ZYXSS3072Z1ZG
+Sub-distributor,Hospitality|Logistics,23RXUNX3818X1Z6
+Sub-distributor,Logistics|Hospitality,27CZTZR4704B1ZD
+Sub-distributor,IT/ITeS|BFSI|Manufacturing|Hospitality,24TWHJD5045I1ZH
+Sub-distributor,Education|IT/ITeS|Government,23WSBJQ0293W1Z1
+Sub-distributor,Manufacturing|BFSI|IT/ITeS|Retail,21TIZGP9833W1ZF
+Sub-distributor,Manufacturing|Government,18DIRMO2415Q1ZS
+Sub-distributor,BFSI|Retail|Government|Healthcare,24EWJTK7291U1Z3
+Sub-distributor,BFSI|IT/ITeS,36JBFIV0856C1Z6
+Sub-distributor,IT/ITeS|BFSI|Healthcare|Government,18SAFVG4382N1ZF
+Sub-distributor,Government|Manufacturing|Hospitality,09HKNZV3208S1ZW
+Sub-distributor,Hospitality|Logistics,19FOVZT6255S1ZZ
+Sub-distributor,Hospitality|Logistics|Healthcare,29JPXVW9831Z1Z9
+Sub-distributor,Education|Hospitality|Retail|Government,10OHHPE7966X1ZK
+Sub-distributor,IT/ITeS|BFSI|Hospitality,09SDMLS6288M1ZQ
+Sub-distributor,Manufacturing|Healthcare,04QCGEO9803P1ZL
+Sub-distributor,IT/ITeS|Retail|Logistics,06FMYTL9321K1Z3
+Sub-distributor,Education|Logistics|Hospitality|Retail,09GDEEC4047T1ZD
+Sub-distributor,IT/ITeS|BFSI|Healthcare|Manufacturing,10XCEVZ1700Z1Z2
+Sub-distributor,Logistics|Manufacturing|Government,32JBPTO0772F1ZH
+Sub-distributor,Retail|Hospitality|Manufacturing,27AZLZJ9117I1ZD
+Sub-distributor,Retail|Government|Logistics,09PMJGT3226Y1ZN
+Sub-distributor,Government|BFSI|Healthcare|Manufacturing,23MJLQG5501L1Z2
+Sub-distributor,Government|Manufacturing|BFSI|Hospitality,33VLTME3356S1ZI
+Sub-distributor,Logistics|BFSI,32NWTHQ6717V1ZE
+Sub-distributor,Logistics|Government|Manufacturing|BFSI,09UFAEV2606G1ZW
+Sub-distributor,BFSI|Education|IT/ITeS,19MHUCI0858K1ZN
+Sub-distributor,Hospitality|Education,27TQWGI5865X1ZR
+Sub-distributor,Manufacturing|Healthcare|Logistics,09QCZYN3669U1ZW
+Sub-distributor,BFSI|Manufacturing|Retail|Healthcare,04GLXJT6276K1ZW
+Sub-distributor,BFSI|Healthcare|Manufacturing,09XSZIS3017N1ZE
+Sub-distributor,BFSI|IT/ITeS|Retail,33OEENG3682X1ZJ
+Sub-distributor,Retail|Logistics|IT/ITeS,10DTSKQ3046I1ZV
+Sub-distributor,Manufacturing|Hospitality|IT/ITeS|Government,23KSMTS3256I1Z4
+Sub-distributor,Retail|Healthcare|Manufacturing,21HNGGG7438T1ZS
+Sub-distributor,Logistics|Education|BFSI,18VNGWV0247H1ZM
+Sub-distributor,Education|IT/ITeS|BFSI|Hospitality,27YLZCZ6247H1ZP
+Sub-distributor,Logistics|IT/ITeS|BFSI,09QHYCM9781N1ZG
+Sub-distributor,Hospitality|Government,07XXKKH6751C1ZR
+Sub-distributor,Healthcare|IT/ITeS|Manufacturing,27BBACX8477C1Z7
+Sub-distributor,Logistics|Government,32FXITX1891E1ZW
+Sub-distributor,Logistics|Government|Education,09JXFGT5598J1ZR
+Sub-distributor,Healthcare|Education|Hospitality|BFSI,04XJLHM6578D1Z3
+Sub-distributor,Government|Healthcare|Logistics|BFSI,10TGPUL4352X1Z7
+Sub-distributor,Hospitality|Education|BFSI|Retail,29HYQKU0375K1ZL
+Sub-distributor,Education|Government|Logistics,29NMELK0622K1ZE
+Sub-distributor,Logistics|Healthcare|Government|BFSI,21DWWUV7839A1Z1
+Sub-distributor,Hospitality|Logistics|Retail,32OTLRU3208G1ZC
+Sub-distributor,Manufacturing|Government|IT/ITeS,27SYGMW0493Y1ZK
+Sub-distributor,BFSI|Government|IT/ITeS|Healthcare,18WGPHX4391K1Z1
+Sub-distributor,Hospitality|Education|BFSI|IT/ITeS,27VFGAD9417A1ZE
+Sub-distributor,Hospitality|Retail|Healthcare|Logistics,32GMAMR8003Z1ZD
+Sub-distributor,Logistics|Government|BFSI,06SLXIU6543R1ZO
+Sub-distributor,BFSI|Government|Hospitality,36AUVMJ2736V1ZJ
+Sub-distributor,Education|Retail|Logistics|Hospitality,32PEPFZ6888B1ZF
+Enterprise,Logistics,08VAAFO7053T1ZE
+Enterprise,Logistics,08TUXXG1155C1Z2
+Enterprise,Logistics,24HGGQR4969G1ZF
+Enterprise,BFSI,08PEFYW1779Q1ZL
+Enterprise,Logistics,06OBHMT9624J1ZH
+Enterprise,Education,09KYYZK3746M1ZI
+Enterprise,Retail,27GASJQ4047T1ZT
+Enterprise,Logistics,23WWCYP2305J1ZH
+Enterprise,BFSI,27SDIVA2548E1ZV
+Enterprise,BFSI,06KNLAK2047H1ZU
+Enterprise,Education,18OMBJF9941R1ZU
+Enterprise,Education,18ZZBZR2814Q1ZC
+Enterprise,Hospitality,27VUNWI7775M1ZX
+Enterprise,Manufacturing,32MWJIU6869B1Z6
+Enterprise,BFSI,09BDBFK1951T1Z7
+Enterprise,BFSI,18BNNQM0983V1ZW
+Enterprise,BFSI,23UYFND9804B1ZH
+Enterprise,Education,09PUVZH3245M1ZL
+Enterprise,BFSI,33VMBJA4330O1ZM
+Enterprise,BFSI,27VSOIV3499G1ZU
+Enterprise,Manufacturing,08NSSWO6390C1ZX
+Enterprise,BFSI,10HXAWX2777A1ZP
+Enterprise,Manufacturing,21MBSMT6900U1ZQ
+Enterprise,Retail,21WOESD9326F1ZW
+Enterprise,Manufacturing,18JZSBT4395D1ZD
+Enterprise,Healthcare,07RZXSG1838K1ZR
+Enterprise,Logistics,27IRSVZ2440R1ZO
+Enterprise,Manufacturing,29RAGCO8711L1ZV
+Enterprise,Manufacturing,04UPRID1092M1ZA
+Enterprise,Retail,18YLXVJ3821J1Z2
+Enterprise,Education,09CFRBZ5686L1ZU
+Enterprise,BFSI,21XEWAA6430R1ZL
+Enterprise,Education,27YBPAN5128C1ZV
+Enterprise,Manufacturing,18ABTHD1649Q1Z3
+Enterprise,Retail,27ZQNCW1892X1Z0
+Enterprise,Manufacturing,24YCCVA0380D1ZX
+Enterprise,BFSI,32ELCXT6852B1ZA
+Enterprise,Hospitality,18USQOZ6722W1Z8
+Enterprise,BFSI,21GJUEW2759J1ZV
+Enterprise,Education,21SORMA9978B1ZB
+Enterprise,Manufacturing,08OMLUT8486Q1Z9
+Enterprise,BFSI,24OGISH1046N1ZL
+Enterprise,Retail,08PPPKL1447W1ZX
+Enterprise,Manufacturing,24IKZZA2150G1Z9
+Enterprise,Manufacturing,04QTQFU1663T1ZS
+Enterprise,Retail,21YIHRS2437Z1ZU
+Enterprise,Retail,32UOCTZ3209O1ZY
+Enterprise,Hospitality,10XZBQB3786Y1ZS
+Enterprise,Retail,07FFLKJ6870H1ZZ
+Enterprise,Logistics,21CSTAI1812H1Z8
+Enterprise,Manufacturing,18JOBHY8773J1Z9
+Enterprise,Retail,32CACHZ8076J1Z9
+Enterprise,Education,33SQEKA2054V1ZW
+Enterprise,BFSI,09XWDJH0712F1ZE
+Enterprise,Logistics,19YLAQU7417N1Z1
+Enterprise,Hospitality,27WEQWH6558Z1Z4
+Enterprise,Logistics,06PROED6130U1Z4
+Enterprise,Manufacturing,10KWLZL9599B1ZQ
+Enterprise,Healthcare,09SFSGA8052H1ZI
+Enterprise,Manufacturing,18XWUCU7255L1ZU
+Enterprise,BFSI,06JONTT0832B1ZF
+Enterprise,Retail,18RJJAY6614H1ZK
+Enterprise,Manufacturing,36PIKPG8252J1Z5
+Enterprise,Manufacturing,19QKKFM0406R1ZO
+Enterprise,Manufacturing,36RBUMH9406N1Z1
+Enterprise,Logistics,09BATEH2858V1ZR
+Enterprise,BFSI,27GPIKA4556Z1Z4
+Enterprise,Logistics,32DKMEU6577I1ZJ
+Enterprise,Logistics,21ROOUA8191B1ZI
+Enterprise,Education,08FDQFO2347O1ZQ
+Enterprise,Manufacturing,19DBOVI5242S1ZH
+Enterprise,Healthcare,09KVMBW4513F1Z3
+Enterprise,Retail,27MNRCN2171M1ZW
+Enterprise,Manufacturing,27KATRK4032W1ZT
+Enterprise,Retail,19LQZUW2507M1ZV
+Enterprise,Education,27XWGNE6184V1Z6
+Enterprise,Education,24YRBLM1838V1Z5
+Enterprise,Manufacturing,23CEPQD3446H1ZJ
+Enterprise,Healthcare,21AHGNW3723E1Z2
+Enterprise,BFSI,09SOWNC9946P1ZR
+Enterprise,Manufacturing,21KICOY1448K1Z2
+Enterprise,Education,23ZYQIQ8082V1ZP
+Enterprise,Manufacturing,27KJFCV9412H1Z8
+Enterprise,Education,18WCFXU1016W1ZN
+Enterprise,Logistics,07RXJZA5711P1ZB
+Enterprise,Retail,23YTLLA9571O1ZQ
+Enterprise,BFSI,32HPGBJ0769J1Z0
+Enterprise,BFSI,06MXXVB2953S1Z3
+Enterprise,Manufacturing,18JARVI7166X1ZV
+Enterprise,Logistics,10EYBRY1435I1ZN
+Enterprise,Manufacturing,10ERNQO3093K1ZG
+Enterprise,Manufacturing,08PKAGZ7805R1Z3
+Enterprise,Hospitality,29QUIQT9982K1Z5
+Enterprise,BFSI,29ZOTQO0823X1ZL
+Enterprise,Manufacturing,24GRFWN2100N1Z8
+Enterprise,Manufacturing,32TUIEJ8610O1Z1
+Enterprise,Manufacturing,27OUXEL5440D1ZJ
+Enterprise,BFSI,36VGOFD8513T1ZI
+Enterprise,Hospitality,29TEXKW0389B1ZD
+Enterprise,BFSI,07XCKAQ9887R1ZQ
+Enterprise,Education,04WSSSG4417X1ZY
+Enterprise,Retail,09ZFDFO3634B1Z9
+Enterprise,Hospitality,29IRARP1680H1ZZ
+Enterprise,Hospitality,18XOMXM2443M1ZU
+Enterprise,Logistics,27RTUZG7117P1ZW
+Enterprise,BFSI,04ENPKO8569L1ZQ
+Enterprise,Manufacturing,19DQCFP0654U1Z3
+Enterprise,BFSI,27QQJVB8047Q1Z1
+Enterprise,Manufacturing,36TWCEP0532W1Z1
+Enterprise,BFSI,09LPJHU0504Q1ZH
+Enterprise,Education,36KLPRK0359A1ZG
+Enterprise,Healthcare,09OYQCC9563F1ZT
+Enterprise,Logistics,07SCEKR6684N1ZR
+Enterprise,Manufacturing,27DQUFD0839W1ZI
+Enterprise,Retail,23BYRYH7480Y1Z4
+Enterprise,Retail,32RGSWW7651R1Z0
+Enterprise,Retail,06HYXVR6063B1ZZ
+Enterprise,Hospitality,18AECOE5798Q1ZQ
+Enterprise,Manufacturing,27TNKRD2738N1Z5
+Enterprise,Manufacturing,19WZRUW2048Y1Z6
+Enterprise,Manufacturing,18CVRRB2025H1ZH
+Enterprise,Logistics,10PJWIY0623F1Z0
+Enterprise,Retail,19DACXT5322Q1ZB
+Enterprise,Retail,09GOAIO4116D1ZE
+Enterprise,Manufacturing,21DDNQM2305I1ZQ
+Enterprise,BFSI,32AIYJX7017B1ZH
+Enterprise,Retail,09UHEWI3410W1Z5
+Enterprise,Manufacturing,27HIYCU6109P1Z2
+Enterprise,Retail,27CLPWJ5098Z1ZE
+Enterprise,Retail,18RELAI4181W1ZE
+Enterprise,Retail,18POTXO0954X1ZV
+Enterprise,Manufacturing,08FRMPZ5157J1ZK
+Enterprise,Manufacturing,33OULCS7743D1ZD
+Enterprise,Manufacturing,08BNSDR1543B1Z4
+Enterprise,Retail,21ZPOHP0825K1Z1
+Enterprise,Education,21KVEGW0186O1ZW
+Enterprise,Manufacturing,10ZAAOI1048V1Z9
+Enterprise,Hospitality,09CLBTU2545F1ZA
+Enterprise,Education,04JWYKW6206O1ZH
+Enterprise,Retail,24EZLZZ9055Q1Z3
+Enterprise,BFSI,24UYFDC0776Y1Z9
+Enterprise,Logistics,10FORYO3398P1ZS
+Enterprise,Manufacturing,32OBHDD4952W1ZZ
+Enterprise,Retail,08MOKQZ1845M1ZN
+Enterprise,Logistics,21CGWIA8157M1Z9
+Enterprise,Manufacturing,19CPXBW3237Z1ZV
+Enterprise,Manufacturing,09MLMLP1128I1ZL
+Enterprise,BFSI,27CEPDA8460D1ZC
+Enterprise,Hospitality,27MXDGV2602S1ZQ
+Enterprise,Manufacturing,36SXQMK5913J1ZN
+Enterprise,Retail,07DVZZI0064H1ZQ
+Enterprise,Retail,18ETBCA4995M1Z6
+Enterprise,Retail,19FMBUC9212W1ZY
+Enterprise,BFSI,09XKCLQ5109N1ZP
+Enterprise,Manufacturing,36HWZNQ0052K1ZK
+Enterprise,BFSI,07PWFBA7672K1ZR
+Enterprise,Healthcare,04QSYNK0258X1ZW
+Enterprise,Manufacturing,27ZIPKS8421T1ZV
+Enterprise,Manufacturing,09KHYFP4098B1Z1
+Enterprise,Manufacturing,21HUXBK0485I1ZS
+Enterprise,Retail,32MZMVT3218F1Z6
+Enterprise,Hospitality,27HRBYA1722L1Z1
+Enterprise,Retail,09ERPRC0586G1Z6
+Enterprise,BFSI,06PZCGD7441L1ZD
+Enterprise,Retail,09YJQZJ7072L1ZF
+Enterprise,Logistics,07BZDVG5986L1ZS
+Enterprise,BFSI,06HGKBT3830T1ZZ
+Enterprise,Logistics,23JYMSZ7997H1ZH
+Enterprise,BFSI,33YGYWF4875Z1ZD
+Enterprise,BFSI,27IJOVU5673B1ZC
+Enterprise,Education,24JRRVD9490Z1Z6
+Enterprise,BFSI,04RWERC5232F1ZF
+Enterprise,Healthcare,18FYBAF3103I1ZM
+Enterprise,Manufacturing,06JTRIY6866U1Z0
+Enterprise,Retail,21KTNAJ5104N1ZI
+Enterprise,Logistics,27WIKNY3886R1ZR
+Enterprise,Manufacturing,23RQQOA4146P1ZI
+Enterprise,Hospitality,24JWGCJ7454J1ZU
+Enterprise,Retail,32VAAIK1178N1ZM
+Enterprise,Logistics,27FVBGK5384W1ZD
+Enterprise,Retail,09ELDQN5758S1ZH
+Enterprise,BFSI,33XLYBM2971X1ZR
+Enterprise,Education,27DSWSJ5123Y1ZV
+Enterprise,Logistics,08BCVMZ1057J1ZZ
+Enterprise,Hospitality,29PMHEF7991F1Z9
+Enterprise,Hospitality,04ZAPOW7646Q1ZY
+Enterprise,BFSI,18IRBQB1648L1ZB
+Enterprise,Manufacturing,27UKIKH1285A1ZA
+Enterprise,Education,24QMOPB5222I1ZW
+Enterprise,Manufacturing,04FOJVJ3941V1ZN
+Enterprise,Manufacturing,33IGFVE2287Z1ZO
+Enterprise,Healthcare,10OPDWH5745Y1ZZ
+Enterprise,Healthcare,06WDGYT7543C1ZH
+Enterprise,BFSI,23OIAFQ4516S1Z8
+Enterprise,BFSI,07BLTRR4343D1Z6
+Enterprise,Manufacturing,29UWCZM1519D1ZG
+Enterprise,Manufacturing,33CZXYT5885R1ZM
+Enterprise,Education,27KRRWE6524C1Z7
+Enterprise,Manufacturing,29CRGLS5091Z1ZD
+Enterprise,BFSI,27SEQMG0458J1ZY
+Enterprise,Manufacturing,36NDDHT3456F1ZK
+Enterprise,Manufacturing,07RASLM9674G1Z3
+Enterprise,Hospitality,08UHSSP0638T1Z6
+Enterprise,Retail,10XQWFQ8164C1ZK
+Enterprise,Retail,04HFION2330N1ZY
+Enterprise,Retail,27LFFEI1871T1ZP
+Enterprise,BFSI,09SNGOM4164J1Z5
+Enterprise,Education,04KLHXH2791E1ZX
+Enterprise,Manufacturing,18MGASO0160F1ZK
+Enterprise,Logistics,21OBAQY7360J1ZK
+Enterprise,Manufacturing,19QFDIM9661I1ZD
+Enterprise,Retail,24EBTAO9947O1ZU
+Enterprise,Manufacturing,33UNQKY7366I1ZW
+Enterprise,Education,04NMUMT4597Z1ZF

@@ -1,0 +1,34 @@
+<section id="unify" style="gap:30px">
+<div class="head">
+<p class="eyebrow">1 · Collect, clean and unify</p>
+<h2>7,422 division records become 2,207 accounts</h2>
+</div>
+<div class="row" style="gap:48px">
+<div class="col" style="flex:1.5">
+<table class="t">
+<tr><th style="width:12%">Div.</th><th style="width:42%">Name as typed</th><th style="width:22%">City</th><th style="width:24%">GSTIN state</th></tr>
+<tr><td>SEC</td><td>AMRIT COMPUTERS LLP</td><td>Chennai</td><td>33 Tamil Nadu</td></tr>
+<tr><td>SEC</td><td>Armit Computers LLP</td><td>Kolkata</td><td>19 West Bengal</td></tr>
+<tr><td>SEC</td><td>Amrit Computers LLP</td><td>Bengaluru</td><td>29 Karnataka</td></tr>
+<tr><td>NET</td><td>Amrit Computers LLP</td><td>Kolkata</td><td>missing</td></tr>
+<tr><td>CMP</td><td>amrti computers llp (Bengaluru)</td><td>Bengaluru</td><td>missing</td></tr>
+</table>
+<div class="row" style="align-items:center;gap:20px"><p class="pill blue">One account</p><p style="color:var(--dark)">Three GSTINs share one PAN; the rest join by email domain</p></div>
+</div>
+<div class="col" style="gap:12px">
+<h3>Matching rules</h3>
+<p class="small">1. Invoices: the e-invoice buyer GSTIN, through its PAN.</p>
+<p class="small">2. Records: same PAN is the same company, even across states.</p>
+<p class="small">3. No GSTIN: name 93+ in the same city, 80+ with a shared email domain, 75+ with a shared phone.</p>
+<p class="small">4. Never join two PANs, or an LLP with a Pvt Ltd.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><p class="k">99.9%</p><p>of invoice value on the right account</p></div>
+<div class="stat"><p class="k">99.3%</p><p>record-pair precision; recall 93.8%</p></div>
+<div class="stat"><p class="k">78%</p><p>of multi-site customers kept whole</p></div>
+<div class="stat"><p class="k">124</p><p>wrong joins blocked by the PAN rule</p></div>
+</div>
+<div class="foot"><p>Scored against ground truth for 2,000 companies; extra accounts are mostly branch records with no GSTIN, email or phone</p><p>6</p></div>
+<aside>Invoices are the easy part: every B2B e-invoice carries the buyer’s GSTIN, and the PAN inside it ties a company’s state registrations together. The hard part is master data and CRM records typed by hand, which is where fuzzy matching earns its keep. Precision matters more than recall: wrongly merging two customers would send one company’s history to another’s salesperson.</aside>
+</section>
