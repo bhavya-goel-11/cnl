@@ -40,17 +40,17 @@ START = date(2023, 12, 1)
 
 # Templates that exist in the market but that CNL has NOT written down.
 HIDDEN = {
-    "RETAIL": ("Retail Store Fit-out", ["commercial_display", "ip_camera", "nvr", "wifi_ap", "firewall", "ups", "printer"]),
-    "WARE":   ("Warehouse Visibility", ["ai_camera", "wifi_ap", "fiber_cabling", "mini_pc", "ups", "managed_monitoring"]),
-    "WARD":   ("Hospital Ward Kit", ["desktop", "monitor", "printer", "access_control", "wifi_ap", "endpoint_security"]),
-    "CTRL":   ("Control Room", ["commercial_display", "server", "nas_storage", "vms_licence", "desktop", "ups", "amc"]),
+    "EVENT": ("Photo Booth & Events Kit", ["instant_camera", "instant_film", "printer", "digital_signage", "speakers", "charging"]),
+    "HOTEL": ("Hotel Room Tech", ["smart_home", "speakers", "digital_signage", "wifi_ap", "charging", "access_control"]),
+    "WARE":  ("Warehouse Visibility", ["ip_camera", "nvr", "wifi_ap", "structured_cabling", "ups", "managed_network"]),
+    "LAB":   ("Computer & Esports Lab", ["desktop_pc", "monitor", "gpu", "network_switch", "ups", "cyber_subscription"]),
 }
 HIDDEN_AFF = {
-    "Education": {"WARD": 0.2, "CTRL": 0.5, "RETAIL": 0.2, "WARE": 0.2}, "Retail": {"RETAIL": 5, "WARE": 2, "CTRL": 0.5, "WARD": 0.1},
-    "BFSI": {"CTRL": 2, "RETAIL": 1, "WARD": 0.1, "WARE": 0.2}, "Manufacturing": {"WARE": 3, "CTRL": 3, "RETAIL": 0.2, "WARD": 0.2},
-    "Healthcare": {"WARD": 5, "CTRL": 1, "RETAIL": 0.3, "WARE": 0.3}, "Government": {"CTRL": 4, "WARD": 1, "WARE": 1, "RETAIL": 0.2},
-    "Hospitality": {"RETAIL": 2, "CTRL": 1, "WARD": 0.2, "WARE": 0.2}, "IT/ITeS": {"CTRL": 2, "RETAIL": 0.3, "WARD": 0.2, "WARE": 0.3},
-    "Logistics": {"WARE": 5, "CTRL": 2, "RETAIL": 0.3, "WARD": 0.1},
+    "Education": {"LAB": 5, "EVENT": 0.5, "WARE": 0.2, "HOTEL": 0.2}, "Retail": {"EVENT": 2, "WARE": 3, "HOTEL": 0.3, "LAB": 0.2},
+    "BFSI": {"LAB": 1, "WARE": 0.3, "EVENT": 0.2, "HOTEL": 0.1}, "Manufacturing": {"WARE": 5, "LAB": 0.5, "EVENT": 0.1, "HOTEL": 0.2},
+    "Healthcare": {"WARE": 1, "LAB": 1, "HOTEL": 1, "EVENT": 0.2}, "Government": {"WARE": 2, "LAB": 3, "EVENT": 0.5, "HOTEL": 0.2},
+    "Hospitality": {"HOTEL": 5, "EVENT": 3, "WARE": 0.3, "LAB": 0.2}, "IT/ITeS": {"LAB": 2, "WARE": 0.5, "EVENT": 0.5, "HOTEL": 0.2},
+    "Media & Entertainment": {"EVENT": 5, "LAB": 2, "HOTEL": 0.5, "WARE": 0.2},
 }
 CATS = list(CATEGORIES)
 
@@ -73,12 +73,15 @@ PREFIX = ["Shree", "Om", "Vision", "Netlink", "Sai", "Galaxy", "Pixel", "Apex", 
 MIDDLE = ["Infotech", "Systems", "Technologies", "Solutions", "Networks", "Computers", "Securetech", "Digital",
           "Comtech", "IT Services", "Integrators", "Electronics", "Infosystems", "Datacom", "Peripherals",
           "Automation", "Telecom", "Vision Systems", "Smart Solutions", "Infra"]
-ENT = ["{} Hospitals", "{} Group of Schools", "{} Retail", "{} Finance", "{} Logistics", "{} Hotels & Resorts",
-       "{} Industries", "{} Cooperative Bank", "{} University", "{} Pharma", "{} Malls", "{} Engineering Works"]
-ENT_VERT = {"Hospitals": "Healthcare", "Schools": "Education", "Retail": "Retail", "Finance": "BFSI",
-            "Logistics": "Logistics", "Hotels": "Hospitality", "Industries": "Manufacturing", "Bank": "BFSI",
-            "University": "Education", "Pharma": "Manufacturing", "Malls": "Retail", "Engineering": "Manufacturing"}
-TYPE_MIX = {"Reseller": 950, "System Integrator": 550, "Sub-distributor": 150, "Enterprise": 350}
+ENT = ["{} Hospitals", "{} Group of Schools", "{} Finance", "{} Studios", "{} Hotels & Resorts", "{} Gaming Arena",
+       "{} Industries", "{} Cooperative Bank", "{} University", "{} Pharma", "{} Software Labs", "{} Engineering Works"]
+ENT_VERT = {"Hospitals": "Healthcare", "Schools": "Education", "Finance": "BFSI", "Studios": "Media & Entertainment",
+            "Hotels": "Hospitality", "Gaming": "Media & Entertainment", "Industries": "Manufacturing", "Bank": "BFSI",
+            "University": "Education", "Pharma": "Manufacturing", "Software": "IT/ITeS", "Engineering": "Manufacturing"}
+CHAIN = ["{} Electronics Mart", "{} Digital World", "{} Mobile Hub", "{} Lifestyle Stores", "{} Gadget Galaxy", "{} Retail Ventures"]
+ONLINE = ["{} Ecom", "{} Online Retail", "{} D2C Brands", "{} Marketplace Sellers", "{} QuickShop", "{} Webstore"]
+TYPE_MIX = {"Reseller": 750, "System Integrator": 450, "Sub-distributor": 150, "Enterprise": 300,
+            "Retail chain": 150, "Online seller": 200}
 
 
 def pan():
@@ -94,8 +97,9 @@ accounts, branches, used, used_dom = [], [], set(), set()
 for atype, n in TYPE_MIX.items():
     for _ in range(n):
         while True:
-            if atype == "Enterprise":
-                name = random.choice(ENT).format(random.choice(PREFIX))
+            if atype in ("Enterprise", "Retail chain", "Online seller"):
+                pool_ = {"Enterprise": ENT, "Retail chain": CHAIN, "Online seller": ONLINE}[atype]
+                name = random.choice(pool_).format(random.choice(PREFIX))
                 suffix = "Trust" if "Schools" in name else random.choice(["Pvt Ltd", "Ltd", "Private Limited"])
             else:
                 name = f"{random.choice(PREFIX)} {random.choice(MIDDLE)}"
@@ -109,6 +113,8 @@ for atype, n in TYPE_MIX.items():
         state, region = CITIES[city]
         if atype == "Enterprise":
             verts = [next((v for k, v in ENT_VERT.items() if k in name), random.choice(VERTICALS))]
+        elif atype in ("Retail chain", "Online seller"):
+            verts = ["Retail"] + (["Media & Entertainment"] if rng.random() < 0.3 else [])
         elif atype == "System Integrator":
             verts = list(rng.choice(VERTICALS, size=int(rng.integers(1, 4)), replace=False))
         else:
@@ -125,7 +131,7 @@ for atype, n in TYPE_MIX.items():
                              verticals="|".join(verts), size=round(size, 2), pan=p, email_domain=dom))
         # branches: HQ first; some multi-site customers have 1-2 more (other cities, maybe other states)
         bl = [(city, state)]
-        if atype != "Reseller" and rng.random() < P["branch_rate"]:
+        if atype not in ("Reseller", "Online seller") and rng.random() < P["branch_rate"] * (2 if atype == "Retail chain" else 1):
             for c in rng.choice([c for c in CITIES if c != city], size=int(rng.integers(1, 3)), replace=False):
                 bl.append((str(c), CITIES[str(c)][0]))
         g_by_state = {}
@@ -138,12 +144,20 @@ br = pd.DataFrame(branches)
 br_of = br.groupby("true_id").branch.agg(list).to_dict()
 
 # ---------------------------------------------------------------- purchases
-HOME = {"Reseller": ["laptop", "desktop", "monitor", "printer", "surv_hdd", "ip_camera", "nvr", "ups", "endpoint_security"],
-        "Sub-distributor": ["ip_camera", "nvr", "surv_hdd", "monitor", "laptop", "poe_switch", "ups", "printer", "wifi_ap"],
-        "System Integrator": ["ip_camera", "poe_switch", "nvr", "ups", "rack"],
-        "Enterprise": ["laptop", "monitor", "printer", "endpoint_security"]}
-RATE = {"Reseller": 0.035, "Sub-distributor": 0.02, "System Integrator": 0.11, "Enterprise": 0.06}
-FREQ = {"Sub-distributor": 0.5, "Reseller": 0.33, "System Integrator": 0.2, "Enterprise": 0.12}
+HOME = {"Reseller": ["monitor", "printer", "printer_supplies", "memory_storage", "laptop_essentials", "gaming_peripherals",
+                     "memory_card", "charging", "tws_audio", "ip_camera", "extended_warranty"],
+        "Sub-distributor": ["memory_storage", "monitor", "pc_components", "gpu", "memory_card", "charging", "tws_audio",
+                            "ip_camera", "nvr", "printer_supplies"],
+        "System Integrator": ["ip_camera", "nvr", "network_switch", "ups", "structured_cabling", "access_control"],
+        "Enterprise": ["monitor", "laptop_essentials", "printer", "printer_supplies", "desktop_pc", "cyber_subscription"],
+        "Retail chain": ["tws_audio", "speakers", "charging", "smart_home", "grooming", "instant_camera", "action_camera",
+                         "gaming_peripherals", "wearables", "extended_warranty"],
+        "Online seller": ["charging", "tws_audio", "memory_card", "laptop_essentials", "wearables", "instant_film",
+                          "gaming_peripherals", "grooming"]}
+RATE = {"Reseller": 0.035, "Sub-distributor": 0.02, "System Integrator": 0.11, "Enterprise": 0.06,
+        "Retail chain": 0.05, "Online seller": 0.02}
+FREQ = {"Sub-distributor": 0.5, "Reseller": 0.33, "System Integrator": 0.2, "Enterprise": 0.12,
+        "Retail chain": 0.45, "Online seller": 0.5}
 lines, projects, signals = [], [], []
 
 
@@ -200,7 +214,7 @@ for a in accounts:
             if rng.random() < FREQ[a["type"]] * min(1.5, a["size"] ** 0.3) * keep_f(m):
                 lo, hi = CATEGORIES[c][3]
                 q = max(1, int(rng.integers(lo, hi + 1) * a["size"] * (1.6 if a["type"] == "Sub-distributor" else 1)
-                               * (0.5 if c in ("laptop", "desktop") else 1) * share[c]))
+                               * (0.5 if c in ("desktop_pc", "gaming_pc") else 1) * share[c]))
                 add_line(a, m, c, q, "run_rate")
                 first_div.setdefault(CATEGORIES[c][0], m)
     rate = RATE[a["type"]] * min(2.0, a["size"] ** 0.5)
@@ -227,7 +241,7 @@ for a in accounts:
                 hint_cats = "|".join(order[:2]) if kind == "RFQ on B2B portal" else None
                 signals.append(dict(true_id=a["true_id"], month=sm, signal=kind, hint_solution=hint_sol,
                                     hint_categories=hint_cats, project_id=pid))
-            if a["type"] in ("System Integrator", "Reseller") and rng.random() < P["deal_reg"]:
+            if a["type"] in ("System Integrator", "Reseller", "Retail chain") and rng.random() < P["deal_reg"]:
                 signals.append(dict(true_id=a["true_id"], month=m, signal="Deal registered",
                                     hint_solution=None, hint_categories="|".join(order[:3]), project_id=pid))
             anchor = order[0]

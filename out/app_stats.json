@@ -1,59 +1,59 @@
 {
  "stats": {
-  "accounts": 2207,
+  "accounts": 2204,
   "true_companies": 2000,
-  "invoice_lines": 61643,
+  "invoice_lines": 66695,
   "months": 36,
-  "revenue_cr": 922.8,
-  "share_le2_divisions": 0.346,
-  "avg_divisions": 3.25,
-  "solution_capture_rate": 0.532,
-  "annuity_share": 0.1001,
+  "revenue_cr": 856.8,
+  "share_le2_divisions": 0.427,
+  "avg_divisions": 2.85,
+  "solution_capture_rate": 0.469,
+  "annuity_share": 0.0463,
   "division_mix": {
-   "AVD": 0.044,
-   "CMP": 0.585,
-   "NET": 0.084,
-   "PWR": 0.064,
-   "SEC": 0.122,
-   "SWS": 0.1
+   "ENT": 0.095,
+   "GAM": 0.21,
+   "IMG": 0.113,
+   "IT": 0.25,
+   "LIF": 0.216,
+   "SEC": 0.116
   },
-  "signals": 5055,
+  "signals": 4970,
   "project_mix": {
-   "known": 1956,
-   "hidden": 969,
-   "ad-hoc": 948
+   "known": 1869,
+   "ad-hoc": 948,
+   "hidden": 846
   }
  },
  "robustness": {
   "aligned": {
-   "auc": 0.822,
-   "hit3": 0.608,
-   "assoc_hit3": 0.54,
-   "pop_hit3": 0.383,
-   "sol_hit": 0.522,
-   "sol_random": 0.223,
-   "er_precision": 0.9971,
-   "er_recall": 0.9501
+   "auc": 0.888,
+   "hit3": 0.672,
+   "assoc_hit3": 0.595,
+   "pop_hit3": 0.481,
+   "sol_hit": 0.601,
+   "sol_random": 0.27,
+   "er_precision": 0.9966,
+   "er_recall": 0.9429
   },
   "realistic": {
-   "auc": 0.753,
-   "hit3": 0.49,
-   "assoc_hit3": 0.389,
-   "pop_hit3": 0.253,
-   "sol_hit": 0.318,
-   "sol_random": 0.153,
-   "er_precision": 0.9934,
-   "er_recall": 0.9383
+   "auc": 0.798,
+   "hit3": 0.492,
+   "assoc_hit3": 0.432,
+   "pop_hit3": 0.36,
+   "sol_hit": 0.355,
+   "sol_random": 0.171,
+   "er_precision": 0.9901,
+   "er_recall": 0.9367
   },
   "harsh": {
-   "auc": 0.747,
-   "hit3": 0.425,
-   "assoc_hit3": 0.338,
-   "pop_hit3": 0.271,
-   "sol_hit": 0.274,
-   "sol_random": 0.149,
-   "er_precision": 0.9958,
-   "er_recall": 0.94
+   "auc": 0.761,
+   "hit3": 0.392,
+   "assoc_hit3": 0.381,
+   "pop_hit3": 0.321,
+   "sol_hit": 0.32,
+   "sol_random": 0.16,
+   "er_precision": 0.9957,
+   "er_recall": 0.9421
   }
  }
 }

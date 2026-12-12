@@ -2,20 +2,20 @@
  "alpha": 0.1,
  "power": 0.8,
  "treatment_share": 0.7,
- "outcome_mean_inr": 117190,
- "outcome_sd_inr": 286065,
- "cuped_rho": 0.144,
- "new_division_rate": 0.166,
- "accounts_needed_lift_10": 17543,
- "accounts_needed_lift_10_cuped": 17182,
- "accounts_needed_lift_15": 7797,
- "accounts_needed_lift_15_cuped": 7637,
- "accounts_needed_lift_20": 4386,
- "accounts_needed_lift_20_cuped": 4296,
- "accounts_needed_new_division_+3pp": 4526,
- "accounts_west_south_in_sample": 993,
- "simulated_power_west_south_15pct": 0.19,
- "simulated_power_all_regions_15pct": 0.3275,
+ "outcome_mean_inr": 99467,
+ "outcome_sd_inr": 241796,
+ "cuped_rho": 0.206,
+ "new_division_rate": 0.143,
+ "accounts_needed_lift_10": 17398,
+ "accounts_needed_lift_10_cuped": 16662,
+ "accounts_needed_lift_15": 7733,
+ "accounts_needed_lift_15_cuped": 7406,
+ "accounts_needed_lift_20": 4350,
+ "accounts_needed_lift_20_cuped": 4166,
+ "accounts_needed_new_division_+3pp": 4018,
+ "accounts_west_south_in_sample": 1020,
+ "simulated_power_west_south_15pct": 0.235,
+ "simulated_power_all_regions_15pct": 0.4125,
  "cost_lines": {
   "Data analyst": {
    "low": 326945,
@@ -46,59 +46,59 @@
  "gate_3x_incremental_revenue_inr": 97820561,
  "redesign": {
   "primary_metric": "Purchase rate of engine-flagged products within 6 months, treatment vs control",
-  "flagged_products_per_6m": 1407,
-  "accounts_with_flags": 433,
-  "share_accounts_flagged": 0.196,
-  "baseline_conversion": 0.138,
-  "power_west_south_rel_lift_15": 0.1625,
-  "power_all_regions_rel_lift_15": 0.225,
-  "power_west_south_rel_lift_25": 0.2075,
-  "power_all_regions_rel_lift_25": 0.3425,
-  "flagged_accounts_needed_rel_lift_25": 2400,
+  "flagged_products_per_6m": 667,
+  "accounts_with_flags": 240,
+  "share_accounts_flagged": 0.109,
+  "baseline_conversion": 0.193,
+  "power_west_south_rel_lift_15": 0.1425,
+  "power_all_regions_rel_lift_15": 0.2,
+  "power_west_south_rel_lift_25": 0.195,
+  "power_all_regions_rel_lift_25": 0.3,
+  "flagged_accounts_needed_rel_lift_25": 1600,
   "pooled_power_curve_rel_lift_25": {
    "400": {
-    "one_run": 0.465,
-    "three_runs": 0.8275
+    "one_run": 0.4675,
+    "three_runs": 0.8525
    },
    "600": {
-    "one_run": 0.5875,
-    "three_runs": 0.965
+    "one_run": 0.6475,
+    "three_runs": 0.945
    },
    "800": {
-    "one_run": 0.7075,
-    "three_runs": 0.975
+    "one_run": 0.79,
+    "three_runs": 0.99
    },
    "1000": {
-    "one_run": 0.7625,
-    "three_runs": 0.995
+    "one_run": 0.8075,
+    "three_runs": 0.9975
    },
    "1200": {
-    "one_run": 0.8575,
+    "one_run": 0.8875,
     "three_runs": 0.9975
    },
    "1600": {
-    "one_run": 0.915,
+    "one_run": 0.96,
     "three_runs": 1.0
    }
   },
-  "flagged_accounts_needed_one_run": 1200,
+  "flagged_accounts_needed_one_run": 1000,
   "flagged_accounts_needed_three_runs": 400,
-  "active_accounts_needed_three_runs": 2039,
-  "baseline_conversion_90d": 0.091,
+  "active_accounts_needed_three_runs": 3674,
+  "baseline_conversion_90d": 0.123,
   "pooled_power_90d_three_runs_rel_lift_25": {
-   "400": 0.6675,
-   "600": 0.83,
-   "800": 0.905,
-   "1000": 0.96,
-   "1200": 0.97
+   "400": 0.7575,
+   "600": 0.8775,
+   "800": 0.9525,
+   "1000": 0.9775,
+   "1200": 0.9975
   },
   "flagged_accounts_needed_90d_three_runs": 600,
-  "active_accounts_needed_90d_three_runs": 3059
+  "active_accounts_needed_90d_three_runs": 5510
  },
  "recurring_baselines": {
-  "annuity_share_of_revenue": 0.1001,
-  "addon_attach_rate": 0.192,
-  "renewal_rate": 0.879
+  "annuity_share_of_revenue": 0.0463,
+  "addon_attach_rate": 0.174,
+  "renewal_rate": 0.855
  },
  "guardrails": [
   {

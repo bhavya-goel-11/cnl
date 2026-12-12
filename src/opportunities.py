@@ -328,7 +328,7 @@ for r in up["refresh_live"]:
                                f"Original order worth ₹{r['value']:,}", "Rule-based: refresh cycles are longer than our 36 months of data, so the pilot validates it"]))
 for d in up["drift_live"]:
     opps.append(dict(account_id=d["account_id"], kind="Retention", title="Account drifting away",
-                     components=[dict(category="amc", label="Retention plan", division="SWS", p=SAVE_RATE, ev=round(d["spend12"] * SAVE_RATE))],
+                     components=[dict(category="amc", label="Retention plan", division="ENT", p=SAVE_RATE, ev=round(d["spend12"] * SAVE_RATE))],
                      have=[], p_raw=SAVE_RATE, p_any=SAVE_RATE, ev=round(d["spend12"] * SAVE_RATE), learned=False,
                      revenue_at_risk=d["spend12"], risk=d["risk"],
                      evidence=d["reasons"] + [f"₹{d['spend12']:,} of revenue in the last 12 months is at risk",
@@ -336,7 +336,7 @@ for d in up["drift_live"]:
 for r in up["renewal_live"]:
     c = r["category"]
     opps.append(dict(account_id=r["account_id"], kind="Renewal", title=f"{CATEGORIES[c][1]} renewal", learned=False,
-                     components=[dict(category=c, label=CATEGORIES[c][1], division="SWS", p=r["p"], ev=round(r["value"] * r["p"]))],
+                     components=[dict(category=c, label=CATEGORIES[c][1], division=CATEGORIES[c][0], p=r["p"], ev=round(r["value"] * r["p"]))],
                      have=[c], p_raw=r["p"], p_any=r["p"], ev=round(r["value"] * r["p"]), renewal_value=r["value"], due_month=r["due"],
                      renewal_risk=round(1 - r["p"], 3),
                      evidence=[f"Annual {lc(CATEGORIES[c][1])} worth ₹{r['value']:,} falls due {MONTHS[r['due']]}",
@@ -463,7 +463,7 @@ def primary_owner(a):
     if a in strategic:
         return kams[(ai.region[a], slot[a])]
     sd = spend_div.loc[a] if a in spend_div.index.get_level_values(0) else None
-    return rep_for(sd.idxmax() if sd is not None else "CMP", a)
+    return rep_for(sd.idxmax() if sd is not None else "IT", a)
 
 
 for o in opps:
@@ -483,7 +483,7 @@ for o in opps:
         if o.get("proposal", {}).get("one_off", 0) >= 1000000:
             collab.append(sas[ai.region[a]]); rule += " | proposal ≥ ₹10 L -> solution architect for design"
     elif o["kind"] == "Renewal":
-        owner, rule = rep_for("SWS", a), "Renewal -> Software & Services rep for the account"
+        owner, rule = rep_for(o["components"][0]["division"], a), "Renewal -> rep of the division that sold the contract"
         po = primary_owner(a); collab = [po] if po != owner else []
     elif o["kind"] == "Retention":
         owner, rule, collab = primary_owner(a), "Retention risk -> account's primary relationship owner (save plan)", []

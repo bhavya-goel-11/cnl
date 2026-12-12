@@ -12,9 +12,9 @@
  "branch_rate": 0.25,
  "crm_known": 0.65,
  "hidden_templates": {
-  "RETAIL": "Retail Store Fit-out",
+  "EVENT": "Photo Booth & Events Kit",
+  "HOTEL": "Hotel Room Tech",
   "WARE": "Warehouse Visibility",
-  "WARD": "Hospital Ward Kit",
-  "CTRL": "Control Room"
+  "LAB": "Computer & Esports Lab"
  }
 }

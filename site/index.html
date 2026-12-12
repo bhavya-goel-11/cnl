@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CNL Opportunity Desk</title>
+<meta name="claude:search" content="A sales opportunity desk prototype for a B2B technology distributor. A salesperson sees a ranked weekly queue of cross-sell, solution, renewal and retention opportunities with reasons and sized draft proposals; a sales head sees pipeline, risk and SLA views. Built on synthetic data across six business lines.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -111,7 +112,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <button class="btn" id="reset">Reset demo</button>
   </div>
 </header>
-<p class="note">Synthetic data (realistic scenario): 2,000 companies across 2,393 sites, 36 months of invoices, six divisions. Activity after an opportunity is created is simulated. Prototype for the Creative Newtech × E-Cell IIT Bombay challenge.</p>
+<p class="note">Synthetic data (realistic scenario): 2,000 B2B customers across 2,462 sites, 36 months of invoices, CNL's six business lines. Activity after an opportunity is created is simulated. Prototype for the Creative Newtech × E-Cell IIT Bombay challenge.</p>
 <main class="wrap">
   <section class="card hd" id="sigpanel" style="display:none"></section>
   <section class="view" id="v-rep">
@@ -138,7 +139,7 @@ const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const inr = v => { v = Math.round(v || 0); if (v >= 1e7) return '₹' + (v/1e7).toFixed(2) + ' Cr'; if (v >= 1e5) return '₹' + (v/1e5).toFixed(1) + ' L'; return '₹' + v.toLocaleString('en-IN'); };
 const pct = v => Math.round(v * 100) + '%';
 const pct1 = v => (v * 100).toFixed(1) + '%';
-const DIVC = {SEC:'#2f6db5', NET:'#14917f', CMP:'#6a55c2', AVD:'#c77d12', PWR:'#6f7f1f', SWS:'#c23f78'};
+const DIVC = {IT:'#6a55c2', GAM:'#c23f78', IMG:'#c77d12', LIF:'#14917f', SEC:'#2f6db5', ENT:'#6f7f1f'};
 const OPEN = ['New','Accepted','Contacted','Quoted'];
 const STAGES = ['New','Accepted','Contacted','Quoted','Won','Lost'];
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -416,7 +417,7 @@ function renderHow() {
     <div class="card hd" style="margin:0"><h3>What is still assumed</h3><ul class="ev">
       <li>All data is synthetic; real accuracy is unknown until it runs on CNL’s data.</li>
       <li>Recovery of wallet gaps (${pct(M.assumptions.recovery)}), save rate for drifting accounts (${pct(M.assumptions.save_rate)}) and refresh win rate (${pct(M.assumptions.refresh_win)}) are assumptions the pilot measures.</li>
-      <li>Gross margins by division are assumptions for ranking (computing ${pct(M.margins.division.CMP)}, software ${pct(M.margins.division.SWS)}, services up to ${pct(M.margins.services.amc)}).</li>
+      <li>Gross margins by division are assumptions for ranking (IT ${pct(M.margins.division.IT)}, consumer tech ${pct(M.margins.division.LIF)}, services up to ${pct(M.margins.services.amc)}).</li>
       <li>Industries can’t be inferred from purchases, so they must be captured in the CRM. The GST registry lookup is simulated.</li>
       <li>Wins, losses and stages in this demo are simulated.</li>
     </ul></div>

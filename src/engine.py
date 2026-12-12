@@ -8,7 +8,7 @@ Timeline: months 0..35 observed, 'today' = 36, horizon = 6 months.
   test model:       trained on cutoffs 8..24, evaluated at 30   (reported, untouched)
   live model:       trained on cutoffs 8..30, scores at 36
 Usage: python engine.py [data_dir] [out_dir]"""
-import json, sys, os
+import os, json, sys, os
 import numpy as np
 import pandas as pd
 import lightgbm as lgb
@@ -187,7 +187,7 @@ calib = test.groupby("bucket").agg(pred=("p_" + CHOSEN, "mean"), obs=("label", "
 
 # monthly walk-forward: retrain each month on everything whose labels are already known
 wf = []
-for c in range(24, 31):
+for c in ([] if os.environ.get('SKIP_WF') else range(24, 31)):
     tr = [t for t in range(8, c - H + 1, 2)]
     m = train(tr, VARIANTS[CHOSEN])
     s = FE[c].assign(p=m.predict(FE[c][VARIANTS[CHOSEN]]))

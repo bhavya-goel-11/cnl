@@ -1,29 +1,29 @@
 {
- "ledger_records": 7422,
+ "ledger_records": 6642,
  "true_accounts": 2000,
- "unified_accounts": 2207,
- "pair_precision": 0.9934,
- "pair_recall": 0.9383,
- "f1": 0.9651,
- "records_missing_gstin": 2182,
- "merges_refused_pan_conflict": 124,
- "multi_branch_customers": 262,
- "multi_branch_kept_whole": 0.775,
+ "unified_accounts": 2204,
+ "pair_precision": 0.9901,
+ "pair_recall": 0.9367,
+ "f1": 0.9627,
+ "records_missing_gstin": 2002,
+ "merges_refused_pan_conflict": 166,
+ "multi_branch_customers": 301,
+ "multi_branch_kept_whole": 0.744,
  "links": {
-  "pan": 5240,
-  "same_city_name": 8112,
-  "shared_domain": 6822,
-  "shared_phone": 3214
+  "pan": 4640,
+  "same_city_name": 6184,
+  "shared_domain": 5269,
+  "shared_phone": 2363
  },
- "invoice_value_correct_ledger_only": 0.9983,
- "invoice_value_correct_with_einvoice": 0.9993,
+ "invoice_value_correct_ledger_only": 0.993,
+ "invoice_value_correct_with_einvoice": 0.9944,
  "lines_with_buyer_gstin": 0.9704,
  "crm": {
-  "accounts_known": 1228,
-  "accounts_imputed": 979,
-  "type_cv_accuracy_on_known": 0.903,
-  "type_accuracy_on_imputed": 0.777,
-  "vertical_precision": 0.304,
-  "vertical_recall": 0.3
+  "accounts_known": 1196,
+  "accounts_imputed": 1008,
+  "type_cv_accuracy_on_known": 0.866,
+  "type_accuracy_on_imputed": 0.773,
+  "vertical_precision": 0.368,
+  "vertical_recall": 0.269
  }
 }

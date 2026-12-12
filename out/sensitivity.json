@@ -1,24 +1,24 @@
 {
- "field_slots": 587,
- "eligible": 1084,
+ "field_slots": 772,
+ "eligible": 911,
  "field_list_kept": {
   "margins": {
-   "median_kept": 0.94,
-   "p5_kept": 0.886
+   "median_kept": 0.955,
+   "p5_kept": 0.925
   },
   "rates": {
-   "median_kept": 0.96,
-   "p5_kept": 0.922
+   "median_kept": 0.964,
+   "p5_kept": 0.934
   },
   "all": {
-   "median_kept": 0.93,
-   "p5_kept": 0.869
+   "median_kept": 0.947,
+   "p5_kept": 0.917
   },
   "no_margins_rank_by_revenue": {
-   "kept": 0.821
+   "kept": 0.916
   }
  },
- "blended_gross_margin": 0.0829,
+ "blended_gross_margin": 0.0857,
  "cnl_reported_gross_margin_range": [
   0.0694,
   0.0955

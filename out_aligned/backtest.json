@@ -1,117 +1,117 @@
 {
  "backtest": {
   "Random pick": {
-   "auc": 0.504,
-   "hit_rate@3": 0.25,
-   "precision@3": 0.089,
-   "recall@3": 0.131,
-   "value_captured@3": 0.12,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 0.988
+   "auc": 0.494,
+   "hit_rate@3": 0.184,
+   "precision@3": 0.066,
+   "recall@3": 0.087,
+   "value_captured@3": 0.081,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 0.943
   },
   "Most popular product": {
-   "auc": 0.635,
-   "hit_rate@3": 0.383,
-   "precision@3": 0.157,
-   "recall@3": 0.224,
-   "value_captured@3": 0.208,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 1.626
+   "auc": 0.729,
+   "hit_rate@3": 0.481,
+   "precision@3": 0.207,
+   "recall@3": 0.285,
+   "value_captured@3": 0.204,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 2.665
   },
   "Similar accounts": {
-   "auc": 0.678,
-   "hit_rate@3": 0.486,
-   "precision@3": 0.195,
-   "recall@3": 0.32,
-   "value_captured@3": 0.246,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 3.0
+   "auc": 0.752,
+   "hit_rate@3": 0.531,
+   "precision@3": 0.231,
+   "recall@3": 0.375,
+   "value_captured@3": 0.252,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 4.574
   },
   "Association rules": {
-   "auc": 0.744,
-   "hit_rate@3": 0.54,
-   "precision@3": 0.223,
-   "recall@3": 0.351,
-   "value_captured@3": 0.255,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 3.265
+   "auc": 0.839,
+   "hit_rate@3": 0.595,
+   "precision@3": 0.265,
+   "recall@3": 0.41,
+   "value_captured@3": 0.263,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 4.958
   },
   "Engine, CNL templates only": {
-   "auc": 0.822,
-   "hit_rate@3": 0.608,
-   "precision@3": 0.272,
-   "recall@3": 0.418,
-   "value_captured@3": 0.311,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 4.608
+   "auc": 0.888,
+   "hit_rate@3": 0.672,
+   "precision@3": 0.314,
+   "recall@3": 0.488,
+   "value_captured@3": 0.324,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 6.142
   },
   "Engine, + learned templates": {
-   "auc": 0.824,
-   "hit_rate@3": 0.619,
-   "precision@3": 0.277,
-   "recall@3": 0.426,
-   "value_captured@3": 0.309,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 4.663
+   "auc": 0.888,
+   "hit_rate@3": 0.661,
+   "precision@3": 0.309,
+   "recall@3": 0.472,
+   "value_captured@3": 0.31,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 6.161
   },
   "Our engine": {
-   "auc": 0.822,
-   "hit_rate@3": 0.608,
-   "precision@3": 0.272,
-   "recall@3": 0.418,
-   "value_captured@3": 0.311,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 4.608
+   "auc": 0.888,
+   "hit_rate@3": 0.672,
+   "precision@3": 0.314,
+   "recall@3": 0.488,
+   "value_captured@3": 0.324,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 6.142
   },
   "Engine, ranked by expected value": {
-   "auc": 0.774,
-   "hit_rate@3": 0.477,
-   "precision@3": 0.197,
-   "recall@3": 0.294,
-   "value_captured@3": 0.519,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 3.602
+   "auc": 0.853,
+   "hit_rate@3": 0.514,
+   "precision@3": 0.209,
+   "recall@3": 0.34,
+   "value_captured@3": 0.45,
+   "buying_accounts": 740.0,
+   "top_decile_lift": 5.07
   }
  },
  "variants": {
   "known": {
    "validation": {
-    "auc": 0.823,
-    "hit_rate@3": 0.613,
-    "precision@3": 0.27,
-    "recall@3": 0.423,
-    "value_captured@3": 0.266,
-    "buying_accounts": 783.0,
-    "top_decile_lift": 4.826
+    "auc": 0.889,
+    "hit_rate@3": 0.676,
+    "precision@3": 0.318,
+    "recall@3": 0.482,
+    "value_captured@3": 0.294,
+    "buying_accounts": 786.0,
+    "top_decile_lift": 5.99
    },
    "test": {
-    "auc": 0.822,
-    "hit_rate@3": 0.608,
-    "precision@3": 0.272,
-    "recall@3": 0.418,
-    "value_captured@3": 0.311,
-    "buying_accounts": 763.0,
-    "top_decile_lift": 4.608
+    "auc": 0.888,
+    "hit_rate@3": 0.672,
+    "precision@3": 0.314,
+    "recall@3": 0.488,
+    "value_captured@3": 0.324,
+    "buying_accounts": 740.0,
+    "top_decile_lift": 6.142
    }
   },
   "learned": {
    "validation": {
-    "auc": 0.824,
-    "hit_rate@3": 0.608,
-    "precision@3": 0.269,
-    "recall@3": 0.419,
-    "value_captured@3": 0.269,
-    "buying_accounts": 783.0,
-    "top_decile_lift": 4.868
+    "auc": 0.889,
+    "hit_rate@3": 0.662,
+    "precision@3": 0.318,
+    "recall@3": 0.473,
+    "value_captured@3": 0.292,
+    "buying_accounts": 786.0,
+    "top_decile_lift": 5.99
    },
    "test": {
-    "auc": 0.824,
-    "hit_rate@3": 0.619,
-    "precision@3": 0.277,
-    "recall@3": 0.426,
-    "value_captured@3": 0.309,
-    "buying_accounts": 763.0,
-    "top_decile_lift": 4.663
+    "auc": 0.888,
+    "hit_rate@3": 0.661,
+    "precision@3": 0.309,
+    "recall@3": 0.472,
+    "value_captured@3": 0.31,
+    "buying_accounts": 740.0,
+    "top_decile_lift": 6.161
    }
   }
  },
@@ -119,402 +119,350 @@
  "calibration": [
   {
    "bucket": 0,
-   "pred": 0.0004,
-   "obs": 0.0002
+   "pred": 0.0,
+   "obs": 0.0
   },
   {
    "bucket": 1,
-   "pred": 0.0015,
-   "obs": 0.0011
+   "pred": 0.0001,
+   "obs": 0.0001
   },
   {
    "bucket": 2,
-   "pred": 0.0039,
-   "obs": 0.003
+   "pred": 0.0009,
+   "obs": 0.0014
   },
   {
    "bucket": 3,
-   "pred": 0.0074,
-   "obs": 0.0083
+   "pred": 0.002,
+   "obs": 0.0026
   },
   {
    "bucket": 4,
-   "pred": 0.0111,
-   "obs": 0.0151
+   "pred": 0.0039,
+   "obs": 0.0029
   },
   {
    "bucket": 5,
-   "pred": 0.0153,
-   "obs": 0.0181
+   "pred": 0.0075,
+   "obs": 0.0066
   },
   {
    "bucket": 6,
-   "pred": 0.0216,
-   "obs": 0.0245
+   "pred": 0.0136,
+   "obs": 0.0092
   },
   {
    "bucket": 7,
-   "pred": 0.0316,
-   "obs": 0.0345
+   "pred": 0.0237,
+   "obs": 0.0185
   },
   {
    "bucket": 8,
-   "pred": 0.0513,
-   "obs": 0.0528
+   "pred": 0.0431,
+   "obs": 0.0376
   },
   {
    "bucket": 9,
-   "pred": 0.1382,
-   "obs": 0.1346
+   "pred": 0.1278,
+   "obs": 0.1258
   }
  ],
- "walk_forward": [
-  {
-   "auc": 0.823,
-   "hit_rate@3": 0.613,
-   "precision@3": 0.27,
-   "recall@3": 0.423,
-   "value_captured@3": 0.266,
-   "buying_accounts": 783.0,
-   "top_decile_lift": 4.826,
-   "cutoff": 24
-  },
-  {
-   "auc": 0.824,
-   "hit_rate@3": 0.607,
-   "precision@3": 0.274,
-   "recall@3": 0.427,
-   "value_captured@3": 0.294,
-   "buying_accounts": 783.0,
-   "top_decile_lift": 4.75,
-   "cutoff": 25
-  },
-  {
-   "auc": 0.817,
-   "hit_rate@3": 0.612,
-   "precision@3": 0.269,
-   "recall@3": 0.425,
-   "value_captured@3": 0.302,
-   "buying_accounts": 786.0,
-   "top_decile_lift": 4.571,
-   "cutoff": 26
-  },
-  {
-   "auc": 0.816,
-   "hit_rate@3": 0.601,
-   "precision@3": 0.268,
-   "recall@3": 0.415,
-   "value_captured@3": 0.306,
-   "buying_accounts": 796.0,
-   "top_decile_lift": 4.507,
-   "cutoff": 27
-  },
-  {
-   "auc": 0.812,
-   "hit_rate@3": 0.601,
-   "precision@3": 0.265,
-   "recall@3": 0.408,
-   "value_captured@3": 0.316,
-   "buying_accounts": 781.0,
-   "top_decile_lift": 4.351,
-   "cutoff": 28
-  },
-  {
-   "auc": 0.816,
-   "hit_rate@3": 0.596,
-   "precision@3": 0.261,
-   "recall@3": 0.397,
-   "value_captured@3": 0.298,
-   "buying_accounts": 770.0,
-   "top_decile_lift": 4.481,
-   "cutoff": 29
-  },
-  {
-   "auc": 0.822,
-   "hit_rate@3": 0.608,
-   "precision@3": 0.272,
-   "recall@3": 0.418,
-   "value_captured@3": 0.311,
-   "buying_accounts": 763.0,
-   "top_decile_lift": 4.608,
-   "cutoff": 30
-  }
- ],
+ "walk_forward": [],
  "importance": {
-  "assoc_max": 0.182,
-  "vert_aff": 0.153,
-  "cat_idx": 0.119,
-  "cov6_known": 0.094,
-  "cov12_known": 0.085,
-  "acc_type": 0.069,
-  "lift_max": 0.043,
-  "log_spend": 0.035,
-  "div_recency": 0.032,
-  "sig_n3": 0.03,
-  "tenure": 0.027,
-  "n_cats": 0.023,
-  "sig_sol_hint": 0.016,
-  "knn": 0.015,
-  "pop": 0.014,
-  "npart_known": 0.012,
-  "n_divs": 0.011,
-  "region": 0.009,
-  "vert_known": 0.008,
-  "inter6": 0.007,
-  "sig_cat_hint": 0.006,
-  "recency": 0.005,
-  "has_div_rel": 0.004,
+  "assoc_max": 0.266,
+  "vert_aff": 0.225,
+  "cat_idx": 0.113,
+  "cov6_known": 0.064,
+  "acc_type": 0.055,
+  "cov12_known": 0.047,
+  "lift_max": 0.041,
+  "log_spend": 0.029,
+  "div_recency": 0.026,
+  "tenure": 0.021,
+  "sig_n3": 0.021,
+  "n_cats": 0.018,
+  "knn": 0.014,
+  "sig_sol_hint": 0.013,
+  "n_divs": 0.01,
+  "pop": 0.007,
+  "region": 0.005,
+  "inter6": 0.004,
+  "recency": 0.004,
+  "vert_known": 0.004,
+  "sig_cat_hint": 0.004,
   "division_idx": 0.003,
+  "has_div_rel": 0.002,
+  "npart_known": 0.002,
   "deal3": 0.0
  },
  "mined_now": [
   [
-   "fiber_cabling",
-   "firewall",
-   "managed_monitoring",
-   "poe_switch",
-   "wifi_ap"
-  ],
-  [
-   "access_control",
    "amc",
-   "attendance_sw",
-   "biometric_terminal",
-   "ip_camera"
-  ],
-  [
-   "ai_camera",
-   "managed_monitoring",
-   "nas_storage",
-   "server",
-   "vms_licence"
-  ],
-  [
-   "commercial_display",
-   "mini_pc",
-   "speakerphone",
-   "vc_camera"
-  ],
-  [
-   "poe_switch",
-   "rack",
-   "surv_hdd",
-   "vms_licence"
-  ],
-  [
-   "amc",
+   "network_switch",
    "nvr",
    "surv_hdd",
+   "ups",
    "vms_licence"
   ],
   [
+   "access_control",
    "amc",
-   "cloud_backup",
-   "core_switch",
-   "ups"
+   "fire_alarm",
+   "ip_camera",
+   "nvr"
   ],
   [
-   "core_switch",
-   "nas_storage",
-   "rack",
-   "server"
-  ],
-  [
-   "endpoint_security",
-   "laptop",
+   "cyber_subscription",
+   "extended_warranty",
    "printer",
+   "structured_cabling",
    "wifi_ap"
-  ],
-  [
-   "amc",
-   "cloud_backup",
-   "nas_storage",
-   "server"
-  ],
-  [
-   "endpoint_security",
-   "firewall",
-   "laptop",
-   "poe_switch"
-  ],
-  [
-   "classroom_sw",
-   "interactive_panel",
-   "mini_pc",
-   "wifi_ap"
-  ],
-  [
-   "mini_pc",
-   "poe_switch",
-   "speakerphone"
-  ],
-  [
-   "core_switch",
-   "firewall",
-   "managed_monitoring"
-  ],
-  [
-   "cloud_backup",
-   "core_switch",
-   "rack"
-  ],
-  [
-   "interactive_panel",
-   "mini_pc",
-   "ups"
-  ],
-  [
-   "commercial_display",
-   "poe_switch",
-   "vc_camera"
-  ],
-  [
-   "endpoint_security",
-   "monitor",
-   "printer"
-  ],
-  [
-   "amc",
-   "speakerphone",
-   "vc_camera"
   ],
   [
    "access_control",
-   "biometric_terminal",
-   "monitor"
-  ]
- ],
- "mined_test": [
-  [
-   "access_control",
    "amc",
-   "attendance_sw",
-   "biometric_terminal",
-   "ip_camera"
-  ],
-  [
-   "fiber_cabling",
    "firewall",
-   "managed_monitoring",
-   "poe_switch",
-   "wifi_ap"
-  ],
-  [
-   "ai_camera",
-   "managed_monitoring",
-   "nas_storage",
-   "server",
-   "vms_licence"
-  ],
-  [
-   "amc",
-   "poe_switch",
-   "surv_hdd",
-   "vms_licence"
-  ],
-  [
-   "amc",
-   "cloud_backup",
-   "core_switch",
-   "ups"
-  ],
-  [
-   "core_switch",
-   "nas_storage",
    "rack",
-   "server"
+   "ups"
   ],
   [
-   "commercial_display",
-   "mini_pc",
-   "speakerphone",
-   "vc_camera"
+   "gaming_headset",
+   "gaming_monitor",
+   "gaming_peripherals",
+   "network_switch",
+   "ups"
   ],
   [
-   "classroom_sw",
-   "interactive_panel",
-   "mini_pc",
-   "wifi_ap"
-  ],
-  [
-   "laptop",
+   "digital_signage",
+   "network_switch",
    "printer",
    "ups",
    "wifi_ap"
   ],
   [
-   "endpoint_security",
+   "extended_warranty",
+   "laptop_essentials",
+   "monitor",
+   "structured_cabling"
+  ],
+  [
+   "ip_camera",
+   "network_switch",
+   "surv_hdd",
+   "vms_licence"
+  ],
+  [
+   "ip_camera",
+   "retail_security",
+   "ups",
+   "wifi_ap"
+  ],
+  [
+   "access_control",
    "firewall",
-   "laptop",
+   "server_storage",
+   "structured_cabling"
+  ],
+  [
+   "laptop_essentials",
+   "monitor",
+   "printer",
+   "wifi_ap"
+  ],
+  [
+   "digital_signage",
+   "ip_camera",
+   "printer",
+   "retail_security"
+  ],
+  [
+   "extended_warranty",
+   "gaming_monitor",
+   "gaming_pc",
+   "gpu"
+  ],
+  [
+   "action_camera",
+   "gpu",
+   "mirrorless_camera",
+   "monitor"
+  ],
+  [
+   "gpu",
+   "memory_card",
+   "memory_storage",
+   "monitor"
+  ],
+  [
+   "laptop_essentials",
+   "speakers",
+   "tws_audio",
+   "wearables"
+  ],
+  [
+   "cyber_subscription",
+   "extended_warranty",
+   "laptop_essentials"
+  ],
+  [
+   "access_control",
+   "firewall",
+   "network_switch"
+  ],
+  [
+   "charging",
+   "memory_card",
+   "tws_audio"
+  ],
+  [
+   "extended_warranty",
+   "gaming_headset",
+   "gaming_monitor"
+  ]
+ ],
+ "mined_test": [
+  [
+   "amc",
+   "network_switch",
+   "nvr",
+   "surv_hdd",
+   "ups",
+   "vms_licence"
+  ],
+  [
+   "access_control",
+   "amc",
+   "fire_alarm",
+   "ip_camera",
+   "nvr"
+  ],
+  [
+   "cyber_subscription",
+   "extended_warranty",
+   "printer",
+   "structured_cabling",
+   "wifi_ap"
+  ],
+  [
+   "access_control",
+   "amc",
+   "firewall",
+   "rack",
+   "ups"
+  ],
+  [
+   "gaming_headset",
+   "gaming_monitor",
+   "gaming_peripherals",
+   "network_switch",
+   "ups"
+  ],
+  [
+   "access_control",
+   "firewall",
+   "rack",
+   "server_storage",
+   "structured_cabling"
+  ],
+  [
+   "extended_warranty",
+   "laptop_essentials",
+   "monitor",
+   "structured_cabling"
+  ],
+  [
+   "ip_camera",
+   "network_switch",
+   "nvr",
+   "vms_licence"
+  ],
+  [
+   "network_switch",
+   "retail_security",
+   "ups",
+   "wifi_ap"
+  ],
+  [
+   "laptop_essentials",
+   "monitor",
+   "printer",
    "wifi_ap"
   ],
   [
    "amc",
-   "cloud_backup",
-   "nas_storage",
-   "server"
+   "ip_camera",
+   "surv_hdd",
+   "vms_licence"
   ],
   [
-   "endpoint_security",
-   "firewall",
-   "poe_switch",
-   "printer"
+   "digital_signage",
+   "network_switch",
+   "printer",
+   "wifi_ap"
   ],
   [
-   "endpoint_security",
-   "laptop",
-   "printer"
+   "extended_warranty",
+   "gaming_monitor",
+   "gaming_pc",
+   "gpu"
   ],
   [
-   "core_switch",
-   "firewall",
-   "managed_monitoring"
+   "laptop_essentials",
+   "memory_card",
+   "speakers",
+   "wearables"
   ],
   [
-   "mini_pc",
-   "poe_switch",
-   "speakerphone"
+   "digital_signage",
+   "ip_camera",
+   "printer",
+   "retail_security"
   ],
   [
-   "interactive_panel",
-   "mini_pc",
-   "ups"
+   "gpu",
+   "memory_card",
+   "memory_storage",
+   "monitor"
   ],
   [
-   "cloud_backup",
-   "core_switch",
-   "rack"
+   "charging",
+   "laptop_essentials",
+   "speakers",
+   "tws_audio"
   ],
   [
-   "commercial_display",
-   "rack",
-   "vc_camera"
-  ],
-  [
-   "amc",
-   "mini_pc",
-   "vc_camera"
+   "gaming_headset",
+   "gaming_pc",
+   "gpu",
+   "network_switch"
   ],
   [
    "access_control",
-   "biometric_terminal",
-   "monitor"
+   "amc",
+   "network_switch",
+   "server_storage"
+  ],
+  [
+   "cyber_subscription",
+   "extended_warranty",
+   "laptop_essentials"
   ]
  ],
  "template_recovery": {
-  "SURV": 0.5,
-  "AIVA": 1.0,
-  "BRANCH": 0.57,
-  "CLASS": 0.8,
-  "MEET": 0.8,
-  "ACCESS": 1.0,
-  "EDGE": 0.57,
-  "CAMPUS": 0.83,
-  "RETAIL": 0.38,
-  "WARE": 0.38,
-  "WARD": 0.29,
-  "CTRL": 0.38
+  "GAMEZONE": 0.62,
+  "CREATOR": 0.67,
+  "SURV": 0.86,
+  "STORE": 0.57,
+  "OFFICE": 0.71,
+  "DATAROOM": 0.62,
+  "SAFETY": 1.0,
+  "SHELF": 0.67,
+  "EVENT": 0.25,
+  "HOTEL": 0.25,
+  "WARE": 0.25,
+  "LAB": 0.25
  },
- "test_rows": 56829,
- "test_pos_rate": 0.029210438332541486
+ "test_rows": 79261,
+ "test_pos_rate": 0.020476653082852854
 }
