@@ -34,7 +34,7 @@ python export.py                          # prototype data in ../site and headli
 python verify_deck.py                     # (from repo root) flags any slide number no output explains
 ```
 
-Serve `site/` with `python -m http.server` to use the prototype offline.
+Live prototype: https://bhavya-goel-11.github.io/cnl/ (deployed from `site/` by `.github/workflows/pages.yml` on every push to `main`). To run it offline, serve `site/` with `python -m http.server`.
 
 ## Honest split of the data
 
